@@ -1,0 +1,29 @@
+.profile-gate-status {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: #fbf7f0e8;
+  text-align: center;
+  color: #614c40;
+}
+.profile-gate-spinner {
+  width: 24px;
+  height: 24px;
+  border: 2px solid #d9c9bd;
+  border-top-color: #795b48;
+  border-radius: 50%;
+  animation: profile-gate-spin 1s linear infinite;
+}
+@keyframes profile-gate-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .profile-gate-spinner {
+    animation: none;
+  }
+}

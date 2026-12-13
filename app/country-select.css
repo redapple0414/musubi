@@ -1,0 +1,158 @@
+.country-select-field .country-search-input {
+  display: flex;
+  width: 100%;
+  min-height: 44px;
+  height: auto;
+  overflow: hidden;
+  border: 1px solid var(--musubi-line, #ddcfc4);
+  border-radius: 12px;
+  background: var(--musubi-field, #fffdfa);
+  box-shadow: none;
+}
+.country-select-field .country-search-input:focus-within {
+  border-color: var(--musubi-accent, #795442);
+  outline: 2px solid var(--musubi-accent, #795442);
+  outline-offset: -2px;
+}
+:is(.culture-shell, .keepsake-dialog)
+  .country-select-field
+  .country-search-input
+  input[data-slot='input-group-control'][role='combobox'] {
+  flex: 1;
+  width: 0;
+  min-width: 0;
+  min-height: 44px;
+  height: 44px;
+  margin: 0;
+  padding: 10px 12px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  font-family: inherit;
+  font-size: 16px;
+  color: var(--musubi-ink, #49382f);
+  box-shadow: none;
+  outline: none;
+}
+:is(.culture-shell, .keepsake-dialog)
+  .country-select-field
+  .country-search-input
+  input[data-slot='input-group-control'][role='combobox']:is(
+    :focus,
+    :focus-visible
+  ) {
+  border: 0;
+  outline: none;
+  box-shadow: none;
+}
+.country-select-field
+  .country-search-input
+  [data-slot='input-group-addon']:empty {
+  display: none;
+}
+.country-search-controls {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+.country-select-field .country-search-controls button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 32px;
+  height: 44px;
+  min-height: 44px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--musubi-accent, #795442);
+  box-shadow: none;
+  cursor: pointer;
+}
+.country-select-field .country-search-controls button:hover {
+  background: #7954420b;
+}
+.country-select-field .country-search-controls button:focus-visible {
+  outline: 2px solid #795442;
+  outline-offset: -3px;
+  border-radius: 8px;
+}
+.country-search-toggle svg {
+  width: 16px;
+  height: 16px;
+}
+div:has(> .country-select-popup) {
+  z-index: 70;
+}
+.country-select-popup[data-slot='combobox-content'] {
+  width: max(240px, var(--anchor-width));
+  min-width: 240px;
+  max-width: calc(100vw - 32px);
+  max-height: min(320px, var(--available-height));
+  overflow: hidden;
+  padding: 4px;
+  border: 1px solid #ddcfc4;
+  border-radius: 12px;
+  background: #fffdfa;
+  color: #49382f;
+  font-family: var(--musubi-font, inherit);
+  font-size: 16px;
+  box-shadow: 0 8px 24px #49382f1a;
+}
+.country-select-popup .country-search-list {
+  max-height: min(304px, calc(var(--available-height) - 12px));
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 0;
+}
+.country-select-popup .country-search-option {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 10px 36px 10px 12px;
+  border-radius: 8px;
+  font-size: 16px;
+  line-height: 1.4;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.country-select-popup .country-search-option[data-highlighted] {
+  background: #79544212;
+  color: #49382f;
+}
+.country-select-popup .country-search-option[data-selected] {
+  color: #795442;
+  font-weight: 600;
+}
+.country-select-popup .country-search-empty:not(:empty) {
+  display: block;
+  padding: 14px 12px;
+  color: #78685d;
+  text-align: center;
+  font-size: 14px;
+}
+.country-select-popup .country-search-empty:empty {
+  display: none;
+}
+
+.recipient-identity:has(.recipient-name-fields .pronunciation-field)
+  > .country-select-field {
+  grid-column: 1 / -1;
+}
+
+.country-select-field .country-search-flag {
+  order: -1;
+  display: inline-flex;
+  align-items: center;
+  align-self: center;
+  flex: none;
+  margin-left: 12px;
+  font-size: 22px;
+  line-height: 1;
+}
+.country-select-popup .country-search-option {
+  gap: 8px;
+}

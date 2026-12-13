@@ -1,0 +1,147 @@
+.daruma-keepsake {
+  width: 100%;
+  min-width: 0;
+  color: #30251f;
+}
+.daruma-keepsake .daruma-artwork {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 72svh;
+  object-fit: contain;
+}
+.daruma-progress-note,
+.daruma-fulfilled-badge {
+  margin: 0;
+  padding: 1rem clamp(0.85rem, 3vw, 1.4rem);
+  background: #f8f1e5;
+  border-top: 1px solid #b8423060;
+}
+.daruma-progress-note .primary {
+  width: 100%;
+  min-height: 48px;
+  white-space: normal;
+  line-height: 1.5;
+  text-align: center;
+}
+.daruma-fulfilled-badge {
+  display: flex;
+  gap: 0.7rem;
+  align-items: center;
+  color: #285445;
+}
+.daruma-fulfilled-badge strong,
+.daruma-fulfilled-badge span {
+  display: block;
+}
+.daruma-fulfilled-badge span {
+  margin-top: 0.25rem;
+  font-size: 0.75rem;
+  color: #675d50;
+}
+.daruma-eye-editor {
+  padding: clamp(0.7rem, 3vw, 1.3rem);
+  background: #fbf6ec;
+}
+.daruma-eye-editor header h2 {
+  margin: 0 0 0.45rem;
+  font:
+    600 clamp(1.15rem, 3vw, 1.55rem)/1.5 'Yu Mincho',
+    'Hiragino Mincho ProN',
+    Georgia,
+    serif;
+}
+.daruma-eye-editor header p {
+  margin: 0 0 0.9rem;
+  font-size: 0.85rem;
+  line-height: 1.65;
+}
+.daruma-eye-editor .daruma-eye-stage {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  margin: 0;
+  border: 1px solid #9a7f5a70;
+  border-radius: 2px;
+  overflow: hidden;
+  background: #f7f0e3;
+  cursor: crosshair;
+  touch-action: none;
+  line-height: 0;
+}
+.daruma-eye-editor .daruma-eye-stage img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: none;
+  pointer-events: none;
+  user-select: none;
+  object-fit: fill;
+}
+.daruma-eye-marker {
+  position: absolute;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #15110d;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+.daruma-eye-size {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: 0.9rem;
+  margin: 1rem 0;
+  font-size: 0.85rem;
+}
+.daruma-eye-size input {
+  width: 100%;
+  min-height: 44px;
+  accent-color: #b2382c;
+}
+.daruma-eye-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  justify-content: flex-end;
+}
+.daruma-eye-actions button {
+  min-height: 46px;
+  white-space: normal;
+}
+.daruma-eye-actions .primary {
+  flex: 1;
+}
+.daruma-eye-error {
+  margin: 0.7rem 0 0;
+  padding: 0.7rem;
+  border: 1px solid #b4433260;
+  color: #8a3026;
+  font-size: 0.85rem;
+  line-height: 1.6;
+}
+.daruma-completed-share {
+  display: grid;
+  gap: 0.65rem;
+  margin-top: 1rem;
+}
+.daruma-completed-share .gift-link-text {
+  overflow-wrap: anywhere;
+}
+.daruma-completed-share img {
+  width: min(230px, 75%);
+  margin: auto;
+}
+.daruma-eye-stage:focus-visible {
+  outline: 3px solid #244b69;
+  outline-offset: 4px;
+}
+@media (max-width: 480px) {
+  .daruma-eye-actions {
+    flex-direction: column-reverse;
+  }
+  .daruma-eye-actions button {
+    width: 100%;
+  }
+}

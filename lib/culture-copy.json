@@ -1,0 +1,887 @@
+{
+  "en": {
+    "nav": "Culture & story",
+    "back": "Back",
+    "source": "Explore the sources",
+    "gift": "Make this gift",
+    "sample": "Try the sample",
+    "tradition": "The tradition",
+    "interpretation": "Your story, reimagined",
+    "illustration": "Illustration inspired by the craft",
+    "chapters": {
+      "japan": {
+        "eyebrow": "Japan · Kanji & calligraphy",
+        "headline": "A name, carried by a brush",
+        "lead": "A brush turns a written character into a gesture. Discover how Japanese calligraphy brings language, movement, and individual expression together.",
+        "facts": [
+          {
+            "label": "01 · Writing",
+            "title": "Meaning takes shape",
+            "body": "Shodō uses brush, ink, inkstone, and paper. Its forms include kanji, kana, and seal carving. The character and the way it is written both matter."
+          },
+          {
+            "label": "02 · Finishing",
+            "title": "A small mark of the maker",
+            "body": "Artists use signature seals, called rakkan-in, on paintings and calligraphy. These personal marks sit within the larger art of seal carving."
+          }
+        ],
+        "bridge": "musubi pairs the sound of a name with meaningful kanji, then creates one brush-inspired artwork. Your meeting-place text becomes a small red seal within the same composition.",
+        "steps": [
+          {
+            "title": "Hear the name",
+            "body": "The pronunciation gives the kanji rendering its starting point."
+          },
+          {
+            "title": "Let AI connect sound and meaning",
+            "body": "One kanji spelling connects the name's sound with positive meanings; unusual name readings are explained."
+          },
+          {
+            "title": "Add the place you met",
+            "body": "Brush-inspired lettering frames the name. Your meeting-place text appears exactly as entered in the decorative seal."
+          }
+        ],
+        "alt": "Illustration of expressive black brushstrokes and a small red mark on textured paper."
+      },
+      "scotland": {
+        "eyebrow": "Scotland · Tartan & belonging",
+        "headline": "Stories woven across one another",
+        "lead": "Tartan grows from crossing threads and repeating colours. Its patterns can carry connections to families, places, communities, and the people who choose them.",
+        "facts": [
+          {
+            "label": "01 · Community",
+            "title": "A clan is more than a surname",
+            "body": "Clans grew through family, territory, and loyalty. A shared surname alone does not prove descent. One clan can have several tartans, including dress and hunting versions."
+          },
+          {
+            "label": "02 · Pattern",
+            "title": "A rhythm called a sett",
+            "body": "A tartan repeats a sequence of coloured stripes across warp and weft. That pattern is called a sett; its threadcount records each stripe's width."
+          }
+        ],
+        "bridge": "musubi uses a chosen clan connection, verified source colours where available, names as stripe rhythms, and likes as colour accents. The digital pattern celebrates a personal bond without establishing ancestry or official registration.",
+        "steps": [
+          {
+            "title": "Choose a clan connection",
+            "body": "Choose a connection to explore. Source colours appear only where a palette has been verified."
+          },
+          {
+            "title": "Add names and favourite things",
+            "body": "Names shape the stripes; favourite things automatically inspire the colour accents."
+          },
+          {
+            "title": "See the weave",
+            "body": "Your chosen connection and personal details become an original digital pattern."
+          }
+        ],
+        "alt": "Close-up illustration of a woven tartan, showing intersecting coloured stripes and the texture of the cloth."
+      },
+      "india": {
+        "eyebrow": "Bassi, Rajasthan · Kaavad",
+        "headline": "A story behind every little door",
+        "lead": "In Bassi, Rajasthan, painted wooden shrines hold stories within hinged panels. A storyteller opens them gradually, guiding listeners from one scene to the next.",
+        "facts": [
+          {
+            "label": "01 · Place",
+            "title": "A travelling painted shrine",
+            "body": "Kaavad is rooted in Bassi, Rajasthan. Carpenters and painters make portable wooden shrines; narrator-priests use their painted scenes to tell religious and folk stories."
+          },
+          {
+            "label": "02 · Storytelling",
+            "title": "The opening is part of the story",
+            "body": "Multiple doors reveal the narrative in stages. The central recess holds its focal figures. Image, voice, and the order of opening work together."
+          }
+        ],
+        "bridge": "musubi borrows the pleasure of opening a Kaavad. Three digital panels imagine the recipient's world, bring in the giver's favourite things, and create a fictional meeting between them.",
+        "steps": [
+          {
+            "title": "Open their world",
+            "body": "The first panel imagines a place filled with the recipient's favourite things."
+          },
+          {
+            "title": "Let your world enter",
+            "body": "The second panel brings the giver's interests into that imagined world."
+          },
+          {
+            "title": "Meet in a new story",
+            "body": "The third panel invents a meeting between you: a shared fictional scene created for this gift."
+          }
+        ],
+        "alt": "Illustration of an opened painted wooden Kaavad, with small doors and colourful narrative panels."
+      },
+      "mexico": {
+        "eyebrow": "Mexico · Alebrijes",
+        "headline": "Imagine a creature only they could inspire",
+        "lead": "An unexpected wing, an unfamiliar tail, a brilliant colour: alebrijes give imagination a body. Their history connects distinct makers, materials, and places in Mexico.",
+        "facts": [
+          {
+            "label": "01 · Mexico City",
+            "title": "Pedro Linares and cartonería",
+            "body": "Pedro Linares created fantastic creatures from paper and cardboard in Mexico City. Known as alebrijes, they combine features of different animals with vivid painted decoration."
+          },
+          {
+            "label": "02 · Oaxaca",
+            "title": "Another material, another craft",
+            "body": "Oaxacan makers also create alebrijes through woodcarving, including in San Martín Tilcajete. These wooden works belong to a different craft practice from Linares's cartonería."
+          }
+        ],
+        "bridge": "musubi imagines a digital creature whose body draws from the recipient's favourite things and whose extra features reflect the giver's. An optional photo can provide visual inspiration.",
+        "steps": [
+          {
+            "title": "Imagine their creature",
+            "body": "The recipient's favourite things inspire the creature's main body."
+          },
+          {
+            "title": "Add a little of yourself",
+            "body": "The giver's interests inspire wings, horns, or other imaginative additions."
+          },
+          {
+            "title": "Let the colours appear",
+            "body": "Colours and patterns take shape automatically. An optional photo can offer visual inspiration."
+          }
+        ],
+        "alt": "Close-up illustration of a fantastical alebrije-inspired creature with bright painted colours and intricate patterns."
+      },
+      "trinidad": {
+        "eyebrow": "Trinidad & Tobago · Music",
+        "headline": "A personality becomes a celebration",
+        "lead": "Words, rhythm, and invention meet in Trinidad and Tobago. Calypso, soca, and steelpan each have their own story within this rich musical culture.",
+        "facts": [
+          {
+            "label": "01 · Song",
+            "title": "Calypso speaks; soca moves",
+            "body": "Calypso makes room for wit and social commentary. Soca emerged through Lord Shorty's experiments combining calypso with Indo-Caribbean rhythms; his song Indrani became an early landmark."
+          },
+          {
+            "label": "02 · Instrument",
+            "title": "Metal becomes melody",
+            "body": "Steelpan is a tuned percussion instrument, not a genre. It developed through collective experimentation in Trinidad's Carnival communities; a steelband brings pans of different ranges together."
+          }
+        ],
+        "bridge": "musubi turns names and favourite things into one original 30-second song: a Calypso-inspired nickname, a name-based steelpan motif, original sung lyrics, and a Soca-inspired rhythm.",
+        "steps": [
+          {
+            "title": "Find a calypso nickname",
+            "body": "A playful stage name grows from their name and favourite things."
+          },
+          {
+            "title": "Hear the steelpan motif",
+            "body": "Each letter of their name maps to a note. Tap the letters below to hear the idea."
+          },
+          {
+            "title": "One 30-second song",
+            "body": "Original lyrics sing their name, what they love, and your dedication over a Soca-inspired rhythm."
+          }
+        ],
+        "alt": "Close-up illustration of a steelpan, showing its curved metal surface and shaped note areas."
+      }
+    }
+  },
+  "ja": {
+    "nav": "文化と物語",
+    "back": "戻る",
+    "source": "出典を読む",
+    "gift": "このギフトをつくる",
+    "sample": "サンプルを試す",
+    "tradition": "受け継がれてきた文化",
+    "interpretation": "あなたの物語を、新しいかたちに",
+    "illustration": "工芸から着想を得たイラスト",
+    "chapters": {
+      "japan": {
+        "eyebrow": "日本 · 漢字と書道",
+        "headline": "名前に、筆の表情を添えて",
+        "lead": "筆で書くと、一文字にも動きや表情が生まれます。言葉の意味と書き手の感性が出会う、日本の書道をたどります。",
+        "facts": [
+          {
+            "label": "01 · 文字",
+            "title": "意味が、かたちになる",
+            "body": "書道では筆・墨・硯・紙を用い、漢字や仮名を表現します。篆刻もその一分野。文字が伝える意味と、どう書くかの両方が作品をつくります。"
+          },
+          {
+            "label": "02 · 印",
+            "title": "小さな印に、つくり手のしるし",
+            "body": "書画の署名には、落款印と呼ばれる個人の印が用いられます。小さな印面に文字を刻む篆刻も、文字表現の豊かな世界につながっています。"
+          }
+        ],
+        "bridge": "musubiは名前の響きと漢字の意味を結び、一つの書道風アートにします。出会った場所の文字が小さな朱印となり、同じ作品の中に収まります。",
+        "steps": [
+          {
+            "title": "名前の響きを聞く",
+            "body": "読み方を出発点に、漢字で表す名前を考えます。"
+          },
+          {
+            "title": "AIが音と意味を結ぶ",
+            "body": "名前の響きと前向きな意味から、一通りの漢字を提案します。独自の読み方になる部分は説明します。"
+          },
+          {
+            "title": "出会った場所を印にする",
+            "body": "筆を思わせる文字に、入力した出会いの場所をそのまま記した装飾の印を添えます。"
+          }
+        ],
+        "alt": "紙の質感に、黒い筆の線と小さな赤い印を描いたイラスト。"
+      },
+      "scotland": {
+        "eyebrow": "スコットランド · タータンとつながり",
+        "headline": "重なる糸が、物語を織る",
+        "lead": "縦糸と横糸が交わり、色の並びが繰り返されるタータン。その模様には、家族や土地、共同体、そして選ぶ人の思いが重なります。",
+        "facts": [
+          {
+            "label": "01 · 共同体",
+            "title": "クランは、姓だけでは語れない",
+            "body": "クランは血縁、土地、忠誠の関係から育った共同体です。同じ姓だけで血統は証明できません。ひとつのクランに、ドレス用やハンティング用など複数のタータンもあります。"
+          },
+          {
+            "label": "02 · 模様",
+            "title": "セットと呼ばれる、色のリズム",
+            "body": "タータンは色のついた縞を縦横に繰り返す模様です。その基本模様を「セット」と呼び、各縞の幅は糸の本数で記録します。"
+          }
+        ],
+        "bridge": "選んだクランとのつながりを出発点に、出典を確認できた配色、名前の縞、好きなものから生まれる差し色を重ねます。musubiのデジタル模様は、血統や公式登録ではなく、その人とのつながりを表します。",
+        "steps": [
+          {
+            "title": "クランとのつながりを選ぶ",
+            "body": "関心のあるクランを選びます。伝統に由来する配色は、出典を確認できた場合に使います。"
+          },
+          {
+            "title": "名前と「好き」を添える",
+            "body": "名前が縞のリズムに、好きなものが自動で生まれる差し色につながります。"
+          },
+          {
+            "title": "織り上がる模様を見る",
+            "body": "選んだつながりと個人の細部が、オリジナルのデジタル模様になります。"
+          }
+        ],
+        "alt": "色の縞が交わるタータンの織物と、生地の質感を近くから描いたイラスト。"
+      },
+      "india": {
+        "eyebrow": "ラージャスターン州バッシー · カーヴァッド",
+        "headline": "小さな扉の向こうに、物語がある",
+        "lead": "インドのラージャスターン州バッシーには、絵を描いた木製の祠で物語を語る文化があります。語り手は扉を少しずつ開き、聞き手を次の場面へ導きます。",
+        "facts": [
+          {
+            "label": "01 · 土地",
+            "title": "持ち歩く、絵の祠",
+            "body": "カーヴァッドはバッシーに根づく工芸です。木工職人や絵師が持ち運べる木製の祠をつくり、語り手である祭司がその絵を使って宗教や民間の物語を伝えます。"
+          },
+          {
+            "label": "02 · 語り",
+            "title": "開く順番も、物語の一部",
+            "body": "いくつもの扉を開くたび、物語が段階的に現れます。中央の奥まった場所には重要な人物たちが描かれ、絵と声と開く順番がひとつになって語りを支えます。"
+          }
+        ],
+        "bridge": "musubiが受け取ったのは、カーヴァッドを開く楽しさです。3つのデジタルパネルに、相手の好きな世界、贈り手の好きなもの、そしてふたりが出会う架空の場面を描きます。",
+        "steps": [
+          {
+            "title": "相手の世界を開く",
+            "body": "最初のパネルには、贈る相手の好きなものが広がる想像の世界を。"
+          },
+          {
+            "title": "あなたの世界が入ってくる",
+            "body": "次のパネルで、贈り手の好きなものが、その世界に加わります。"
+          },
+          {
+            "title": "新しい物語で出会う",
+            "body": "最後のパネルには、ふたりが出会う、この贈り物のための架空の一場面を描きます。"
+          }
+        ],
+        "alt": "小さな扉を開いた、色鮮やかな絵入りの木製カーヴァッドのイラスト。"
+      },
+      "mexico": {
+        "eyebrow": "メキシコ · アレブリヘ",
+        "headline": "その人から生まれる、想像のいきもの",
+        "lead": "思いがけない翼、不思議な尾、鮮やかな色。アレブリヘは想像に姿を与えます。その歩みには、メキシコの異なる土地、素材、つくり手の物語があります。",
+        "facts": [
+          {
+            "label": "01 · メキシコシティ",
+            "title": "ペドロ・リナレスと紙の工芸",
+            "body": "ペドロ・リナレスは、メキシコシティで紙や厚紙から空想のいきものをつくりました。アレブリヘと呼ばれるその作品は、異なる動物の特徴と鮮やかな彩色を組み合わせています。"
+          },
+          {
+            "label": "02 · オアハカ",
+            "title": "素材が変わると、技も変わる",
+            "body": "サン・マルティン・ティルカヘテなど、オアハカの職人は木彫りでもアレブリヘをつくります。リナレスの紙の造形「カルトネリア」とは異なる工芸の技で生まれる作品です。"
+          }
+        ],
+        "bridge": "musubiは、相手の好きなものからからだを、贈り手の好きなものから翼や付属のパーツを想像します。写真を添えると、見た目の着想にも使えるデジタルのいきものです。",
+        "steps": [
+          {
+            "title": "相手から、からだを想像する",
+            "body": "贈る相手の好きなものが、いきものの主な姿の着想になります。"
+          },
+          {
+            "title": "あなたらしいパーツを添える",
+            "body": "贈り手の好きなものが、翼や角などの想像のパーツになります。"
+          },
+          {
+            "title": "彩りが生まれるのを見る",
+            "body": "色や模様は自動で生まれます。任意で添える写真も、見た目の着想になります。"
+          }
+        ],
+        "alt": "鮮やかな色と細かな模様を持つ、アレブリヘに着想を得たいきものを近くから描いたイラスト。"
+      },
+      "trinidad": {
+        "eyebrow": "トリニダード・トバゴ · 音楽",
+        "headline": "その人らしさを、祝う音に",
+        "lead": "言葉、リズム、発明が出会うトリニダード・トバゴ。カリプソ、ソカ、スティールパンには、それぞれ異なる歴史と役割があります。",
+        "facts": [
+          {
+            "label": "01 · 歌",
+            "title": "カリプソの言葉、ソカのリズム",
+            "body": "カリプソには機知や社会への批評が息づきます。ソカはロード・ショーティがカリプソとインド系カリブのリズムを組み合わせる実験から生まれ、「Indrani」が初期の重要な曲になりました。"
+          },
+          {
+            "label": "02 · 楽器",
+            "title": "金属から、メロディーへ",
+            "body": "スティールパンは、音楽ジャンルではなく、音階を奏でる打楽器です。トリニダードのカーニバルの共同体で、多くの人の工夫から発展。異なる音域のパンが集まるとスティールバンドになります。"
+          }
+        ],
+        "bridge": "musubiは名前と好きなものから、30秒のオリジナル曲を作ります。カリプソ風の呼び名、名前を音にしたスティールパン、歌声付きのオリジナル歌詞、ソカ風のリズムが一曲になります。",
+        "steps": [
+          {
+            "title": "カリプソ風のニックネームを",
+            "body": "名前と好きなものから、その人だけのステージネームが生まれます。"
+          },
+          {
+            "title": "スティールパンのモチーフを聴く",
+            "body": "名前の一文字ずつを音に変換。下の文字をタップして、音への変化を体験できます。"
+          },
+          {
+            "title": "30秒の一曲に",
+            "body": "相手の名前や好きなもの、贈る人の言葉を、ソカ風のリズムに乗せて歌います。"
+          }
+        ],
+        "alt": "湾曲した金属の表面と、音を分ける面を近くから描いたスティールパンのイラスト。"
+      }
+    }
+  },
+  "es": {
+    "nav": "Cultura e historias",
+    "back": "Volver",
+    "source": "Explorar las fuentes",
+    "gift": "Crear este regalo",
+    "sample": "Probar el ejemplo",
+    "tradition": "La tradición",
+    "interpretation": "Tu historia, de otra manera",
+    "illustration": "Ilustración inspirada en el oficio",
+    "chapters": {
+      "japan": {
+        "eyebrow": "Japón · Kanji y caligrafía",
+        "headline": "Un nombre, un gesto del pincel",
+        "lead": "El pincel transforma un carácter escrito en un gesto. La caligrafía japonesa reúne el significado de las palabras, el movimiento y la expresión personal.",
+        "facts": [
+          {
+            "label": "01 · Escritura",
+            "title": "El significado toma forma",
+            "body": "El shodō utiliza pincel, tinta, piedra de tinta y papel. Incluye kanji, kana y grabado de sellos. Importan tanto el carácter como la manera de escribirlo."
+          },
+          {
+            "label": "02 · Acabado",
+            "title": "Una pequeña huella del autor",
+            "body": "Los artistas usan sellos de firma, llamados rakkan-in, en pinturas y caligrafías. Estas marcas personales forman parte del arte de grabar sellos."
+          }
+        ],
+        "bridge": "musubi une el sonido del nombre con kanji de significado positivo en una sola obra. El lugar donde os conocisteis se convierte en un pequeño sello rojo dentro de la composición.",
+        "steps": [
+          {
+            "title": "Escuchar el nombre",
+            "body": "La pronunciación da el punto de partida a la interpretación en kanji."
+          },
+          {
+            "title": "La IA conecta sonido y significado",
+            "body": "Una propuesta de kanji conecta sonido y significado. Las lecturas creativas del nombre se explican."
+          },
+          {
+            "title": "Añadir dónde os conocisteis",
+            "body": "El texto del lugar de encuentro aparece tal como lo escribes en el sello decorativo que acompaña las letras."
+          }
+        ],
+        "alt": "Ilustración de trazos expresivos de pincel negro y una pequeña marca roja sobre papel con textura."
+      },
+      "scotland": {
+        "eyebrow": "Escocia · Tartán y vínculos",
+        "headline": "Historias que se entrelazan",
+        "lead": "El tartán nace de hilos cruzados y colores que se repiten. Sus patrones pueden expresar vínculos con familias, lugares, comunidades y las personas que los eligen.",
+        "facts": [
+          {
+            "label": "01 · Comunidad",
+            "title": "Un clan va más allá del apellido",
+            "body": "Los clanes crecieron mediante vínculos familiares, territoriales y de lealtad. Compartir apellido no prueba ascendencia. Un clan puede tener varios tartanes, incluidas versiones de gala y de caza."
+          },
+          {
+            "label": "02 · Patrón",
+            "title": "Un ritmo llamado sett",
+            "body": "El tartán repite franjas de colores en la urdimbre y la trama. El patrón se llama sett; el número de hilos registra el ancho de cada franja."
+          }
+        ],
+        "bridge": "musubi combina un vínculo de clan, colores documentados cuando están verificados, franjas inspiradas en nombres y acentos de color derivados de gustos. El patrón digital celebra un vínculo personal sin acreditar ascendencia ni registro oficial.",
+        "steps": [
+          {
+            "title": "Elegir un vínculo de clan",
+            "body": "Elige un vínculo para explorar. Los colores de referencia solo se usan cuando su origen está verificado."
+          },
+          {
+            "title": "Añadir nombres y gustos",
+            "body": "Los nombres dan ritmo a las franjas; los gustos inspiran automáticamente los acentos de color."
+          },
+          {
+            "title": "Ver el tejido",
+            "body": "El vínculo elegido y los detalles personales forman un patrón digital original."
+          }
+        ],
+        "alt": "Ilustración de un tartán tejido en primer plano, con franjas de colores cruzadas y textura visible."
+      },
+      "india": {
+        "eyebrow": "Bassi, Rajastán · Kaavad",
+        "headline": "Una historia detrás de cada puerta",
+        "lead": "En Bassi, Rajastán, unos santuarios de madera pintada guardan historias entre paneles con bisagras. Quien narra abre las puertas poco a poco y conduce al público de una escena a otra.",
+        "facts": [
+          {
+            "label": "01 · Lugar",
+            "title": "Un santuario pintado que viaja",
+            "body": "El Kaavad tiene raíces en Bassi, Rajastán. Carpinteros y pintores crean santuarios portátiles de madera; narradores-sacerdotes usan sus escenas para contar relatos religiosos y populares."
+          },
+          {
+            "label": "02 · Narración",
+            "title": "Abrir también es contar",
+            "body": "Las puertas revelan el relato por etapas. El espacio central alberga las figuras principales. La imagen, la voz y el orden de apertura construyen juntos la narración."
+          }
+        ],
+        "bridge": "musubi se inspira en el placer de abrir un Kaavad. Tres paneles digitales imaginan el mundo del destinatario, incorporan los gustos de quien regala y crean un encuentro ficticio entre ambos.",
+        "steps": [
+          {
+            "title": "Abrir su mundo",
+            "body": "El primer panel imagina un lugar lleno de las cosas favoritas de quien recibe el regalo."
+          },
+          {
+            "title": "Dejar entrar tu mundo",
+            "body": "El segundo panel incorpora los intereses de quien regala a ese mundo imaginado."
+          },
+          {
+            "title": "Encontrarse en una nueva historia",
+            "body": "El tercero inventa un encuentro entre ambos: una escena compartida de ficción creada para este regalo."
+          }
+        ],
+        "alt": "Ilustración de un Kaavad de madera pintada abierto, con pequeñas puertas y paneles narrativos de colores."
+      },
+      "mexico": {
+        "eyebrow": "México · Alebrijes",
+        "headline": "Una criatura tan singular como esa persona",
+        "lead": "Un ala inesperada, una cola insólita, un color intenso: los alebrijes dan cuerpo a la imaginación. Su historia conecta distintos creadores, materiales y lugares de México.",
+        "facts": [
+          {
+            "label": "01 · Ciudad de México",
+            "title": "Pedro Linares y la cartonería",
+            "body": "Pedro Linares creó seres fantásticos con papel y cartón en Ciudad de México. Los alebrijes combinan rasgos de diferentes animales con una decoración pintada de vivos colores."
+          },
+          {
+            "label": "02 · Oaxaca",
+            "title": "Otro material, otro oficio",
+            "body": "En Oaxaca, también se crean alebrijes mediante la talla en madera, por ejemplo en San Martín Tilcajete. Estas piezas pertenecen a un oficio distinto de la cartonería de Linares."
+          }
+        ],
+        "bridge": "musubi imagina una criatura digital cuyo cuerpo nace de los gustos del destinatario y cuyos rasgos adicionales reflejan a quien regala. Una foto opcional puede aportar inspiración visual.",
+        "steps": [
+          {
+            "title": "Imaginar su criatura",
+            "body": "Las cosas favoritas del destinatario inspiran el cuerpo principal de la criatura."
+          },
+          {
+            "title": "Añadir algo de ti",
+            "body": "Los intereses de quien regala inspiran alas, cuernos u otros detalles imaginativos."
+          },
+          {
+            "title": "Ver aparecer los colores",
+            "body": "Los colores y patrones surgen automáticamente. Una foto opcional puede aportar inspiración visual."
+          }
+        ],
+        "alt": "Ilustración en primer plano de una criatura fantástica inspirada en alebrijes, con colores vivos y patrones detallados."
+      },
+      "trinidad": {
+        "eyebrow": "Trinidad y Tobago · Música",
+        "headline": "Una personalidad hecha celebración",
+        "lead": "Palabras, ritmo e invención se encuentran en Trinidad y Tobago. El calipso, la soca y el steelpan tienen historias propias dentro de esta rica cultura musical.",
+        "facts": [
+          {
+            "label": "01 · Canción",
+            "title": "El calipso cuenta; la soca mueve",
+            "body": "El calipso da espacio al ingenio y la crítica social. La soca surgió de los experimentos de Lord Shorty con calipso y ritmos indocaribeños; Indrani fue un hito temprano."
+          },
+          {
+            "label": "02 · Instrumento",
+            "title": "El metal se vuelve melodía",
+            "body": "El steelpan es un instrumento de percusión afinado, no un género. Surgió de la experimentación colectiva en las comunidades del carnaval de Trinidad; una steelband reúne instrumentos de distintos registros."
+          }
+        ],
+        "bridge": "musubi crea una canción original de 30 segundos con nombres y gustos: un apodo inspirado en el calipso, notas de steelpan, letra cantada original y ritmo inspirado en la soca.",
+        "steps": [
+          {
+            "title": "Buscar un apodo de calipso",
+            "body": "Su nombre y sus gustos inspiran un nombre artístico divertido."
+          },
+          {
+            "title": "Escuchar el motivo de steelpan",
+            "body": "Cada letra del nombre corresponde a una nota. Toca las letras para escuchar la idea."
+          },
+          {
+            "title": "Una canción de 30 segundos",
+            "body": "La letra original canta su nombre, sus gustos y tu dedicatoria sobre un ritmo inspirado en la soca."
+          }
+        ],
+        "alt": "Ilustración de un steelpan en primer plano, con su superficie metálica curva y las zonas de las notas."
+      }
+    }
+  },
+  "pt": {
+    "nav": "Cultura e histórias",
+    "back": "Voltar",
+    "source": "Explorar as fontes",
+    "gift": "Criar este presente",
+    "sample": "Experimentar o exemplo",
+    "tradition": "A tradição",
+    "interpretation": "Sua história, de um novo jeito",
+    "illustration": "Ilustração inspirada no trabalho artesanal",
+    "chapters": {
+      "japan": {
+        "eyebrow": "Japão · Kanji e caligrafia",
+        "headline": "Um nome, um gesto do pincel",
+        "lead": "O pincel transforma um caractere escrito em um gesto. A caligrafia japonesa reúne o significado das palavras, o movimento e a expressão de cada pessoa.",
+        "facts": [
+          {
+            "label": "01 · Escrita",
+            "title": "O significado ganha forma",
+            "body": "O shodō utiliza pincel, tinta, pedra de tinta e papel. Inclui kanji, kana e gravação de selos. Tanto o caractere quanto a maneira de escrevê-lo importam."
+          },
+          {
+            "label": "02 · Acabamento",
+            "title": "Uma pequena marca de quem cria",
+            "body": "Artistas usam selos de assinatura, chamados rakkan-in, em pinturas e caligrafias. Essas marcas pessoais fazem parte da arte de gravar selos."
+          }
+        ],
+        "bridge": "A musubi combina o som do nome com kanji de significados positivos em uma única obra. O lugar do encontro vira um pequeno selo vermelho dentro da composição.",
+        "steps": [
+          {
+            "title": "Ouvir o nome",
+            "body": "A pronúncia dá o ponto de partida para a interpretação em kanji."
+          },
+          {
+            "title": "A IA une som e significado",
+            "body": "Uma proposta de kanji conecta som e significado. As leituras criativas do nome são explicadas."
+          },
+          {
+            "title": "Acrescentar onde vocês se conheceram",
+            "body": "O texto do lugar aparece exatamente como você o escreveu no selo decorativo que acompanha as letras."
+          }
+        ],
+        "alt": "Ilustração de pinceladas expressivas em preto e uma pequena marca vermelha sobre papel com textura."
+      },
+      "scotland": {
+        "eyebrow": "Escócia · Tartan e vínculos",
+        "headline": "Histórias que se entrelaçam",
+        "lead": "O tartan nasce de fios cruzados e cores que se repetem. Seus padrões podem expressar ligações com famílias, lugares, comunidades e as pessoas que os escolhem.",
+        "facts": [
+          {
+            "label": "01 · Comunidade",
+            "title": "Um clã vai além do sobrenome",
+            "body": "Os clãs cresceram por laços familiares, territoriais e de lealdade. Um sobrenome em comum não comprova descendência. Um clã pode ter vários tartans, incluindo versões de gala e caça."
+          },
+          {
+            "label": "02 · Padrão",
+            "title": "Um ritmo chamado sett",
+            "body": "O tartan repete listras coloridas na urdidura e na trama. O padrão se chama sett; a contagem dos fios registra a largura de cada listra."
+          }
+        ],
+        "bridge": "O musubi combina uma ligação de clã, cores de fontes verificadas quando disponíveis, listras inspiradas em nomes e detalhes coloridos derivados de preferências. O padrão digital celebra um vínculo pessoal sem comprovar ascendência ou registro oficial.",
+        "steps": [
+          {
+            "title": "Escolher uma ligação de clã",
+            "body": "Escolha uma ligação para explorar. As cores de referência só aparecem quando sua origem foi verificada."
+          },
+          {
+            "title": "Acrescentar nomes e preferências",
+            "body": "Os nomes dão ritmo às listras; as preferências inspiram automaticamente os detalhes coloridos."
+          },
+          {
+            "title": "Ver a trama",
+            "body": "A ligação escolhida e os detalhes pessoais formam um padrão digital original."
+          }
+        ],
+        "alt": "Ilustração de um tartan tecido em close, com listras coloridas cruzadas e a textura visível do tecido."
+      },
+      "india": {
+        "eyebrow": "Bassi, Rajastão · Kaavad",
+        "headline": "Uma história atrás de cada porta",
+        "lead": "Em Bassi, no Rajastão, santuários de madeira pintada guardam histórias entre painéis com dobradiças. Quem narra abre as portas aos poucos, conduzindo o público de uma cena à próxima.",
+        "facts": [
+          {
+            "label": "01 · Lugar",
+            "title": "Um santuário pintado que viaja",
+            "body": "O Kaavad tem raízes em Bassi, no Rajastão. Carpinteiros e pintores criam santuários portáteis de madeira; narradores-sacerdotes usam suas cenas para contar histórias religiosas e populares."
+          },
+          {
+            "label": "02 · Narrativa",
+            "title": "Abrir também é contar",
+            "body": "As portas revelam a narrativa em etapas. O espaço central abriga suas figuras principais. Imagem, voz e ordem de abertura constroem a história em conjunto."
+          }
+        ],
+        "bridge": "O musubi se inspira no prazer de abrir um Kaavad. Três painéis digitais imaginam o mundo de quem recebe, trazem as preferências de quem presenteia e criam um encontro fictício entre os dois.",
+        "steps": [
+          {
+            "title": "Abrir o mundo dessa pessoa",
+            "body": "O primeiro painel imagina um lugar cheio das coisas favoritas de quem recebe o presente."
+          },
+          {
+            "title": "Deixar seu mundo entrar",
+            "body": "O segundo painel traz os interesses de quem presenteia para esse mundo imaginado."
+          },
+          {
+            "title": "Encontrar-se em uma nova história",
+            "body": "O terceiro inventa um encontro entre vocês: uma cena compartilhada de ficção criada para este presente."
+          }
+        ],
+        "alt": "Ilustração de um Kaavad de madeira pintada aberto, com pequenas portas e painéis narrativos coloridos."
+      },
+      "mexico": {
+        "eyebrow": "México · Alebrijes",
+        "headline": "Uma criatura que só essa pessoa inspiraria",
+        "lead": "Uma asa inesperada, uma cauda incomum, uma cor intensa: os alebrijes dão corpo à imaginação. Sua história conecta diferentes criadores, materiais e lugares do México.",
+        "facts": [
+          {
+            "label": "01 · Cidade do México",
+            "title": "Pedro Linares e a cartonería",
+            "body": "Pedro Linares criou seres fantásticos de papel e papelão na Cidade do México. Chamados alebrijes, eles combinam traços de diferentes animais com pinturas de cores vibrantes."
+          },
+          {
+            "label": "02 · Oaxaca",
+            "title": "Outro material, outro ofício",
+            "body": "Em Oaxaca, também se criam alebrijes por meio da escultura em madeira, como em San Martín Tilcajete. Essas peças pertencem a uma prática artesanal diferente da cartonería de Linares."
+          }
+        ],
+        "bridge": "O musubi imagina uma criatura digital cujo corpo nasce das preferências de quem recebe e cujos detalhes adicionais refletem quem presenteia. Uma foto opcional pode oferecer inspiração visual.",
+        "steps": [
+          {
+            "title": "Imaginar a criatura dessa pessoa",
+            "body": "As coisas favoritas de quem recebe inspiram o corpo principal da criatura."
+          },
+          {
+            "title": "Acrescentar um pouco de você",
+            "body": "Os interesses de quem presenteia inspiram asas, chifres ou outros detalhes imaginativos."
+          },
+          {
+            "title": "Ver as cores aparecerem",
+            "body": "As cores e os padrões surgem automaticamente. Uma foto opcional pode oferecer inspiração visual."
+          }
+        ],
+        "alt": "Ilustração em close de uma criatura fantástica inspirada em alebrijes, com cores vivas e padrões detalhados."
+      },
+      "trinidad": {
+        "eyebrow": "Trinidad e Tobago · Música",
+        "headline": "Uma personalidade vira celebração",
+        "lead": "Palavras, ritmo e invenção se encontram em Trinidad e Tobago. O calipso, a soca e o steelpan têm histórias próprias dentro dessa rica cultura musical.",
+        "facts": [
+          {
+            "label": "01 · Canção",
+            "title": "O calipso conta; a soca movimenta",
+            "body": "O calipso acolhe o humor e o comentário social. A soca nasceu das experiências de Lord Shorty com calipso e ritmos indo-caribenhos; Indrani foi um marco inicial."
+          },
+          {
+            "label": "02 · Instrumento",
+            "title": "O metal se torna melodia",
+            "body": "O steelpan é um instrumento de percussão afinado, não um gênero. Surgiu da experimentação coletiva nas comunidades do carnaval de Trinidad; uma steelband reúne instrumentos de diferentes registros."
+          }
+        ],
+        "bridge": "A musubi cria uma música original de 30 segundos com nomes e gostos: apelido inspirado no calipso, motivo de steelpan, letra original cantada e ritmo inspirado na soca.",
+        "steps": [
+          {
+            "title": "Encontrar um apelido de calipso",
+            "body": "O nome e os gostos inspiram um nome artístico divertido."
+          },
+          {
+            "title": "Ouvir o motivo de steelpan",
+            "body": "Cada letra do nome corresponde a uma nota. Toque nas letras para ouvir a ideia."
+          },
+          {
+            "title": "Uma música de 30 segundos",
+            "body": "A letra original canta o nome, os gostos e sua dedicatória sobre um ritmo inspirado na soca."
+          }
+        ],
+        "alt": "Ilustração de um steelpan em close, mostrando a superfície metálica curva e as áreas das notas."
+      }
+    }
+  },
+  "hi": {
+    "nav": "संस्कृति और कहानियाँ",
+    "back": "वापस",
+    "source": "स्रोत देखें",
+    "gift": "यह उपहार बनाएँ",
+    "sample": "नमूना आज़माएँ",
+    "tradition": "परंपरा की कहानी",
+    "interpretation": "आपकी कहानी, एक नए रूप में",
+    "illustration": "शिल्प से प्रेरित चित्र",
+    "chapters": {
+      "japan": {
+        "eyebrow": "जापान · कांजी और सुलेख",
+        "headline": "नाम में बसता ब्रश का एक भाव",
+        "lead": "ब्रश लिखे हुए अक्षर को एक भाव देता है। जापानी सुलेख में शब्दों के अर्थ, हाथ की गति और कलाकार की अपनी अभिव्यक्ति साथ आते हैं।",
+        "facts": [
+          {
+            "label": "01 · लेखन",
+            "title": "अर्थ को मिलता आकार",
+            "body": "शोदो में ब्रश, स्याही, स्याही घिसने का पत्थर और कागज़ इस्तेमाल होते हैं। इसमें कांजी, काना और मुहर की नक्काशी शामिल हैं। अक्षर और उसे लिखने का ढंग, दोनों मायने रखते हैं।"
+          },
+          {
+            "label": "02 · पहचान",
+            "title": "रचने वाले का एक छोटा निशान",
+            "body": "कलाकार चित्रों और सुलेख पर रक्कान-इन नाम की हस्ताक्षर मुहरें लगाते हैं। ये निजी निशान मुहरों पर नक्काशी की व्यापक कला का हिस्सा हैं।"
+          }
+        ],
+        "bridge": "musubi नाम की ध्वनि और कांजी के अर्थ को जोड़कर एक कलाकृति बनाता है। मिलने की जगह का लिखा हुआ नाम उसी रचना में छोटी लाल मुहर बनता है।",
+        "steps": [
+          {
+            "title": "नाम की ध्वनि सुनें",
+            "body": "उच्चारण, कांजी में नाम के रूपांतरण का शुरुआती बिंदु है।"
+          },
+          {
+            "title": "एआई ध्वनि और अर्थ जोड़े",
+            "body": "कांजी का एक रूप नाम की ध्वनि और सकारात्मक अर्थ जोड़ता है। नाम के रचनात्मक उच्चारण की व्याख्या भी मिलती है।"
+          },
+          {
+            "title": "मुलाकात की जगह जोड़ें",
+            "body": "आपकी मुलाकात की जगह का लिखा हुआ पाठ, बिना बदलाव, अक्षरों के साथ सजावटी मुहर में आता है।"
+          }
+        ],
+        "alt": "बनावट वाले कागज़ पर काले ब्रश की भावपूर्ण रेखाओं और छोटे लाल निशान का चित्र।"
+      },
+      "scotland": {
+        "eyebrow": "स्कॉटलैंड · टार्टन और जुड़ाव",
+        "headline": "धागों में एक-दूसरे से जुड़ती कहानियाँ",
+        "lead": "टार्टन आड़े-तिरछे मिलते धागों और दोहराते रंगों से बनता है। इसके पैटर्न परिवारों, जगहों, समुदायों और उन्हें चुनने वाले लोगों से जुड़ाव व्यक्त कर सकते हैं।",
+        "facts": [
+          {
+            "label": "01 · समुदाय",
+            "title": "क्लैन केवल एक उपनाम नहीं",
+            "body": "क्लैन परिवार, क्षेत्र और निष्ठा के संबंधों से बने समुदाय थे। एक जैसा उपनाम वंश का प्रमाण नहीं है। एक क्लैन के कई टार्टन हो सकते हैं, जैसे औपचारिक पोशाक और शिकार के लिए बने रूप।"
+          },
+          {
+            "label": "02 · पैटर्न",
+            "title": "सेट कहलाती रंगों की लय",
+            "body": "टार्टन में रंगीन धारियाँ ताने और बाने में दोहराई जाती हैं। इस पैटर्न को सेट कहते हैं। हर धारी की चौड़ाई उसके धागों की संख्या से दर्ज होती है।"
+          }
+        ],
+        "bridge": "musubi चुने हुए क्लैन से जुड़ाव, उपलब्ध होने पर सत्यापित रंग, नामों से धारियाँ और पसंद से रंगीन विवरण जोड़ता है। यह डिजिटल पैटर्न निजी संबंध का जश्न है, वंश या आधिकारिक पंजीकरण का प्रमाण नहीं।",
+        "steps": [
+          {
+            "title": "क्लैन से जुड़ाव चुनें",
+            "body": "अपना जुड़ाव चुनें। संदर्भ के रंग तभी इस्तेमाल होते हैं जब उनके स्रोत की पुष्टि हो।"
+          },
+          {
+            "title": "नाम और पसंद जोड़ें",
+            "body": "नाम धारियों की लय तय करते हैं; पसंद से रंगीन विवरण अपने-आप बनते हैं।"
+          },
+          {
+            "title": "बुनावट उभरती देखें",
+            "body": "चुना हुआ जुड़ाव और निजी विवरण मिलकर एक मौलिक डिजिटल पैटर्न बनाते हैं।"
+          }
+        ],
+        "alt": "बुने हुए टार्टन का नज़दीकी चित्र, जिसमें रंगीन धारियाँ और कपड़े की बनावट दिखती है।"
+      },
+      "india": {
+        "eyebrow": "बस्सी, राजस्थान · कावड़",
+        "headline": "हर छोटे दरवाज़े के पीछे एक कहानी",
+        "lead": "राजस्थान के बस्सी में चित्रित लकड़ी के कावड़ अपनी खुलने वाली पट्टियों में कहानियाँ सँजोते हैं। कथावाचक उन्हें धीरे-धीरे खोलकर श्रोताओं को एक दृश्य से दूसरे तक ले जाता है।",
+        "facts": [
+          {
+            "label": "01 · स्थान",
+            "title": "साथ चलने वाला चित्रित मंदिर",
+            "body": "कावड़ की जड़ें राजस्थान के बस्सी में हैं। बढ़ई और चित्रकार लकड़ी के ये छोटे, पोर्टेबल मंदिर बनाते हैं। कथावाचक-पुजारी इनके चित्रों से धार्मिक और लोक कथाएँ सुनाते हैं।"
+          },
+          {
+            "label": "02 · कथन",
+            "title": "खुलने का क्रम भी कहानी है",
+            "body": "कई दरवाज़े कथा को चरणों में सामने लाते हैं। भीतर का मध्य भाग प्रमुख पात्रों को जगह देता है। चित्र, आवाज़ और खोलने का क्रम मिलकर कहानी कहते हैं।"
+          }
+        ],
+        "bridge": "musubi कावड़ खोलने के आनंद से प्रेरणा लेता है। तीन डिजिटल पट्टियाँ पाने वाले की पसंद की दुनिया रचती हैं, देने वाले की पसंद उसमें लाती हैं, और दोनों की एक काल्पनिक मुलाकात दिखाती हैं।",
+        "steps": [
+          {
+            "title": "उनकी दुनिया खोलें",
+            "body": "पहली पट्टी में उपहार पाने वाले की पसंदीदा चीज़ों से भरी एक काल्पनिक जगह बनती है।"
+          },
+          {
+            "title": "अपनी दुनिया को आने दें",
+            "body": "दूसरी पट्टी उस काल्पनिक दुनिया में उपहार देने वाले की रुचियाँ लाती है।"
+          },
+          {
+            "title": "नई कहानी में मिलें",
+            "body": "तीसरी पट्टी आपकी एक मुलाकात गढ़ती है: इस उपहार के लिए बनाया गया साझा काल्पनिक दृश्य।"
+          }
+        ],
+        "alt": "खुले हुए चित्रित लकड़ी के कावड़ का चित्र, जिसमें छोटे दरवाज़े और रंगीन कथा-पट्टियाँ हैं।"
+      },
+      "mexico": {
+        "eyebrow": "मेक्सिको · अलेब्रिहे",
+        "headline": "उनसे प्रेरित, कल्पना का अनोखा जीव",
+        "lead": "एक अनोखा पंख, अनजानी पूँछ, चमकता रंग: अलेब्रिहे कल्पना को शरीर देते हैं। इनके इतिहास में मेक्सिको के अलग-अलग कलाकार, सामग्री और स्थान जुड़े हैं।",
+        "facts": [
+          {
+            "label": "01 · मेक्सिको सिटी",
+            "title": "पेद्रो लिनारेस और कार्तोनेरिया",
+            "body": "पेद्रो लिनारेस ने मेक्सिको सिटी में कागज़ और गत्ते से काल्पनिक जीव बनाए। अलेब्रिहे कहलाने वाले इन जीवों में अलग-अलग जानवरों के अंग और चमकीले चित्रित रंग मिलते हैं।"
+          },
+          {
+            "label": "02 · ओआहाका",
+            "title": "अलग सामग्री, अलग शिल्प",
+            "body": "ओआहाका के कलाकार लकड़ी तराशकर भी अलेब्रिहे बनाते हैं, जैसे सान मार्तीन तिलकाहेते में। लकड़ी की ये कृतियाँ लिनारेस की कागज़ वाली कार्तोनेरिया से अलग शिल्प-परंपरा की हैं।"
+          }
+        ],
+        "bridge": "musubi एक डिजिटल जीव की कल्पना करता है। उसका शरीर पाने वाले की पसंद से और अतिरिक्त अंग देने वाले की पसंद से प्रेरित होते हैं। चाहें तो तस्वीर भी दृश्य प्रेरणा दे सकती है।",
+        "steps": [
+          {
+            "title": "उनके जीव की कल्पना करें",
+            "body": "पाने वाले की पसंदीदा चीज़ें जीव के मुख्य शरीर की प्रेरणा बनती हैं।"
+          },
+          {
+            "title": "अपनी झलक जोड़ें",
+            "body": "देने वाले की रुचियाँ पंख, सींग या दूसरे कल्पनाशील अंगों की प्रेरणा बनती हैं।"
+          },
+          {
+            "title": "रंग उभरते देखें",
+            "body": "रंग और पैटर्न अपने-आप बनते हैं। चाहें तो तस्वीर भी दृश्य प्रेरणा दे सकती है।"
+          }
+        ],
+        "alt": "अलेब्रिहे से प्रेरित काल्पनिक जीव का नज़दीकी चित्र, जिसमें चमकीले रंग और बारीक पैटर्न हैं।"
+      },
+      "trinidad": {
+        "eyebrow": "त्रिनिदाद और टोबैगो · संगीत",
+        "headline": "एक शख्सियत, जश्न की एक धुन",
+        "lead": "त्रिनिदाद और टोबैगो में शब्द, लय और नए प्रयोग मिलते हैं। यहाँ की समृद्ध संगीत संस्कृति में कैलिप्सो, सोका और स्टीलपैन, तीनों की अपनी अलग कहानियाँ हैं।",
+        "facts": [
+          {
+            "label": "01 · गीत",
+            "title": "कैलिप्सो के बोल, सोका की लय",
+            "body": "कैलिप्सो में चतुर हास्य और सामाजिक टिप्पणी की जगह है। लॉर्ड शॉर्टी के कैलिप्सो और भारतीय-कैरिबियाई लयों को मिलाने वाले प्रयोगों से सोका उभरा। उनका गीत इंद्राणी एक शुरुआती पड़ाव बना।"
+          },
+          {
+            "label": "02 · वाद्य",
+            "title": "धातु से निकलती धुन",
+            "body": "स्टीलपैन सुरों वाला तालवाद्य है, संगीत की शैली नहीं। त्रिनिदाद के कार्निवल समुदायों के सामूहिक प्रयोगों से यह विकसित हुआ। अलग-अलग स्वर-सीमाओं वाले पैन मिलकर स्टीलबैंड बनाते हैं।"
+          }
+        ],
+        "bridge": "musubi नाम और पसंद से 30 सेकंड का मौलिक गीत बनाता है: कैलिप्सो से प्रेरित उपनाम, नाम से बनी स्टीलपैन धुन, मौलिक गाए हुए बोल और सोका से प्रेरित ताल।",
+        "steps": [
+          {
+            "title": "कैलिप्सो का उपनाम खोजें",
+            "body": "नाम और पसंद से एक मज़ेदार मंचीय नाम बनता है।"
+          },
+          {
+            "title": "स्टीलपैन की धुन सुनें",
+            "body": "नाम का हर अक्षर एक सुर बनता है। नीचे अक्षर छूकर इसका विचार सुनें।"
+          },
+          {
+            "title": "30 सेकंड का एक गीत",
+            "body": "मौलिक बोल उनके नाम, पसंद और आपके संदेश को सोका से प्रेरित ताल पर गाते हैं।"
+          }
+        ],
+        "alt": "स्टीलपैन का नज़दीकी चित्र, जिसमें धातु की घुमावदार सतह और अलग-अलग सुरों के हिस्से दिखते हैं।"
+      }
+    }
+  }
+}

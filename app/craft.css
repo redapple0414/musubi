@@ -1,0 +1,569 @@
+/* Layout, typography and materials vary; navigation and form semantics stay consistent. */
+.culture-shell .brand {
+  gap: 10px;
+  font:
+    400 34px Georgia,
+    serif;
+  letter-spacing: -1px;
+}
+.culture-shell .brand .musubi-mark {
+  width: 50px;
+  height: 50px;
+  padding: 0;
+  background: transparent;
+  object-fit: contain;
+  border-radius: 0;
+}
+.culture-shell .topbar {
+  min-height: 88px;
+  height: auto;
+  padding: 16px 0;
+}
+.studio-journey {
+  display: flex;
+  align-items: stretch;
+  gap: 0;
+  margin: 12px 0 28px;
+  border-bottom: 1px solid color-mix(in srgb, currentColor 22%, transparent);
+}
+.studio-journey > button,
+.studio-journey > .journey-last {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 10px;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font-size: 14px;
+  text-align: left;
+  line-height: 1.35;
+  opacity: 0.62;
+  border-bottom: 3px solid transparent;
+}
+.studio-journey > [aria-current='step'] {
+  opacity: 1;
+  border-bottom-color: var(--secondary);
+  font-weight: 600;
+}
+.studio-journey > * > span {
+  font:
+    italic 17px Georgia,
+    serif;
+  flex: none;
+}
+.culture-details {
+  margin-top: 22px;
+  border-top: 1px solid var(--border);
+  padding-top: 16px;
+}
+.culture-details summary {
+  font-size: 14px;
+  cursor: pointer;
+  font-weight: 600;
+  min-height: 40px;
+  line-height: 1.5;
+}
+.culture-details summary:focus-visible {
+  outline: 3px solid var(--secondary);
+  outline-offset: 3px;
+}
+.culture-shell .make-head {
+  margin-bottom: 28px;
+  min-height: 170px;
+}
+.culture-shell .profile-note {
+  line-height: 1.6;
+}
+.culture-shell .field {
+  margin-top: 20px;
+}
+.culture-shell .form-layout > form > .primary {
+  position: sticky;
+  bottom: 16px;
+  z-index: 2;
+}
+.culture-shell .primary {
+  min-height: 56px;
+}
+.culture-japan {
+  --display: 'Yu Mincho', 'Hiragino Mincho ProN', Georgia, serif;
+}
+.culture-japan .make-head {
+  display: grid;
+  grid-template-columns: 1fr 94px;
+  min-height: 180px;
+  border-bottom: 1px solid #c5bba9;
+  padding: 18px 0 28px;
+  gap: 28px;
+}
+.culture-japan .make-head h1 {
+  line-height: 1.5;
+  font-size: clamp(32px, 4vw, 50px);
+}
+.culture-japan .masthead-art {
+  width: 84px;
+  height: 165px;
+  outline: none;
+  border: 4px solid #fff;
+  box-shadow: 4px 4px 0 #c6bca6;
+  margin: auto;
+}
+.culture-japan .profile-layout,
+.culture-japan .form-layout {
+  grid-template-columns: minmax(0, 1.4fr) minmax(220px, 0.6fr);
+  gap: 70px;
+}
+.culture-japan .form-card {
+  background: transparent;
+  padding: 8px 0 28px;
+  border: none;
+  box-shadow: none;
+}
+.culture-japan .field input {
+  background: #fffdf8;
+  border: 0;
+  border-bottom: 1px solid #ae9e84;
+  padding-left: 10px;
+  border-radius: 0;
+}
+.culture-japan .form-step {
+  border-bottom: 0;
+}
+.culture-japan .root-card {
+  padding: 8px 0 20px 25px;
+  background: transparent;
+  border: 0;
+  border-left: 1px solid #c5bba9;
+  box-shadow: none;
+}
+.culture-japan .kanji-gallery {
+  width: min(100%, 540px);
+  margin: auto;
+  padding: 32px;
+  background: #d7cfbc;
+  border: 1px solid #b6a88b;
+  box-shadow: 0 20px 45px #3c2f221c;
+}
+.culture-japan .kanji-gallery img {
+  border: 0;
+  box-shadow: 0 3px 20px #41342518;
+}
+.culture-japan .art-colophon,
+.culture-japan .art-caption {
+  color: #61513b;
+}
+.culture-japan .result-layout {
+  grid-template-columns: minmax(0, 1.2fr) minmax(260px, 0.8fr);
+  gap: 50px;
+}
+.culture-scotland .make-head {
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  gap: 32px;
+  padding: 24px;
+  background: #123331;
+  border-top: 5px solid #b59a58;
+  border-bottom: 1px solid #b59a58;
+}
+.culture-scotland .make-head > div:first-child {
+  grid-column: 2;
+  grid-row: 1;
+}
+.culture-scotland .masthead-art {
+  grid-column: 1;
+  grid-row: 1;
+  width: 170px;
+  height: 148px;
+  outline: 1px solid #b59a58;
+  outline-offset: 5px;
+  border: 0;
+  box-shadow: none;
+}
+.culture-scotland .profile-layout,
+.culture-scotland .form-layout {
+  grid-template-columns: minmax(0, 1.3fr) minmax(230px, 0.7fr);
+  gap: 0;
+  padding: 8px;
+  background: #cec4ae;
+}
+.culture-scotland .profile-layout > .form-card,
+.culture-scotland .form-layout > form {
+  border: 0;
+  border-right: 1px dashed #99835f;
+  margin: 0;
+  border-radius: 0;
+  background: #f8f3e7;
+  padding: 28px;
+}
+.culture-scotland .form-layout > form > .form-card {
+  padding: 0;
+  border: 0;
+  box-shadow: none;
+  background: transparent;
+}
+.culture-scotland .root-card {
+  margin: 0;
+  background: #e9e2cf;
+  border: 0;
+  border-radius: 0;
+  padding: 28px;
+  position: static;
+}
+.culture-scotland .form-step > h2 {
+  font-variant: small-caps;
+  letter-spacing: 0.7px;
+}
+.culture-scotland .field input {
+  border-radius: 0;
+  border-width: 0 0 1px;
+  background: #fffdf7;
+}
+.culture-india .make-head {
+  display: grid;
+  grid-template-columns: 1fr 120px;
+  gap: 25px;
+  background: #5b251b;
+  padding: 25px 28px;
+  border: 3px double #daa750;
+  text-align: left;
+}
+.culture-india .make-head h1 {
+  color: #ffe5a8;
+}
+.culture-india .masthead-art {
+  width: 114px;
+  height: 170px;
+  border: 5px double #d4a047;
+  border-radius: 65px 65px 0 0;
+  box-shadow: none;
+}
+.culture-india .profile-layout,
+.culture-india .form-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(220px, 0.6fr);
+  gap: 14px;
+  background: #b77937;
+  padding: 14px;
+  border: 5px double #edc57b;
+}
+.culture-india .form-card {
+  margin: 0;
+  border: 3px double #b98043;
+  border-radius: 4px;
+  background: #fff4db;
+  padding: 28px;
+}
+.culture-india .root-card {
+  position: static;
+  margin: 0;
+  border: 3px double #b98043;
+  border-radius: 4px;
+  background: #f0dba8;
+  padding: 25px;
+}
+.culture-india .form-layout form > .primary {
+  margin-top: 16px;
+}
+.culture-india .kaavad {
+  padding: 26px;
+  background: #f5ddaf;
+}
+.culture-mexico .make-head {
+  display: grid;
+  grid-template-columns: 1fr 180px;
+  gap: 25px;
+  background: #f08356;
+  color: #173f45;
+  padding: 28px 32px;
+  border: 0;
+  border-radius: 0 45px 0 0;
+  border-left: 12px solid #e0bc41;
+}
+.culture-mexico .make-head .eyebrow {
+  color: #1e4446;
+}
+.culture-mexico .masthead-art {
+  width: 165px;
+  height: 165px;
+  transform: rotate(3deg);
+  border: 7px solid #fff0d2;
+  box-shadow: 8px 8px 0 #023e52;
+  border-radius: 8px;
+}
+.culture-mexico .profile-layout,
+.culture-mexico .form-layout {
+  grid-template-columns: minmax(0, 1.4fr) minmax(230px, 0.6fr);
+  gap: 30px;
+}
+.culture-mexico .form-card {
+  border: 0;
+  border-radius: 0 28px 0 28px;
+  background: #fff8e9;
+  box-shadow: 7px 7px 0 #dcbb4c;
+}
+.culture-mexico .root-card {
+  background: #e8c348;
+  border: 0;
+  border-radius: 28px 0 28px 0;
+  box-shadow: 7px 7px 0 #df764e;
+}
+.culture-mexico .result-layout {
+  padding: 24px;
+  background: #063c51;
+  border: 1px solid #15728a;
+  border-radius: 22px;
+  gap: 28px;
+}
+.culture-mexico .art-result {
+  border: 7px solid #f0c552;
+  border-radius: 20px;
+  background: #f9f1e3;
+  box-shadow: 6px 6px 0 #e87d52;
+}
+.culture-trinidad .make-head {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  gap: 30px;
+  min-height: 205px;
+  background: #1c1225;
+  padding: 25px;
+  border: 1px solid #785684;
+  border-radius: 28px;
+}
+.culture-trinidad .make-head > div:first-child {
+  grid-column: 2;
+  grid-row: 1;
+}
+.culture-trinidad .masthead-art {
+  grid-column: 1;
+  grid-row: 1;
+  width: 135px;
+  height: 135px;
+  border: 6px double #cba453;
+  border-radius: 50%;
+  box-shadow: 0 0 0 8px #67447733;
+}
+.culture-trinidad .make-head h1 {
+  font-size: clamp(32px, 4vw, 50px);
+  color: #eed599;
+}
+.culture-trinidad .profile-layout,
+.culture-trinidad .form-layout {
+  grid-template-columns: minmax(0, 1.4fr) minmax(230px, 0.6fr);
+  gap: 20px;
+}
+.culture-trinidad .form-card {
+  background: #35223f;
+  color: #fff0d0;
+  border: 1px solid #785984;
+  border-radius: 22px;
+}
+.culture-trinidad .form-step,
+.culture-trinidad .field > span {
+  color: #fff0d0;
+}
+.culture-trinidad .form-step {
+  border-color: #795a86;
+}
+.culture-trinidad .field input {
+  background: #23162b;
+  color: #fff8e6;
+  border-color: #95779d;
+  border-radius: 10px;
+}
+.culture-trinidad .form-card .profile-note,
+.culture-trinidad .field small {
+  color: #dbcbdf;
+}
+.culture-trinidad .primary {
+  background: #ddbc77;
+  color: #2d2035;
+  border-radius: 40px;
+}
+.culture-trinidad .root-card {
+  background: #e6c480;
+  color: #29202e;
+  border: 0;
+  border-radius: 22px;
+}
+.culture-trinidad .song-box {
+  background: #35223f;
+  color: #fff0d0;
+  border: 1px solid #92704c;
+  border-top: 6px solid #ceab63;
+  border-radius: 24px;
+}
+.culture-trinidad .song-box blockquote,
+.culture-trinidad .song-box .profile-note {
+  color: #fff0d0;
+}
+.culture-trinidad .audio-placeholder {
+  width: 100%;
+  background: #20162a;
+  color: #f5db9b;
+  padding: 70px 25px;
+}
+@media (max-width: 850px) {
+  .culture-shell .profile-layout,
+  .culture-shell .form-layout,
+  .culture-japan .result-layout {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+  .culture-scotland .profile-layout,
+  .culture-scotland .form-layout {
+    gap: 0;
+  }
+  .culture-scotland .profile-layout > .form-card,
+  .culture-scotland .form-layout > form {
+    border-right: 0;
+    border-bottom: 1px dashed #99835f;
+  }
+  .culture-shell .root-card {
+    position: static;
+  }
+  .culture-scotland .make-head {
+    grid-template-columns: 125px 1fr;
+  }
+  .culture-scotland .masthead-art {
+    width: 115px;
+  }
+}
+@media (max-width: 600px) {
+  .culture-shell {
+    padding: 0 18px;
+  }
+  .culture-shell .brand {
+    font-size: 30px;
+    gap: 7px;
+  }
+  .culture-shell .brand .musubi-mark {
+    width: 40px;
+    height: 40px;
+  }
+  .culture-shell .topbar {
+    min-height: 78px;
+    padding: 12px 0;
+  }
+  .studio-journey {
+    margin: 8px 0 18px;
+  }
+  .studio-journey > button,
+  .studio-journey > .journey-last {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 10px 7px;
+    font-size: 12px;
+    gap: 5px;
+  }
+  .studio-journey > * > span {
+    font-size: 15px;
+  }
+  .culture-shell .make-head {
+    margin-bottom: 22px;
+    min-height: 155px;
+  }
+  .culture-shell .make-head h1 {
+    font-size: 28px;
+  }
+  .culture-shell .make-head p {
+    font-size: 14px;
+  }
+  .culture-japan .make-head {
+    grid-template-columns: 1fr 60px;
+    gap: 20px;
+    padding: 10px 0 22px;
+  }
+  .culture-japan .masthead-art {
+    width: 56px;
+    height: 120px;
+    border-width: 2px;
+  }
+  .culture-japan .form-card {
+    padding: 0 0 20px;
+  }
+  .culture-japan .root-card {
+    padding: 8px 0 15px 18px;
+  }
+  .culture-japan .kanji-gallery {
+    padding: 18px;
+  }
+  .culture-scotland .make-head {
+    grid-template-columns: 70px 1fr;
+    gap: 18px;
+    padding: 20px 15px;
+  }
+  .culture-scotland .masthead-art {
+    width: 60px;
+    height: 118px;
+    outline-offset: 3px;
+  }
+  .culture-scotland .profile-layout > .form-card,
+  .culture-scotland .form-layout > form,
+  .culture-scotland .root-card {
+    padding: 20px;
+  }
+  .culture-india .make-head {
+    grid-template-columns: 1fr 66px;
+    gap: 15px;
+    padding: 20px 15px;
+  }
+  .culture-india .masthead-art {
+    width: 63px;
+    height: 116px;
+    border-width: 3px;
+  }
+  .culture-india .profile-layout,
+  .culture-india .form-layout {
+    padding: 8px;
+    gap: 12px;
+  }
+  .culture-india .form-card,
+  .culture-india .root-card {
+    padding: 18px;
+  }
+  .culture-mexico .make-head {
+    grid-template-columns: 1fr 68px;
+    gap: 20px;
+    padding: 20px 15px;
+    border-left-width: 6px;
+    border-radius: 0 30px 0 0;
+  }
+  .culture-mexico .masthead-art {
+    width: 64px;
+    height: 108px;
+    border-width: 3px;
+    box-shadow: 5px 5px 0 #023e52;
+  }
+  .culture-mexico .form-card,
+  .culture-mexico .root-card {
+    padding: 22px;
+    box-shadow: 4px 4px 0 #dcbb4c;
+  }
+  .culture-mexico .result-layout {
+    padding: 12px;
+    gap: 20px;
+  }
+  .culture-trinidad .make-head {
+    grid-template-columns: 70px 1fr;
+    gap: 18px;
+    padding: 20px 15px;
+    border-radius: 20px;
+  }
+  .culture-trinidad .masthead-art {
+    width: 62px;
+    height: 62px;
+    border-width: 3px;
+    box-shadow: 0 0 0 5px #67447733;
+  }
+  .culture-trinidad .form-card,
+  .culture-trinidad .root-card {
+    padding: 22px;
+  }
+  .culture-shell .form-layout > form > .primary {
+    bottom: calc(12px + env(safe-area-inset-bottom));
+    box-shadow: 0 8px 24px #0003;
+  }
+}

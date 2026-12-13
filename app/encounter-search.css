@@ -1,0 +1,142 @@
+.culture-shell .encounter-collection[data-view] > .people-view-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-areas:
+    'heading toggle'
+    'search search';
+  gap: 12px 16px;
+  margin-bottom: 20px;
+}
+.culture-shell .people-view-header > .simple-collection-heading {
+  grid-area: heading;
+  min-width: 0;
+  margin: 0;
+}
+.culture-shell .people-view-header > .people-toolbar {
+  grid-area: toggle;
+  justify-self: end;
+  margin: 0;
+}
+.culture-shell .people-search-row {
+  grid-area: search;
+  min-width: 0;
+  width: 100%;
+}
+.culture-shell .encounter-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 48px;
+  margin: 0;
+  padding: 0 6px 0 14px;
+  border: 1px solid #ded5cc;
+  border-radius: 14px;
+  background: #fffdfb;
+  color: #785746;
+}
+.culture-shell .encounter-search > svg {
+  flex: none;
+}
+.culture-shell .encounter-search > input {
+  flex: 1;
+  width: 0;
+  min-width: 0;
+  min-height: 46px;
+  margin: 0;
+  padding: 10px 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: #49382f;
+  font: 400 14px/1.5 var(--font-sans, sans-serif);
+  box-shadow: none;
+}
+.culture-shell .encounter-search > input:focus {
+  outline: none;
+  box-shadow: none;
+}
+.culture-shell .encounter-search:focus-within {
+  outline: 2px solid #a37b65;
+  outline-offset: 2px;
+}
+.culture-shell .encounter-search > input::placeholder {
+  color: #806f63;
+  opacity: 1;
+}
+.culture-shell .encounter-search > input::-webkit-search-cancel-button {
+  display: none;
+}
+.culture-shell .encounter-search > button {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 44px;
+  min-width: 44px;
+  min-height: 44px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  color: #785746;
+}
+.culture-shell .encounter-search > button:focus-visible {
+  outline: 2px solid #a37b65;
+  outline-offset: -2px;
+}
+.culture-shell .encounter-search-empty {
+  grid-column: 1 / -1;
+  width: 100%;
+  margin: -8px 0 20px;
+  color: #6f5b4e;
+  font-size: 14px;
+  line-height: 1.6;
+}
+.culture-shell.encounter-page
+  .encounter-collection[data-view='map']
+  .encounter-search {
+  margin: 0;
+  pointer-events: auto;
+  box-shadow: 0 2px 12px #483b340b;
+}
+.culture-shell.encounter-page
+  .encounter-collection[data-view='map']
+  .encounter-search-empty {
+  flex: none;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0;
+  padding: 8px 12px;
+  border-radius: 12px;
+  background: #fffffff2;
+}
+/* Reserve the real toolbar height so northern markers cannot sit under it. */
+.culture-shell.encounter-page .encounter-collection[data-view='map'] {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+}
+.culture-shell.encounter-page
+  .encounter-collection[data-view='map']
+  > .people-view-header {
+  position: relative;
+  inset: auto;
+  margin: 0;
+  padding: 12px max(16px, env(safe-area-inset-right)) 12px
+    max(16px, env(safe-area-inset-left));
+  pointer-events: auto;
+}
+.culture-shell.encounter-page
+  .encounter-collection[data-view='map']
+  > .encounter-atlas.compact-atlas {
+  position: relative;
+  inset: auto;
+  min-height: 0;
+}
+
+@media (min-width: 800px) {
+  .culture-shell .encounter-collection[data-view] > .people-view-header {
+    grid-template-columns: auto minmax(240px, 1fr) auto;
+    grid-template-areas: 'heading search toggle';
+  }
+}

@@ -1,0 +1,61 @@
+.social-profiles {
+  min-width: 0;
+  width: 100%;
+  margin: 24px 0;
+  text-align: left;
+}
+.social-profiles h2 {
+  margin: 0 0 12px;
+  color: var(--ink, #503a31);
+  font-size: 1rem;
+  font-weight: 600;
+}
+.social-profile-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.social-profile-links > a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex: 1 1 170px;
+  gap: 14px;
+  min-width: 0;
+  min-height: 58px;
+  max-width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #cdbeb3;
+  border-radius: 16px;
+  background: #ffffffda;
+  color: #62483a;
+  text-decoration: none;
+  transition:
+    background 150ms ease,
+    border-color 150ms ease;
+}
+.social-profile-links > a:hover {
+  background: #fff8ef;
+  border-color: #8e6b57;
+}
+.social-profile-links > a:focus-visible {
+  outline: 3px solid #947157;
+  outline-offset: 3px;
+}
+.social-profile-links > a > svg {
+  flex-shrink: 0;
+}
+.social-profile-copy {
+  display: grid;
+  gap: 3px;
+  min-width: 0;
+}
+.social-profile-copy > strong {
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+.social-profile-copy > span {
+  color: #705e53;
+  font-size: 0.82rem;
+  overflow-wrap: anywhere;
+}

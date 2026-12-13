@@ -1,0 +1,102 @@
+.culture-shell .gift-culture-step-extras {
+  display: grid;
+  min-width: 0;
+  gap: 10px;
+  margin-top: 24px;
+}
+.culture-shell .gift-culture-step-extras > details {
+  min-width: 0;
+  border: 1px solid #e5dcd3;
+  border-radius: 14px;
+  background: #fffdfb;
+}
+.gift-culture-step-extras > details > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 48px;
+  padding: 12px 14px;
+  color: #785746;
+  font:
+    500 14px/1.5 Arial,
+    sans-serif;
+  cursor: pointer;
+  list-style: none;
+}
+.gift-culture-step-extras > details > summary::-webkit-details-marker {
+  display: none;
+}
+.gift-culture-step-extras > details > summary:focus-visible {
+  outline: 2px solid #967766;
+  outline-offset: 2px;
+}
+.gift-culture-step-extras > details[open] > summary > svg {
+  transform: rotate(180deg);
+}
+.culture-step-facts,
+.culture-step-sample {
+  display: grid;
+  min-width: 0;
+  gap: 20px;
+  padding: 0 16px 18px;
+}
+.culture-step-facts section {
+  min-width: 0;
+}
+.culture-shell .culture-step-facts h3 {
+  margin: 0 0 6px;
+  color: #674a3a;
+  font:
+    600 14px/1.5 Arial,
+    sans-serif;
+}
+.culture-shell .culture-step-facts p,
+.culture-shell .culture-step-sample > p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.75;
+}
+.culture-shell .culture-step-sample-image,
+.culture-shell .culture-step-sample-visual {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  max-height: 520px;
+  object-fit: contain;
+  border-radius: 12px;
+}
+.culture-step-sample-visual {
+  aspect-ratio: 1;
+}
+.culture-step-sample .story-weave canvas,
+.culture-step-sample > .sample-art {
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  min-height: 0;
+  aspect-ratio: 1;
+}
+.culture-step-sample .weave-controls {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+}
+.culture-step-sample .weave-controls > :is(input, select) {
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  font-size: 16px;
+}
+.culture-step-sample .kaavad-panels {
+  min-width: 0;
+}
+.culture-step-sample .kaavad-panel {
+  min-width: 0;
+}
+@media (min-width: 1000px) {
+  .culture-shell[data-view='culture'] .gift-culture-step-extras {
+    grid-column: 2;
+    margin: 0;
+  }
+}

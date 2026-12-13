@@ -1,0 +1,12 @@
+import fs from 'node:fs';
+import { feature } from 'topojson-client';
+import { geoNaturalEarth1, geoPath } from 'd3-geo';
+const atlas = JSON.parse(fs.readFileSync('node_modules/world-atlas/countries-110m.json','utf8'));
+const countries = JSON.parse(fs.readFileSync('node_modules/world-countries/countries.json','utf8'));
+const projection = geoNaturalEarth1().fitExtent([[15,15],[985,495]],{type:'Sphere'});
+const path = geoPath(projection).digits(1);
+const shapes = feature(atlas, atlas.objects.countries).features.filter(f=>f.id !== '010').map(f=>({id:f.id, d:path(f)}));
+const points = countries.filter(c=>c.cca2 !== 'AQ').map(c=>({code:c.cca2, numeric:c.ccn3, name:c.name.common, aliases:[c.cca3,c.name.official,...c.altSpellings,...Object.values(c.name.native||{}).flatMap(n=>[n.common,n.official]),...Object.values(c.translations||{}).flatMap(n=>[n.common,n.official])], xy:projection([c.latlng[1],c.latlng[0]]).map(n=>Math.round(n*10)/10)}));
+points.push({code:'GB-SCT',numeric:'',name:'Scotland',aliases:['スコットランド','Escocia','Escócia','स्कॉटलैंड','SCT'],xy:projection([-4,57]).map(n=>Math.round(n*10)/10)});
+fs.writeFileSync('public/world-map.json',JSON.stringify({width:1000,height:510,shapes,points}));
+fs.copyFileSync('node_modules/world-countries/LICENSE','public/country-data-license.txt');

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-labelledby="title description">
+  <title id="title">Papel picado</title>
+  <desc id="description">Three softly coloured paper-cut banners with floral and geometric openings.</desc>
+  <defs>
+    <filter id="paper-shadow" x="-20%" y="-15%" width="140%" height="145%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="3" stdDeviation="2" flood-color="#6c5141" flood-opacity=".12"/>
+    </filter>
+    <g id="border-openings" fill="#000">
+      <path d="m20 14 4-4 4 4-4 4zm16 0 4-4 4 4-4 4zm16 0 4-4 4 4-4 4zm16 0 4-4 4 4-4 4z"/>
+      <path d="m8 34 4-5 4 5-4 5zm0 23 4-5 4 5-4 5zm0 23 4-5 4 5-4 5zm72-46 4-5 4 5-4 5zm0 23 4-5 4 5-4 5zm0 23 4-5 4 5-4 5z"/>
+      <path d="m24 110 4-4 4 4-4 4zm20 0 4-4 4 4-4 4zm20 0 4-4 4 4-4 4z"/>
+      <circle cx="8" cy="136" r="8"/>
+      <circle cx="24" cy="136" r="8"/>
+      <circle cx="40" cy="136" r="8"/>
+      <circle cx="56" cy="136" r="8"/>
+      <circle cx="72" cy="136" r="8"/>
+      <circle cx="88" cy="136" r="8"/>
+    </g>
+    <g id="flower-openings" fill="#000">
+      <circle cx="48" cy="64" r="6"/>
+      <ellipse cx="48" cy="45" rx="5" ry="10"/>
+      <ellipse cx="48" cy="45" rx="5" ry="10" transform="rotate(60 48 64)"/>
+      <ellipse cx="48" cy="45" rx="5" ry="10" transform="rotate(120 48 64)"/>
+      <ellipse cx="48" cy="45" rx="5" ry="10" transform="rotate(180 48 64)"/>
+      <ellipse cx="48" cy="45" rx="5" ry="10" transform="rotate(240 48 64)"/>
+      <ellipse cx="48" cy="45" rx="5" ry="10" transform="rotate(300 48 64)"/>
+    </g>
+    <mask id="floral-paper" maskUnits="userSpaceOnUse" x="0" y="0" width="96" height="136" style="mask-type:luminance">
+      <rect width="96" height="136" fill="#fff"/>
+      <use href="#border-openings"/>
+      <use href="#flower-openings"/>
+    </mask>
+    <mask id="geometric-paper" maskUnits="userSpaceOnUse" x="0" y="0" width="96" height="136" style="mask-type:luminance">
+      <rect width="96" height="136" fill="#fff"/>
+      <use href="#border-openings"/>
+      <g fill="#000">
+        <path d="m48 31 9 13-9 13-9-13zm0 40 9 13-9 13-9-13z"/>
+        <path d="m19 64 13-9 10 9-10 9zm35 0 10-9 13 9-13 9z"/>
+        <circle cx="48" cy="64" r="4"/>
+        <circle cx="27" cy="39" r="3"/>
+        <circle cx="69" cy="39" r="3"/>
+        <circle cx="27" cy="89" r="3"/>
+        <circle cx="69" cy="89" r="3"/>
+      </g>
+    </mask>
+  </defs>
+  <rect width="400" height="400" fill="#fbf7ed"/>
+  <path d="M20 104Q200 160 380 104" fill="none" stroke="#947b64" stroke-width="2" stroke-linecap="round"/>
+  <path d="M80 120v5m120 7v5m120-17v5" fill="none" stroke="#947b64" stroke-width="1.5" stroke-linecap="round"/>
+  <g transform="translate(32 122) rotate(6 48 0)" filter="url(#paper-shadow)">
+    <rect width="96" height="136" fill="#bb7768" mask="url(#floral-paper)"/>
+    <path d="M2 3h92" stroke="#fff" stroke-opacity=".18" stroke-width="2"/>
+  </g>
+  <g transform="translate(152 136)" filter="url(#paper-shadow)">
+    <rect width="96" height="136" fill="#567e79" mask="url(#geometric-paper)"/>
+    <path d="M2 3h92" stroke="#fff" stroke-opacity=".18" stroke-width="2"/>
+  </g>
+  <g transform="translate(272 122) rotate(-6 48 0)" filter="url(#paper-shadow)">
+    <rect width="96" height="136" fill="#c6a05e" mask="url(#floral-paper)"/>
+    <path d="M2 3h92" stroke="#fff" stroke-opacity=".18" stroke-width="2"/>
+  </g>
+</svg>

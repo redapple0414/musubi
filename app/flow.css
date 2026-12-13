@@ -1,0 +1,812 @@
+/* A small gift gallery, a focused form, and one clear handoff. */
+.culture-shell .country-choices {
+  align-items: stretch;
+}
+.culture-shell .gift-choice {
+  display: flex;
+  flex-direction: column;
+  border-radius: 12px;
+}
+.culture-shell .gift-choice:hover {
+  transform: none;
+}
+.sample-cover-button {
+  display: block;
+  position: relative;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  overflow: hidden;
+  cursor: pointer;
+}
+.sample-art {
+  width: 100%;
+  aspect-ratio: 1;
+  display: block;
+  background-color: #f2e8d4;
+}
+.sample-japan,
+.sample-mexico {
+  background-image: url('/gift-art.png');
+  background-size: 300% 100%;
+  background-repeat: no-repeat;
+}
+.sample-japan {
+  background-position: 0% center;
+}
+.sample-mexico {
+  background-position: 100% center;
+}
+.sample-india {
+  background-image: url('/kaavad-sample.png');
+  background-size: 300% 100%;
+  background-position: 50% center;
+}
+.sample-tartan {
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+.sample-record {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  background: #261330;
+  color: #f3d68f;
+  padding: 22px;
+}
+.sample-record > span {
+  font:
+    italic 24px/1.1 Georgia,
+    serif;
+}
+.sample-record > strong {
+  font:
+    42px/1 Georgia,
+    serif;
+  letter-spacing: -2px;
+}
+.sample-record > small {
+  font-size: 12px;
+  letter-spacing: 0.7px;
+}
+.sample-view-label {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  left: 10px;
+  background: #fffdf8f2;
+  border: 1px solid #fff;
+  color: #30251e;
+  border-radius: 100px;
+  padding: 9px 8px;
+  font-size: 14px;
+  text-align: center;
+  line-height: 1.2;
+}
+.sample-cover-button:hover .sample-view-label {
+  background: #30251e;
+  color: #fff;
+}
+.country-select-button {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+  flex: 1;
+  width: 100%;
+}
+.country-select-button:hover {
+  background: #f3ecdf;
+}
+.gift-choice .country-choice-copy {
+  display: block;
+  min-height: 174px;
+  padding: 18px 16px 26px;
+}
+.gift-choice .sample-culture-name {
+  font-size: 12px;
+  display: block;
+  line-height: 1.4;
+  letter-spacing: 0.5px;
+}
+.culture-shell .gift-choice h2 {
+  font-size: 22px;
+  margin: 7px 0 10px;
+}
+.gift-choice .sample-promise {
+  font-size: 14px;
+  line-height: 1.55;
+  padding-right: 0;
+}
+.gift-choice .country-choice-copy > svg {
+  bottom: 9px;
+  right: 13px;
+}
+.sample-dialog {
+  width: min(680px, calc(100vw - 24px));
+  max-width: 680px;
+  max-height: calc(100dvh - 24px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 24px;
+  background: #fffdf8;
+  color: #28231e;
+  gap: 16px;
+}
+.sample-dialog-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.sample-dialog-head > div > span {
+  font-size: 13px;
+  color: #675c53;
+}
+.sample-dialog-head h2 {
+  font:
+    26px/1.3 Georgia,
+    serif;
+  padding-top: 5px;
+}
+.sample-dialog p {
+  font-size: 14px;
+  line-height: 1.65;
+  margin: 0;
+}
+.sample-dialog .sample-stage {
+  width: 100%;
+}
+.sample-dialog .sample-stage > .sample-art {
+  max-width: 380px;
+  margin: auto;
+  border-radius: 4px;
+}
+.sample-dialog .sample-stage-india {
+  background: #f4e8cd;
+  border-radius: 8px;
+}
+.sample-dialog .sample-stage-india .kaavad {
+  padding: 16px;
+}
+.sample-dialog .sample-caption {
+  text-align: center;
+  font-size: 14px;
+}
+.sample-dialog .primary {
+  min-height: 50px;
+  background: #8d302d;
+  color: #fff;
+  border-radius: 8px;
+}
+.sample-dialog .ghost {
+  color: #47382e;
+  border-color: #b8a99d;
+}
+.sample-dialog .sample-record {
+  aspect-ratio: 2;
+}
+.sample-music > h3 {
+  font-size: 16px;
+  margin: 0 0 12px;
+}
+.sample-music > p {
+  margin: 12px 0;
+}
+.sample-music blockquote {
+  white-space: pre-line;
+  font:
+    italic 18px/1.8 Georgia,
+    serif;
+  margin: 16px 0;
+}
+.flow-details {
+  border-top: 1px solid color-mix(in srgb, currentColor 24%, transparent);
+  margin-top: 20px;
+}
+.flow-details > summary {
+  cursor: pointer;
+  min-height: 48px;
+  padding: 14px 0;
+  font-size: 14px;
+  line-height: 1.5;
+  font-weight: 500;
+}
+.flow-details > summary:focus-visible {
+  outline: 3px solid var(--secondary, #ad7130);
+  outline-offset: 3px;
+}
+.flow-details > p {
+  line-height: 1.7;
+  margin: 12px 0;
+}
+.culture-shell .streamlined {
+  max-width: 760px;
+  margin-inline: auto;
+}
+.culture-shell .streamlined .form-layout {
+  display: block;
+  grid-template-columns: none;
+  gap: 0;
+}
+.culture-shell .streamlined .form-layout > form {
+  border-right: none;
+  border-bottom: none;
+}
+.culture-shell .streamlined .make-head {
+  min-height: 120px;
+  margin-bottom: 20px;
+}
+.culture-shell .streamlined .make-head h1 {
+  font-size: clamp(26px, 4vw, 38px);
+}
+.culture-shell .streamlined .make-head p {
+  margin-bottom: 0;
+  font-size: 16px;
+}
+.culture-shell .streamlined .masthead-art {
+  height: 100px;
+}
+.culture-shell .streamlined .form-card {
+  margin-bottom: 0;
+}
+.giver-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 0 18px;
+  font-size: 14px;
+}
+.giver-summary p {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.giver-summary p > span {
+  opacity: 0.8;
+  margin-right: 8px;
+}
+.giver-summary .ghost {
+  min-height: 38px;
+  padding: 8px 14px;
+  flex-shrink: 0;
+}
+.optional-inputs {
+  margin-bottom: 20px;
+}
+.optional-inputs[open] > summary {
+  margin-bottom: 12px;
+}
+.connection-hint {
+  font-size: 14px;
+  line-height: 1.65;
+  padding: 16px 0 0;
+}
+.connection-hint > p {
+  margin: 0 0 10px;
+}
+.connection-hint .ghost {
+  font-size: 14px;
+}
+.culture-shell .cultural-background {
+  margin-top: 22px;
+  font-size: 14px;
+}
+.culture-shell .gift-focused {
+  max-width: 760px;
+  margin-inline: auto;
+}
+.culture-shell .gift-focused .result-head {
+  display: block;
+  text-align: center;
+  margin-bottom: 22px;
+}
+.culture-shell .gift-focused .result-head h1 {
+  font-size: clamp(28px, 4vw, 44px);
+  overflow-wrap: anywhere;
+}
+.culture-shell .gift-focused .result-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0;
+  padding: 0;
+  border: none;
+  background: transparent;
+}
+.gift-focused .art-result {
+  min-height: 0;
+  width: 100%;
+}
+.gift-focused .art-result img {
+  max-height: 72dvh;
+}
+.gift-focused .gift-handoff {
+  width: min(100%, 540px);
+  margin: 0 auto;
+  padding-top: 20px;
+}
+.gift-personal-line {
+  margin: 0 0 20px;
+  text-align: center;
+  font-size: 16px;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+.culture-shell .gift-focused .gift-handoff .primary {
+  margin: 0;
+  min-height: 56px;
+}
+.gift-focused .gift-details {
+  display: block;
+  width: 100%;
+  margin-top: 28px;
+}
+.gift-details > .story-block,
+.gift-details > .form-card,
+.gift-details > .song-box {
+  margin-top: 16px;
+}
+.gift-secondary-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 8px 0;
+}
+.gift-focused .result-footer {
+  border: 0;
+  margin-top: 8px;
+  justify-content: center;
+}
+.culture-scotland .streamlined .giver-summary,
+.culture-scotland .streamlined .cultural-background,
+.culture-scotland .streamlined .connection-hint {
+  color: #293c34;
+}
+.culture-india .streamlined .giver-summary,
+.culture-india .streamlined .cultural-background,
+.culture-india .streamlined .connection-hint {
+  color: #542c22;
+}
+@media (max-width: 900px) {
+  .culture-shell .country-choices {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (max-width: 600px) {
+  .culture-shell .country-choices {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+  .culture-shell .gift-choice {
+    display: flex;
+    grid-template-columns: none;
+  }
+  .gift-choice .country-choice-copy {
+    padding: 14px 12px 26px;
+    min-height: 180px;
+  }
+  .culture-shell .gift-choice h2 {
+    font-size: 20px;
+  }
+  .gift-choice .sample-promise {
+    font-size: 14px;
+  }
+  .sample-view-label {
+    font-size: 12px;
+    left: 8px;
+    right: 8px;
+    bottom: 8px;
+    padding: 8px 4px;
+  }
+  .sample-record {
+    gap: 7px;
+    padding: 15px;
+  }
+  .sample-record > span {
+    font-size: 19px;
+  }
+  .sample-record > strong {
+    font-size: 32px;
+  }
+  .sample-record > svg {
+    width: 24px;
+    height: 24px;
+  }
+  .sample-record > small {
+    font-size: 12px;
+    letter-spacing: 0;
+  }
+  .sample-dialog {
+    padding: 18px;
+  }
+  .sample-dialog .sample-stage > .sample-art {
+    max-width: 310px;
+  }
+  .sample-dialog .sample-stage-india .kaavad {
+    padding: 12px 6px;
+  }
+  .culture-shell .streamlined .make-head {
+    min-height: 110px;
+  }
+  .culture-shell .streamlined .masthead-art {
+    height: 84px;
+  }
+  .gift-focused .gift-personal-line {
+    font-size: 15px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .gift-choice {
+    transition: none;
+  }
+}
+
+.culture-shell .streamlined .profile-layout {
+  display: block;
+  padding: 0;
+  background: transparent;
+}
+.culture-shell .streamlined .profile-layout > .form-card {
+  border-right: none;
+  border-bottom: none;
+}
+.culture-shell .streamlined .profile-background {
+  padding: 0;
+  color: inherit;
+}
+
+/* Fit all five cultures within the small viewport, including browser toolbars.
+   Keep natural overflow available for unusually short screens or enlarged text. */
+.sample-view-icon {
+  display: none;
+}
+@media (max-width: 600px),
+  (max-width: 960px) and (max-height: 500px) and (orientation: landscape) {
+  .culture-shell[data-view='country'] {
+    height: 100svh;
+    min-height: 100svh;
+    display: flex;
+    flex-direction: column;
+  }
+  .culture-shell[data-view='country'] > .topbar {
+    flex: 0 0 auto;
+    min-height: 56px;
+    height: 56px;
+    padding-block: 8px;
+  }
+  .culture-shell .country-screen {
+    flex: 1 1 0;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    padding: 10px 0 max(10px, env(safe-area-inset-bottom));
+  }
+  .culture-shell .country-heading {
+    flex: none;
+    margin: 0 0 10px;
+  }
+  .culture-shell .country-heading h1 {
+    margin: 0;
+    font-size: clamp(1rem, 4.5vw, 1.3rem);
+    line-height: 1.4;
+  }
+  .culture-shell .country-choices {
+    flex: 1 1 0;
+    min-height: 310px;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: repeat(5, minmax(58px, 1fr));
+    gap: 5px;
+  }
+  .culture-shell .gift-choice {
+    display: grid;
+    grid-template-columns: clamp(64px, 20vw, 84px) minmax(0, 1fr);
+    flex-direction: row;
+    min-height: 58px;
+    border-radius: 9px;
+  }
+  .gift-choice .sample-cover-button {
+    height: 100%;
+    min-height: 0;
+  }
+  .gift-choice .sample-art {
+    height: 100%;
+    min-height: 0;
+    aspect-ratio: auto;
+  }
+  .gift-choice .country-select-button {
+    display: flex;
+    align-items: center;
+    min-width: 0;
+  }
+  .gift-choice .country-choice-copy {
+    width: 100%;
+    min-height: 0;
+    padding: 7px 30px 7px 14px;
+  }
+  .gift-choice .sample-culture-name {
+    font-size: 14px;
+    line-height: 1.4;
+    letter-spacing: 0;
+  }
+  .culture-shell .gift-choice h2 {
+    font-size: 18px;
+    line-height: 1.35;
+    margin: 2px 0 0;
+  }
+  .gift-choice .country-choice-copy > .sample-promise {
+    display: none;
+  }
+  .gift-choice .country-choice-copy > svg {
+    right: 9px;
+    top: 50%;
+    bottom: auto;
+    transform: translateY(-50%);
+    width: 16px;
+  }
+  .gift-choice .sample-view-label {
+    top: auto;
+    left: auto;
+    right: 5px;
+    bottom: 5px;
+    width: 26px;
+    height: 26px;
+    padding: 0;
+    display: grid;
+    place-items: center;
+  }
+  .gift-choice .sample-view-label > span {
+    display: none;
+  }
+  .gift-choice .sample-view-icon {
+    display: block;
+  }
+  .gift-choice .sample-record {
+    padding: 8px;
+  }
+  .gift-choice .sample-record > span,
+  .gift-choice .sample-record > strong,
+  .gift-choice .sample-record > small {
+    display: none;
+  }
+  .gift-choice .sample-record > svg {
+    width: 28px;
+    height: 28px;
+  }
+}
+@media (min-width: 601px) and (max-width: 960px) and (max-height: 500px) and (orientation: landscape) {
+  .culture-shell .country-choices {
+    min-height: 148px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-rows: repeat(2, minmax(70px, 1fr));
+    gap: 8px;
+  }
+  .culture-shell .gift-choice {
+    grid-template-columns: 54px minmax(0, 1fr);
+  }
+  .gift-choice .country-choice-copy {
+    padding-inline: 8px 20px;
+  }
+  .gift-choice .sample-culture-name {
+    font-size: 13px;
+  }
+  .culture-shell .gift-choice h2 {
+    font-size: 16px;
+  }
+}
+
+/* Atmospheric culture motifs on the selector; finished examples stay in the preview. */
+.gift-choice .country-card-visual {
+  width: 100%;
+  height: auto;
+  min-height: 0;
+  aspect-ratio: 1;
+}
+@media (max-width: 600px),
+  (max-width: 960px) and (max-height: 500px) and (orientation: landscape) {
+  .gift-choice .country-card-visual {
+    height: 100%;
+    aspect-ratio: auto;
+  }
+}
+
+.scotland-connection {
+  margin-block: 20px;
+}
+.clan-match {
+  border: 1px solid #b5ab89;
+  border-left: 4px solid #376354;
+  background: #ede9d8;
+  color: #253d33;
+  border-radius: 6px;
+  padding: 16px;
+}
+.clan-match p {
+  margin: 0 0 10px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+.connection-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+.connection-actions a,
+.scotland-story a {
+  color: #245649;
+  text-decoration: underline;
+  font-size: 14px;
+}
+.culture-scotland .connection-actions .ghost[aria-pressed='true'] {
+  background: #245649;
+  color: #fffaf0;
+  border-color: #245649;
+}
+.culture-shell .scotland-story {
+  margin-top: 24px;
+  padding: 18px;
+  background: #eee8d6;
+  color: #253d33;
+  border: 1px solid #b5ab89;
+  border-radius: 6px;
+}
+.scotland-story h3 {
+  font-size: 16px;
+  margin: 0 0 10px;
+}
+.scotland-story p {
+  font-size: 14px;
+  line-height: 1.65;
+}
+.service-status {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.clan-picker-heading {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  margin: 0 0 10px;
+}
+.clan-picker-heading h3 {
+  font-size: 16px;
+  margin: 0;
+}
+.clan-picker-heading > span {
+  font-size: 13px;
+  opacity: 0.7;
+}
+.clan-picker-trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  min-height: 54px;
+  padding: 12px 16px;
+  border: 1px solid #9baf9f;
+  border-radius: 5px;
+  color: #234637;
+  background: #fff;
+  text-align: left;
+}
+.clan-chosen-details {
+  margin: 20px 0;
+}
+.clan-palette-note p {
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 8px 0;
+}
+.clan-palette-note strong {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+}
+.clan-palette-note a,
+.clan-learn-link {
+  font-size: 14px;
+  color: #245649;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  display: inline-block;
+  padding: 8px 0;
+}
+.clan-swatches {
+  display: flex;
+  gap: 5px;
+  margin-bottom: 12px;
+}
+.clan-swatches i {
+  display: block;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 1px solid #0002;
+}
+.clan-picker-dialog {
+  background: #fbfcf8;
+  color: #1e372e;
+  width: min(540px, calc(100vw - 24px));
+  max-height: calc(100dvh - 32px);
+  padding: 24px;
+  gap: 16px;
+}
+.clan-picker-dialog > p {
+  font-size: 14px;
+  color: #53625a;
+  line-height: 1.6;
+}
+.clan-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid #9eafa1;
+  border-radius: 5px;
+  padding: 0 12px;
+}
+.clan-search input {
+  min-width: 0;
+  flex: 1;
+  width: 100%;
+  padding: 12px 0;
+  min-height: 46px;
+  border: 0;
+  outline-offset: 2px;
+  background: transparent;
+  color: inherit;
+}
+.clan-option-list {
+  max-height: min(46dvh, 350px);
+  overflow: auto;
+  overscroll-behavior: contain;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.clan-option-list button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-shrink: 0;
+  min-height: 46px;
+  text-align: left;
+  padding: 10px 12px;
+  background: transparent;
+  color: #234637;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  font-size: 16px;
+}
+.clan-option-list button:hover {
+  background: #e4ece4;
+}
+.clan-option-list button[aria-pressed='true'] {
+  background: #245649;
+  color: #fff;
+}
+.clan-option-colors {
+  display: flex;
+  gap: 3px;
+}
+.clan-option-colors i {
+  width: 16px;
+  height: 16px;
+  display: block;
+  border-radius: 50%;
+  border: 1px solid #fff5;
+}
+.clan-picker-dialog .ghost {
+  color: #245649;
+  border-color: #9eafa1;
+}
+@media (max-width: 450px) {
+  .clan-picker-dialog {
+    padding: 20px;
+  }
+}

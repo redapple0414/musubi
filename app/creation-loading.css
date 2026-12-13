@@ -1,0 +1,21 @@
+.culture-shell .art-pending > .creation-loading-spinner {
+  display: inline-block;
+  width: 34px;
+  height: 34px;
+  flex: 0 0 auto;
+  border: 3px solid #78574626;
+  border-top-color: #785746;
+  border-right-color: #ba9078;
+  border-radius: 50%;
+  animation: creation-loading-turn 0.85s linear infinite;
+}
+@keyframes creation-loading-turn {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .culture-shell .art-pending > .creation-loading-spinner {
+    animation: none;
+  }
+}

@@ -1,0 +1,204 @@
+.profile-editor {
+  width: min(100%, 560px);
+  margin: 0 auto;
+  color: #574237;
+}
+.profile-editor-navigation {
+  margin: 0 0 8px;
+}
+.profile-editor .profile-editor-back {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  min-height: 44px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 12px;
+  background: transparent;
+  color: #785746;
+}
+.profile-editor .profile-editor-back:hover:not(:disabled) {
+  background: #efe8e1;
+}
+.profile-editor .profile-editor-back:focus-visible {
+  outline: 2px solid #967766;
+  outline-offset: 2px;
+}
+.culture-shell .profile-screen:has(.profile-editor-back) {
+  position: relative;
+  width: min(100%, 560px);
+  padding-top: 8px;
+}
+.culture-shell .profile-screen:has(.profile-editor-back) > h1 {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  margin: 0 0 8px;
+  padding-left: 52px;
+  color: #483b34;
+  font:
+    500 24px/1.45 Arial,
+    'Hiragino Kaku Gothic ProN',
+    sans-serif;
+  letter-spacing: 0;
+}
+.profile-screen .profile-editor-navigation {
+  position: absolute;
+  top: 8px;
+  left: 0;
+  margin: 0;
+}
+.minimum-options-dialog.profile-dialog:has(.profile-editor-back)
+  > [data-slot='dialog-close'] {
+  display: none;
+}
+.minimum-options-dialog.profile-dialog:has(.profile-editor-back)
+  > [data-slot='dialog-title'] {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 0 0 44px;
+}
+.minimum-options-dialog.profile-dialog .profile-editor-navigation {
+  position: absolute;
+  top: 24px;
+  left: 16px;
+  margin: 0;
+}
+.profile-editor > fieldset {
+  display: grid;
+  gap: 20px;
+  min-width: 0;
+  margin: 0;
+  padding: 24px;
+  border: 1px solid #e6dbd2;
+  border-radius: 24px;
+  background: linear-gradient(150deg, #fff 64%, #fffaf5);
+}
+.profile-editor .field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+  margin: 0;
+}
+.profile-editor .field > span {
+  color: #80685a;
+  font:
+    400 13px/1.5 Arial,
+    sans-serif;
+  text-transform: none;
+  letter-spacing: 0;
+}
+.profile-editor .field small {
+  font-size: 11px;
+  font-weight: 400;
+}
+.profile-editor .field input,
+.profile-editor .field textarea {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  min-height: 46px;
+  padding: 10px 12px;
+  border: 1px solid #ded1c5;
+  border-radius: 14px;
+  background: #fff;
+  color: #574237;
+  font:
+    400 16px/1.5 Arial,
+    sans-serif;
+}
+.profile-editor .profile-bio-field textarea {
+  min-height: 100px;
+  margin: 0;
+  resize: vertical;
+}
+.profile-editor .social-profiles-editor {
+  margin: 0;
+  padding-top: 0;
+  border-top: 0;
+}
+.profile-editor .social-profiles-editor > h2 {
+  margin: 0 0 14px;
+  color: #80685a;
+  font:
+    400 13px/1.5 Arial,
+    sans-serif;
+}
+.profile-editor .profile-avatar-picker {
+  display: grid;
+  gap: 10px;
+}
+.profile-editor .profile-avatar-label {
+  color: #80685a;
+  font-size: 13px;
+}
+.profile-editor .profile-avatar-picker-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.profile-editor .profile-avatar-preview {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 80px;
+  height: 80px;
+  overflow: hidden;
+  border-radius: 50%;
+  background: #f1ece7;
+  color: #806557;
+}
+.profile-editor .profile-avatar-preview > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border: 0;
+  border-radius: 50%;
+}
+.profile-editor .profile-avatar-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  min-width: 0;
+  flex: 1;
+}
+.profile-editor .profile-country-flag {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 52px;
+  margin-left: auto;
+  font-size: 40px;
+  line-height: 1;
+}
+.profile-editor .profile-avatar-actions button {
+  min-height: 44px;
+  max-width: 100%;
+}
+.profile-editor .profile-avatar-error {
+  margin: 0;
+  color: #9f3e37;
+  font-size: 13px;
+}
+.profile-editor-actions {
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.profile-editor-actions button {
+  min-width: 120px;
+  min-height: 46px;
+}
+@media (max-width: 480px) {
+  .profile-editor > fieldset {
+    padding: 20px 16px;
+    border-radius: 22px;
+  }
+}

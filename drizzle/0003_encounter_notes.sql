@@ -1,0 +1,1 @@
+ALTER TABLE `encounters` ADD `notes` text DEFAULT '' NOT NULL;

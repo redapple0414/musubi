@@ -1,0 +1,128 @@
+.pronunciation-field {
+  min-width: 0;
+}
+.culture-shell .name-voice-field {
+  box-sizing: border-box;
+  padding: 16px;
+  border: 1px solid #e5dbd2;
+  border-radius: 18px;
+  background: #fbf8f44d;
+}
+.culture-shell .name-voice-field:focus-within {
+  border-color: #bea591;
+}
+@media (max-width: 480px) {
+  .culture-shell .name-voice-field {
+    padding: 14px;
+  }
+}
+.pronunciation-field .field-label {
+  margin: 0;
+}
+.pronunciation-field .pronunciation-voice-controls {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+  margin-top: 8px;
+}
+.pronunciation-field .pronunciation-language {
+  display: grid;
+  flex: 1 1 150px;
+  min-width: 0;
+  gap: 6px;
+}
+.pronunciation-language > span {
+  font-size: 12px;
+  line-height: 1.5;
+  color: #806b5f;
+}
+.culture-shell .pronunciation-language select {
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  padding: 9px 28px 9px 12px;
+  border: 1px solid #ded4cb;
+  border-radius: 14px;
+  background: #fffdfb;
+  color: #544238;
+  font: inherit;
+  font-size: 14px;
+}
+.culture-shell .pronunciation-field .pronunciation-mic {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 1 auto;
+  max-width: 54%;
+  gap: 6px;
+  min-width: 100px;
+  min-height: 44px;
+  margin: 0;
+  padding: 10px 13px;
+  border: 1px solid #d8c9bd;
+  border-radius: 14px;
+  background: #f5eee8;
+  color: #785746;
+  font: inherit;
+  font-size: 14px;
+  line-height: 1.5;
+  cursor: pointer;
+}
+.pronunciation-field .pronunciation-mic > svg {
+  flex: none;
+}
+.pronunciation-field .pronunciation-mic-label {
+  min-width: 0;
+  white-space: normal;
+}
+.culture-shell .pronunciation-field .pronunciation-mic[aria-pressed='true'] {
+  border-color: #785746;
+  background: #785746;
+  color: white;
+}
+.pronunciation-field :is(select, button):focus-visible {
+  outline: 2px solid #785746;
+  outline-offset: 3px;
+}
+.pronunciation-field :is(select, button):disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+.pronunciation-field .pronunciation-status {
+  display: block;
+  margin: 0;
+  color: #785746;
+  font-size: 13px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+.pronunciation-status:empty {
+  display: none;
+}
+@media (max-width: 760px) {
+  .gift-input-details-kanji > .pronunciation-field {
+    grid-column: 1 / -1;
+    grid-row: 1;
+  }
+  .gift-input-details-kanji > .field:last-child {
+    grid-column: 1 / -1;
+  }
+}
+@media (max-width: 350px) {
+  .pronunciation-field .pronunciation-voice-controls {
+    gap: 8px;
+  }
+  .culture-shell .pronunciation-field .pronunciation-mic {
+    min-width: 92px;
+    padding-inline: 10px;
+  }
+}
+
+.recipient-name-fields {
+  display: grid;
+  gap: 14px;
+  min-width: 0;
+}
+.recipient-name-fields:has(.pronunciation-field) {
+  grid-column: 1 / -1;
+}

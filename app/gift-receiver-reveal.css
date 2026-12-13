@@ -1,0 +1,42 @@
+.gift-receiver .collection-gift-unopened {
+  min-height: min(44svh, 340px);
+}
+.gift-receiver .collection-gift-accept {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding: 24px 16px;
+  text-align: center;
+}
+.gift-receiver .collection-gift-accept img {
+  width: 72px;
+  height: 72px;
+  object-fit: contain;
+}
+.gift-receiver .collection-gift-accept p {
+  margin: 0;
+}
+.gift-receiver .collection-gift-accept .primary {
+  width: auto;
+  max-width: 100%;
+  min-height: 48px;
+  padding: 12px 28px;
+}
+.gift-receiver .receiver-gift-revealed {
+  animation: receiver-gift-reveal 0.25s both ease-out;
+}
+@keyframes receiver-gift-reveal {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .gift-receiver .receiver-gift-revealed {
+    animation: none;
+  }
+}

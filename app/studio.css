@@ -1,0 +1,580 @@
+/* Country selection opens five distinct craft studios. */
+/* The shared controls sit within distinct editorial compositions. */
+.culture-shell {
+  max-width: none;
+  padding: 0 max(24px, calc((100vw - 1180px) /2));
+  --surface: #fffdf8;
+  --ink: #292722;
+  --secondary: #b54432;
+  --display: Georgia, 'Yu Mincho', serif;
+  min-height: 100dvh;
+}
+.culture-shell .topbar {
+  height: 100px;
+  border-color: color-mix(in srgb, currentColor 20%, transparent);
+}
+.culture-shell .brand {
+  gap: 5px;
+  letter-spacing: -2.8px;
+  font:
+    italic 42px/1 Georgia,
+    serif;
+  color: inherit;
+  padding: 0;
+}
+.culture-shell .brand .musubi-mark {
+  width: 42px;
+  height: 42px;
+}
+.culture-shell .icon-button {
+  color: inherit;
+  border-color: color-mix(in srgb, currentColor 24%, transparent);
+  width: 44px;
+  height: 44px;
+}
+.culture-shell .language-picker {
+  background: var(--surface);
+  color: var(--ink);
+  border-color: var(--border);
+}
+.culture-shell .back {
+  color: inherit;
+  opacity: 0.8;
+}
+.culture-shell .eyebrow {
+  color: var(--primary);
+  font-size: 13px;
+  letter-spacing: 1.5px;
+}
+.culture-shell .make-head > div:first-child {
+  max-width: 700px;
+}
+.culture-shell .make-head {
+  align-items: center;
+  gap: 28px;
+  min-height: 200px;
+}
+.culture-shell .make-head h1,
+.culture-shell .result-head h1 {
+  font-family: var(--display);
+  font-size: clamp(32px, 4.3vw, 56px);
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -1px;
+  color: inherit;
+}
+.culture-shell .make-head p,
+.culture-shell .result-head p {
+  color: inherit;
+  opacity: 0.8;
+  line-height: 1.7;
+  font-size: 16px;
+}
+.culture-shell .form-card,
+.culture-shell .story-block,
+.culture-shell .song-box {
+  background: var(--surface);
+  color: var(--ink);
+  border-color: var(--border);
+  padding: 28px;
+  border-radius: var(--panel-radius, 16px);
+  box-shadow: 0 10px 40px #0000000a;
+}
+.culture-shell .root-card {
+  background: var(--muted);
+  color: var(--ink);
+  border: 1px solid var(--border);
+  border-top: 5px solid var(--secondary);
+  border-radius: var(--panel-radius, 16px);
+  padding: 28px;
+}
+.culture-shell .root-card h2 {
+  font-family: var(--display);
+  font-size: 27px;
+}
+.culture-shell .root-card p {
+  color: var(--ink);
+  line-height: 1.75;
+}
+.culture-shell .root-card a,
+.culture-shell .download-button {
+  color: var(--primary);
+}
+.culture-shell .form-step {
+  color: var(--primary);
+  border-color: var(--border);
+}
+.culture-shell .form-step h2 {
+  font-family: var(--display);
+  font-size: 25px;
+}
+.culture-shell .field input {
+  background: #fff;
+  border-color: var(--border);
+  min-height: 52px;
+  border-radius: var(--control-radius, 8px);
+}
+.culture-shell .primary {
+  min-height: 54px;
+  border-radius: var(--control-radius, 8px);
+  background: var(--primary);
+  color: #fff;
+  box-shadow: 0 5px 16px #00000010;
+}
+.culture-shell .primary:hover:not(:disabled) {
+  filter: brightness(1.1);
+}
+.culture-shell :is(button, a, input):focus-visible {
+  outline: 3px solid var(--secondary);
+  outline-offset: 4px;
+}
+.culture-visual {
+  background-image: url('/culture-visual-strip.png');
+  background-repeat: no-repeat;
+  background-size: 500% auto;
+  background-color: #e9e0d1;
+}
+.visual-japan {
+  background-position: 0% 50%;
+}
+.visual-scotland {
+  background-position: 25% 50%;
+}
+.visual-india {
+  background-position: 50% 50%;
+}
+.visual-mexico {
+  background-position: 75% 50%;
+}
+.visual-trinidad {
+  background-position: 100% 50%;
+}
+.masthead-art {
+  flex: 0 0 210px;
+  height: 154px;
+  border-radius: var(--panel-radius, 12px);
+  border: 1px solid var(--border);
+  box-shadow: 0 12px 32px #0003;
+}
+.culture-neutral {
+  background: #f8f5ee;
+  background-image: none;
+  color: #29231f;
+  --border: #d8cec2;
+  --primary: #b54432;
+}
+.country-screen {
+  padding: 42px 0 64px;
+}
+.country-heading {
+  margin-bottom: 32px;
+}
+.culture-shell .country-heading h1 {
+  font:
+    italic clamp(36px, 5vw, 62px)/1.08 Georgia,
+    serif;
+  letter-spacing: -2px;
+  max-width: 630px;
+  margin: 0 0 24px;
+  color: #29231f;
+}
+.country-heading p {
+  font-size: 15px;
+  color: #6e6257;
+  margin: 0;
+}
+.country-choices {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 14px;
+}
+.country-choice {
+  padding: 0;
+  text-align: left;
+  min-width: 0;
+  overflow: hidden;
+  background: #fffdf8;
+  color: #29231f;
+  border: 1px solid #d8cec2;
+  border-radius: 4px;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+.country-choice:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 32px #33271916;
+}
+.country-choice .culture-visual {
+  width: 100%;
+  height: 210px;
+}
+.country-choice-copy {
+  position: relative;
+  padding: 20px 18px 24px;
+  min-height: 156px;
+}
+.choice-number {
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #9b7665;
+}
+.country-choice h2 {
+  font:
+    400 24px/1.2 Georgia,
+    serif;
+  margin: 9px 0 10px;
+  overflow-wrap: anywhere;
+}
+.country-choice-copy > span:last-of-type {
+  font-size: 14px;
+  color: #716458;
+  display: block;
+  padding-right: 17px;
+}
+.country-choice-copy > svg {
+  position: absolute;
+  bottom: 22px;
+  right: 14px;
+  color: #9b392b;
+}
+.culture-shell.culture-japan {
+  --background: #f5f1e8;
+  --foreground: #282721;
+  --primary: #993b2d;
+  --secondary: #993b2d;
+  --border: #d6cbb9;
+  --muted: #ede6d9;
+  --panel-radius: 2px;
+  --control-radius: 2px;
+  --display: 'Yu Mincho', 'Hiragino Mincho ProN', Georgia, serif;
+  background-image: none;
+}
+.culture-japan .masthead-art {
+  border: 7px solid #fffdf8;
+  outline: 1px solid #c4b9a7;
+  box-shadow: 8px 8px 0 #d8cfbd;
+}
+.culture-japan .root-card {
+  border-top: 1px solid var(--border);
+  border-left: 4px solid var(--primary);
+}
+.culture-japan .profile-screen,
+.culture-japan .make-screen {
+  border-bottom: 1px solid var(--border);
+}
+.culture-shell.culture-scotland {
+  --background: #173c3a;
+  --foreground: #f7f0df;
+  --primary: #245b51;
+  --secondary: #bc9b4e;
+  --border: #bdcbb9;
+  --muted: #e2e6d8;
+  --panel-radius: 3px;
+  --control-radius: 3px;
+  background-image:
+    repeating-linear-gradient(
+      0deg,
+      transparent 0 78px,
+      #baa14d14 78px 80px,
+      transparent 80px 84px,
+      #baa14d10 84px 85px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      transparent 0 78px,
+      #baa14d14 78px 80px,
+      transparent 80px 84px,
+      #baa14d10 84px 85px
+    );
+}
+.culture-scotland .make-head .eyebrow,
+.culture-scotland .result-head .eyebrow {
+  color: #dfc987;
+}
+.culture-scotland .masthead-art {
+  outline: 1px solid #b79a52;
+  outline-offset: 6px;
+  border-radius: 0;
+}
+.culture-shell.culture-india {
+  --background: #783427;
+  --foreground: #fff1cf;
+  --primary: #a13c24;
+  --secondary: #d3a044;
+  --border: #d9b57b;
+  --muted: #f5e1b5;
+  --surface: #fff8e7;
+  --panel-radius: 24px 24px 4px 4px;
+  --control-radius: 5px;
+  background-image: none;
+}
+.culture-india .make-head .eyebrow,
+.culture-india .result-head .eyebrow {
+  color: #f2c76c;
+}
+.culture-india .masthead-art {
+  border-radius: 80px 80px 3px 3px;
+  border: 5px double #d5a94c;
+}
+.culture-india .root-card {
+  border: 5px double #b77739;
+}
+.culture-shell.culture-mexico {
+  --background: #064c66;
+  --foreground: #fff4d7;
+  --primary: #076d70;
+  --secondary: #f58058;
+  --border: #b8d5c8;
+  --muted: #e1eee0;
+  --surface: #fffaf0;
+  --panel-radius: 22px;
+  --control-radius: 12px;
+  background-image: linear-gradient(135deg, #11748045, transparent 65%);
+}
+.culture-mexico .make-head .eyebrow,
+.culture-mexico .result-head .eyebrow {
+  color: #ffb99c;
+}
+.culture-mexico .masthead-art {
+  border: 6px solid #e37d54;
+  box-shadow: 9px 9px 0 #bda13a;
+  border-radius: 32px 8px 32px 8px;
+}
+.culture-mexico .root-card {
+  border-top: 7px solid #ed8159;
+}
+.culture-shell.culture-trinidad {
+  --background: #271930;
+  --foreground: #faf1dc;
+  --primary: #653578;
+  --secondary: #d2a64e;
+  --border: #d4c3d8;
+  --muted: #eee1ef;
+  --surface: #fcf8f2;
+  --panel-radius: 20px;
+  --control-radius: 28px;
+  background-image: linear-gradient(120deg, #52326933, transparent 60%);
+}
+.culture-trinidad .make-head .eyebrow,
+.culture-trinidad .result-head .eyebrow {
+  color: #e4bd6b;
+}
+.culture-trinidad .masthead-art {
+  border-radius: 90px;
+  border: 2px solid #c19c54;
+}
+.culture-trinidad .song-box {
+  border-top: 5px solid #c19c54;
+}
+.culture-shell .result-head {
+  padding-bottom: 32px;
+}
+.culture-japan .result-head {
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 32px;
+}
+.culture-shell .kanji-gallery {
+  display: block;
+  padding: 24px 34px 22px;
+  background: #e2daca;
+  border: 1px solid #b8ab95;
+  border-radius: 0;
+  box-shadow: 0 24px 55px #43352320;
+  min-height: 0;
+}
+.kanji-gallery .art-colophon {
+  display: flex;
+  justify-content: space-between;
+  margin: 0 0 18px;
+  font:
+    italic 15px Georgia,
+    serif;
+  color: #736553;
+}
+.culture-shell .kanji-gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: none;
+  background: #fff;
+  box-shadow: 0 5px 18px #5b4b3326;
+  border: 10px solid #fff;
+}
+.art-caption {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  padding-top: 22px;
+  color: #665440;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+.art-caption span {
+  max-width: 60%;
+}
+.culture-japan .story-block {
+  border: 0;
+  border-top: 2px solid #993b2d;
+  box-shadow: none;
+  padding: 25px 0;
+  background: transparent;
+}
+.culture-japan .story-block p {
+  font: 400 19px/1.85 var(--display);
+}
+.culture-shell .saved-card {
+  color: var(--ink);
+}
+.culture-shell .empty {
+  color: inherit;
+  border-color: currentColor;
+}
+.culture-shell .story-result > .profile-note {
+  color: inherit;
+  opacity: 0.85;
+}
+.culture-shell .feedback {
+  color: var(--ink);
+}
+.culture-shell .feedback.error {
+  color: #813b2f;
+}
+@media (max-width: 850px) {
+  .country-choices {
+    gap: 10px;
+  }
+  .country-choice h2 {
+    font-size: 20px;
+  }
+  .country-choice-copy {
+    padding: 16px 12px 20px;
+  }
+  .country-choice .culture-visual {
+    height: 170px;
+  }
+  .culture-shell .make-head h1 {
+    font-size: 36px;
+  }
+  .masthead-art {
+    flex-basis: 160px;
+    height: 140px;
+  }
+}
+@media (max-width: 600px) {
+  .culture-shell {
+    padding: 0 20px;
+  }
+  .culture-shell .topbar {
+    height: auto;
+    min-height: 82px;
+    gap: 8px;
+  }
+  .culture-shell .brand {
+    font-size: 34px;
+    letter-spacing: -2px;
+  }
+  .culture-shell .brand .musubi-mark {
+    width: 32px;
+    height: 32px;
+  }
+  .culture-shell .icon-button {
+    width: 38px;
+    height: 38px;
+  }
+  .country-screen {
+    padding: 26px 0 40px;
+  }
+  .culture-shell .country-heading h1 {
+    font-size: 39px;
+    letter-spacing: -1px;
+    max-width: 330px;
+  }
+  .country-heading {
+    margin-bottom: 24px;
+  }
+  .country-choices {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .country-choice {
+    display: grid;
+    grid-template-columns: 92px 1fr;
+    min-height: 101px;
+    align-items: stretch;
+  }
+  .country-choice .culture-visual {
+    height: 100%;
+    min-height: 101px;
+  }
+  .country-choice-copy {
+    min-height: 0;
+    padding: 14px 38px 14px 16px;
+  }
+  .choice-number {
+    display: none;
+  }
+  .country-choice h2 {
+    font-size: 21px;
+    margin: 0 0 7px;
+  }
+  .country-choice-copy > span:last-of-type {
+    font-size: 14px;
+  }
+  .country-choice-copy > svg {
+    bottom: calc(50% - 9px);
+    right: 15px;
+  }
+  .culture-shell .make-head {
+    display: grid;
+    grid-template-columns: 1fr 96px;
+    gap: 18px;
+    min-height: 155px;
+    padding: 24px 0;
+  }
+  .culture-shell .make-head h1 {
+    font-size: 29px;
+  }
+  .culture-shell .make-head p {
+    font-size: 14px;
+  }
+  .culture-shell .make-head .eyebrow {
+    font-size: 12px;
+    letter-spacing: 0.5px;
+  }
+  .masthead-art {
+    height: 125px;
+    width: 96px;
+  }
+  .culture-shell .form-card,
+  .culture-shell .root-card,
+  .culture-shell .story-block {
+    padding: 22px;
+  }
+  .culture-shell .kanji-gallery {
+    padding: 15px 18px 18px;
+  }
+  .culture-shell .kanji-gallery img {
+    border-width: 6px;
+  }
+  .culture-shell .result-head h1 {
+    font-size: 37px;
+  }
+  .art-caption {
+    font-size: 12px;
+    padding-top: 18px;
+  }
+  .culture-japan .story-block {
+    padding: 22px 0;
+  }
+  .culture-shell .profile-layout,
+  .culture-shell .form-layout {
+    gap: 12px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .country-choice,
+  .culture-shell {
+    transition: none;
+  }
+}

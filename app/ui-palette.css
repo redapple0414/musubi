@@ -1,0 +1,209 @@
+/* Shared chrome uses one palette. Country paper and artwork keep their own colors. */
+:root {
+  --musubi-ui-accent: #785746;
+  --musubi-ui-accent-hover: #654938;
+  --musubi-ui-ink: #483b34;
+  --musubi-ui-muted: #80685a;
+  --musubi-ui-border: #d9cdc2;
+  --musubi-ui-surface: #fffdfb;
+  --musubi-ui-tint: #f4eee8;
+}
+
+/* Scope legacy theme tokens to interface containers, never the cultural artwork. */
+:is(
+  .culture-shell .topbar,
+  .culture-shell .gift-choice,
+  .culture-shell .gift-culture-step-card,
+  .culture-shell .gift-input-form,
+  .culture-shell .profile-editor,
+  .culture-shell .feedback-page-card,
+  .culture-shell .simple-encounter-card,
+  .culture-shell .received-card,
+  .culture-shell .people-toolbar,
+  .culture-shell .collection-search,
+  .culture-shell .simple-collection-empty,
+  .culture-shell .received-empty,
+  .culture-shell .gift-result-summary,
+  .culture-shell .compact-gift-culture,
+  .culture-shell .gift-sender-profile,
+  .keepsake-dialog,
+  .feedback-dialog,
+  .gift-sender-profile-popup,
+  .global-navigation-menu,
+  .musubi-language-menu
+) {
+  --ink: var(--musubi-ui-ink);
+  --foreground: var(--musubi-ui-ink);
+  --primary: var(--musubi-ui-accent);
+  --secondary: var(--musubi-ui-accent);
+  --flow-accent: var(--musubi-ui-accent);
+  --surface: var(--musubi-ui-surface);
+  --border: var(--musubi-ui-border);
+  --muted: var(--musubi-ui-tint);
+  color: var(--musubi-ui-ink);
+}
+
+.culture-shell .gift-choice:nth-child(n),
+.culture-shell :is(.simple-encounter-card, .received-card),
+:is(.keepsake-dialog, .feedback-dialog, .gift-sender-profile-popup) {
+  background: var(--musubi-ui-surface);
+  border-color: var(--musubi-ui-border);
+}
+
+.culture-shell
+  :is(
+    .country-choice-copy h2,
+    .gift-culture-heading,
+    .gift-meaning-text,
+    .gift-kanji-meaning,
+    .gift-result-summary dd,
+    .received-copy h2,
+    .encounter-copy h3,
+    .collection-gift-heading,
+    .collection-gift-sender-profile,
+    .collection-gift-back,
+    .simple-collection-heading,
+    .collection-gift-state,
+    .collection-status,
+    .collection-empty-message,
+    .received-note,
+    .created-gift-note
+  ) {
+  color: var(--musubi-ui-ink);
+}
+
+.culture-shell
+  :is(
+    .gift-input-form .field > span,
+    .gift-input-form .field-label,
+    .gift-result-summary dt,
+    .created-gift-meta,
+    .encounter-country,
+    .encounter-date,
+    .gift-sender-label,
+    .gift-culture-step-language,
+    .feedback-page-intro,
+    .profile-note,
+    .allowance-note,
+    .connection-hint
+  ):not(:where(.art-result *, .sample-art *, .music-gift *, .carnival-song *)) {
+  color: var(--musubi-ui-muted);
+  opacity: 1;
+}
+
+/* Controls inside the actual art/player retain the gift's visual treatment. */
+:is(.culture-shell, .keepsake-dialog, .feedback-dialog)
+  :is(.primary, .ghost, .download-button, .text-action):not(
+    :where(
+      .art-result *,
+      .sample-art *,
+      .music-gift *,
+      .carnival-song *,
+      .delete-action
+    )
+  ) {
+  color: var(--musubi-ui-accent);
+}
+:is(.culture-shell, .keepsake-dialog, .feedback-dialog)
+  :is(.primary, .ghost, .download-button):not(
+    :where(.art-result *, .sample-art *, .music-gift *, .carnival-song *)
+  ) {
+  border-color: var(--musubi-ui-border);
+  background-color: var(--musubi-ui-surface);
+}
+:is(.culture-shell, .keepsake-dialog, .feedback-dialog)
+  .primary:not(
+    :where(.art-result *, .sample-art *, .music-gift *, .carnival-song *)
+  ) {
+  border-color: var(--musubi-ui-accent);
+  background-color: var(--musubi-ui-accent);
+  color: #fff;
+}
+:is(.culture-shell, .keepsake-dialog, .feedback-dialog)
+  .primary:hover:not(:disabled):not(
+    :where(.art-result *, .sample-art *, .music-gift *, .carnival-song *)
+  ) {
+  border-color: var(--musubi-ui-accent-hover);
+  background-color: var(--musubi-ui-accent-hover);
+  color: #fff;
+}
+:is(.culture-shell, .keepsake-dialog, .feedback-dialog)
+  :is(.ghost, .download-button):is(:hover, :focus-visible):not(:disabled):not(
+    :where(.art-result *, .sample-art *, .music-gift *, .carnival-song *)
+  ) {
+  border-color: var(--musubi-ui-accent);
+  background-color: var(--musubi-ui-tint);
+  color: var(--musubi-ui-accent);
+}
+
+.culture-shell
+  :is(
+    .gift-input-form,
+    .profile-editor,
+    .feedback-page-card,
+    .collection-search
+  )
+  :is(input:not([type='checkbox']):not([type='radio']), textarea, select),
+.keepsake-dialog .field :is(input, textarea, select) {
+  color: var(--musubi-ui-ink);
+  border-color: var(--musubi-ui-border);
+  background-color: var(--musubi-ui-surface);
+}
+.culture-shell
+  :is(
+    .gift-input-form,
+    .profile-editor,
+    .feedback-page-card,
+    .collection-search
+  )
+  :is(input, textarea, select):focus-visible,
+:is(.culture-shell, .keepsake-dialog, .feedback-dialog)
+  :is(.primary, .ghost, .download-button, .text-action):focus-visible:not(
+    :where(.art-result *, .sample-art *, .music-gift *, .carnival-song *)
+  ) {
+  outline-color: var(--musubi-ui-accent);
+}
+
+.culture-shell .creation-progress li[data-state='current'] {
+  color: var(--musubi-ui-accent);
+  border-bottom-color: var(--musubi-ui-accent);
+}
+.culture-shell
+  .creation-progress
+  li:not([data-state='current']):not([data-state='complete']),
+.culture-shell .creation-progress-number {
+  color: var(--musubi-ui-muted);
+}
+.culture-shell
+  .creation-progress
+  [data-state='current']
+  > .creation-progress-number {
+  color: #fff;
+  background-color: var(--musubi-ui-accent);
+}
+.culture-shell :is(.people-view-toggle, .collection-nav) {
+  color: var(--musubi-ui-accent);
+  background-color: var(--musubi-ui-tint);
+}
+.culture-shell .people-view-toggle button.active {
+  color: #fff;
+  background-color: var(--musubi-ui-accent);
+}
+.culture-shell .collection-nav a:is(:hover, [aria-current='page']),
+.musubi-language-menu
+  [data-slot='select-item']:is(
+    :hover,
+    :focus,
+    [data-highlighted],
+    [data-selected]
+  ) {
+  color: var(--musubi-ui-accent);
+  background-color: var(--musubi-ui-tint);
+}
+.culture-shell .topbar > .musubi-bottom-nav {
+  border-color: var(--musubi-ui-border);
+  background-color: var(--musubi-ui-surface);
+}
+.culture-shell .topbar > .musubi-bottom-nav > :is(button, a).is-active {
+  color: var(--musubi-ui-accent);
+}

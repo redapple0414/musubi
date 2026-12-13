@@ -1,0 +1,298 @@
+.cultural-gift-artwork {
+  display: block;
+  min-width: 0;
+  overflow: hidden;
+}
+.cultural-gift-artwork > section {
+  width: 100%;
+  min-width: 0;
+}
+.cultural-gift-artwork img.cultural-picture {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: none;
+  object-fit: contain;
+  border-radius: 16px;
+}
+.cultural-gift-artwork .text-action {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 8px;
+  font-size: 0.9rem;
+  min-height: 44px;
+}
+.cultural-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin: 12px 0;
+}
+.cultural-controls [aria-pressed='true'],
+.cultural-scene-tabs [aria-pressed='true'] {
+  color: var(--brown, #765241);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+.cultural-repeat {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  overflow: hidden;
+  border-radius: 16px;
+}
+.cultural-repeat img.cultural-picture {
+  border-radius: 0;
+}
+.cultural-reveal {
+  overflow: hidden;
+}
+.cultural-reveal.is-revealing {
+  animation: cultural-reveal 3s ease-out both;
+}
+@keyframes cultural-reveal {
+  from {
+    clip-path: inset(0 0 100%);
+  }
+  to {
+    clip-path: inset(0);
+  }
+}
+.cultural-kaavad-stage {
+  position: relative;
+  aspect-ratio: 1/2;
+  width: min(230px, 100%);
+  margin-inline: auto;
+  overflow: hidden;
+  background: #f7e6c1;
+  border-radius: 16px;
+  perspective: 900px;
+}
+.cultural-kaavad-scene {
+  position: absolute;
+  inset: 0;
+  background-size: 300% 100%;
+  background-repeat: no-repeat;
+}
+.cultural-kaavad-doors {
+  position: absolute;
+  inset: 0;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: #fff3d6;
+  font: inherit;
+  cursor: pointer;
+  perspective: 900px;
+}
+.cultural-kaavad-doors span {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 50%;
+  background: repeating-linear-gradient(
+    90deg,
+    #874224 0 11px,
+    #994e2d 11px 16px
+  );
+  border: 7px double #d59d51;
+  transition: transform 700ms ease;
+  transform-style: preserve-3d;
+}
+.cultural-kaavad-doors span:first-child {
+  left: 0;
+  transform-origin: left center;
+}
+.cultural-kaavad-doors span:nth-child(2) {
+  right: 0;
+  transform-origin: right center;
+}
+.cultural-kaavad-doors strong {
+  position: absolute;
+  left: 15%;
+  right: 15%;
+  top: 48%;
+  padding: 12px;
+  background: #6d321dde;
+  border-radius: 30px;
+  font-size: 0.95rem;
+  transition: opacity 200ms;
+}
+.cultural-kaavad-doors[data-open='true'] span:first-child {
+  transform: rotateY(-100deg);
+}
+.cultural-kaavad-doors[data-open='true'] span:nth-child(2) {
+  transform: rotateY(100deg);
+}
+.cultural-kaavad-doors[data-open='true'] strong {
+  opacity: 0;
+}
+.cultural-kaavad-doors[data-open='true'] {
+  pointer-events: none;
+}
+.cultural-scene-tabs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin: 12px 0;
+}
+.cultural-scene-tabs button {
+  flex-direction: column;
+  min-width: 0;
+  border-radius: 12px;
+  border: 1px solid #d5c3aa;
+  white-space: normal;
+}
+.cultural-scene-tabs span {
+  overflow-wrap: anywhere;
+  font-size: 0.78rem;
+}
+.cultural-story-copy {
+  padding: 12px 4px;
+}
+.cultural-story-copy p {
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+.cultural-loteria-board {
+  position: relative;
+}
+.cultural-loteria-cells {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+}
+.cultural-loteria-cells button {
+  display: grid;
+  place-items: center;
+  border: 2px solid transparent;
+  background: transparent;
+  cursor: pointer;
+  border-radius: 12px;
+}
+.cultural-loteria-cells button:focus-visible {
+  border-color: #73503b;
+  outline: 2px solid white;
+}
+.cultural-loteria-cells span {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #765241e8;
+  color: #fff;
+  box-shadow: 0 2px 10px #32211560;
+}
+.cultural-note-letters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin: 14px 0;
+}
+.cultural-note-letters span {
+  display: flex;
+  flex-direction: column;
+  padding: 8px;
+  min-width: 38px;
+  border-radius: 12px;
+  background: #f3ede5;
+  text-align: center;
+}
+.cultural-note-letters [data-active='true'],
+.cultural-pan-face [data-active='true'] {
+  background: #765241;
+  color: white;
+  transform: scale(1.08);
+}
+.cultural-gift-artwork progress,
+.cultural-gift-artwork audio {
+  display: block;
+  width: 100%;
+  margin: 14px 0;
+  accent-color: #765241;
+}
+.cultural-pan-face {
+  position: relative;
+  aspect-ratio: 1;
+  width: min(300px, 100%);
+  margin: 18px auto;
+  border: 12px solid #b7b9b7;
+  border-radius: 50%;
+  background: radial-gradient(ellipse, #f1f1ec, #c0c8c8 58%, #727d7e);
+  box-shadow: inset 0 0 0 4px #e6e4d9;
+}
+.cultural-pan-face button {
+  position: absolute;
+  translate: -50% -50%;
+  width: 42px;
+  height: 42px;
+  border: 1px solid #808e8c;
+  border-radius: 48%;
+  background: #e5e8df;
+  font: inherit;
+  font-size: 0.8rem;
+  transition: background 100ms;
+  cursor: pointer;
+}
+.cultural-sway {
+  animation: cultural-sway 2s ease-in-out infinite;
+  transform-origin: 50% 95%;
+}
+@keyframes cultural-sway {
+  0%,
+  100% {
+    transform: rotate(-3deg);
+  }
+  50% {
+    transform: rotate(3deg);
+  }
+}
+.cultural-robber-captions {
+  line-height: 1.9;
+  padding: 12px 2px;
+}
+.cultural-robber-captions span {
+  border-radius: 4px;
+  transition: background 150ms;
+}
+.cultural-robber-captions [data-active='true'] {
+  background: #eed4ae;
+  color: #4b3023;
+}
+@media (prefers-reduced-motion: reduce) {
+  .cultural-reveal.is-revealing,
+  .cultural-sway {
+    animation: none;
+  }
+  .cultural-kaavad-doors span {
+    transition: none;
+  }
+  .cultural-note-letters [data-active='true'],
+  .cultural-pan-face [data-active='true'] {
+    transform: none;
+  }
+}
+
+.cultural-gift-artwork img.cultural-kaavad-scene {
+  position: absolute;
+  top: 0;
+  width: 300%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  object-fit: fill;
+  border-radius: 0;
+}
+fieldset.cultural-robber-captions {
+  border: 0;
+  min-width: 0;
+  margin: 0;
+}

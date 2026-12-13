@@ -1,0 +1,14 @@
+Local flag assets from flag-icons, version 7.3.2.
+
+Copyright and permission terms are reproduced in LICENSE.txt.
+Upstream project: https://github.com/lipis/flag-icons
+Pinned release: https://github.com/lipis/flag-icons/releases/tag/v7.3.2
+Official npm metadata: https://registry.npmjs.org/flag-icons/7.3.2
+Archive: https://registry.npmjs.org/flag-icons/-/flag-icons-7.3.2.tgz
+Archive integrity (verified before extraction): sha512-QkaZ6Zvai8LIjx+UNAHUJ5Dhz9OLZpBDwCRWxF6YErxIcR16jTkIFm3bFu54EkvKQy4+wicW+Gm7/0631wVQyQ==
+
+Only flags/4x3 SVG files matching lib/country-options.json were copied,
+including gb-sct.svg (Scotland). The SVG files are unmodified upstream assets.
+No script, embedded image, external href/src, external CSS URL, or animation
+was found during the import safety check. Files are served locally;
+there is no runtime CDN or additional package dependency.

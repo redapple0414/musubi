@@ -1,0 +1,12 @@
+.country-flag-image {
+  display: inline-block;
+  flex: none;
+  width: 1.3em;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  vertical-align: middle;
+  border: 1px solid #483b341a;
+  border-radius: 2px;
+  background: #fff;
+}

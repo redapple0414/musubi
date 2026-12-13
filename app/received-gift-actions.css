@@ -1,0 +1,61 @@
+.culture-shell.minimum-flow
+  .minimum-result
+  .result-head
+  .received-gift-menu-trigger {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  min-width: 44px;
+  min-height: 44px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  box-shadow: none;
+  color: #785746;
+}
+.culture-shell.minimum-flow
+  .minimum-result
+  .result-head
+  .received-gift-menu-trigger:hover {
+  background: #efe8e1;
+}
+.received-gift-menu {
+  width: max-content;
+  max-width: min(300px, calc(100vw - 32px));
+  padding: 6px;
+  background: #fffdf8;
+  color: #344843;
+  border-radius: 14px;
+}
+.received-gift-menu [data-slot='dropdown-menu-item'] {
+  min-height: 44px;
+  padding: 10px 12px;
+  gap: 8px;
+}
+.received-removal-dialog > [data-slot='dialog-title'] {
+  margin: 0;
+  font-size: 19px;
+  line-height: 1.5;
+}
+.received-removal-dialog > [data-slot='dialog-description'] {
+  margin: 0;
+  color: #75655b;
+  line-height: 1.7;
+}
+.received-removal-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 6px;
+}
+.received-removal-buttons > button {
+  min-height: 44px;
+}
+.received-removal-dialog .inline-error {
+  margin: 0;
+}

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 660" fill="none">
+<title>Original calypso venue and panyard with a Savannah grandstand line</title>
+<desc>Quiet red, blue and gold ink evokes practice and performance spaces in Port of Spain.</desc>
+<!-- NALIS describes calypso tents as practice/performance spaces, later housed
+in permanent venues. This is evocative original linework, not an architectural
+record or a claim about a named musician's premises.
+https://www.nalis.gov.tt/resources/tt-content-guide/calypso/
+https://www.nalis.gov.tt/resources/tt-content-guide/steelband/
+https://nationaltrust.tt/panyards-of-trinidad/ -->
+<defs><pattern id="metal" width="13" height="13" patternUnits="userSpaceOnUse"><ellipse cx="3" cy="4" rx="1.8" ry="1.1" stroke="#587c94" stroke-opacity=".2" stroke-width=".6"/><path d="m8 9 2 1" stroke="#b89148" stroke-opacity=".3" stroke-width=".8"/></pattern>
+<g id="practice-pan" stroke-linejoin="round"><ellipse rx="43" ry="25" fill="#f5ece0" fill-opacity=".38" stroke="#a33642" stroke-width="1.5"/><ellipse rx="38" ry="21" fill="url(#metal)" stroke="#b5904c" stroke-width=".9"/><ellipse rx="11" ry="7" stroke="#52748c" stroke-width=".9"/><path d="M-31-8q9-8 19-5m25 0q12 0 18 8m-62 15q10 9 20 5m23 0q12 1 19-6M-43 0v16c0 18 20 30 43 30s43-12 43-30V0m-30 44 9 65m-52-65-9 65m2-20h57" stroke="#a33642" stroke-width="1.2"/></g></defs>
+<!-- A calm open-front calypso venue, with a small microphone on its stage. -->
+<g stroke="#a33642" stroke-opacity=".32" stroke-linecap="round" stroke-linejoin="round"><path d="M-18 373 140 287l153 83M-8 377h289M15 377v171m244-171v171M15 548h244M27 558h220" stroke-width="1.9"/><path d="m10 368 130-69 129 69M37 377v151m199-151v151M37 528h199" stroke-width="1.1"/><path d="M38 387q29 15 18 104l-18 36m197-140q-29 15-18 104l18 36" fill="#657c95" fill-opacity=".1" stroke="#52748c" stroke-opacity=".35" stroke-width="1.2"/><path d="M140 310v48m-82 25h165" stroke="#b28b42" stroke-opacity=".65" stroke-width="1.4"/><path d="M128 406v72m0 0-17 34m17-34 16 34m-28-106h25m-13-12v12" stroke-width="1.4"/><ellipse cx="128" cy="393" rx="5" ry="8" stroke-width="1.1"/></g>
+<!-- A panyard grouping: pans and a music stand, with open practice space. -->
+<g opacity=".37"><use href="#practice-pan" transform="translate(284 533) rotate(-6)"/><use href="#practice-pan" transform="translate(385 556) scale(.84)"/><path d="m275 485 31 22m-15-29 27 20" stroke="#b28b42" stroke-width="2.5" stroke-linecap="round"/><path d="m225 482 35-6 7 27-36 7Zm22 26 7 57m-13 0h26" stroke="#52748c" stroke-width="1.1"/></g>
+<!-- An abstract grandstand/oval horizon, not a measured landmark drawing. -->
+<g stroke="#52748c" stroke-opacity=".2" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"><path d="m228 382 188-28 98 15-185 25ZM240 397h266m-252-2v39m40-41v41m42-44v44m43-51v51m43-57v57m42-49v49m38-42v42M237 443h277M247 451h256M257 459h239"/><path d="M154 622c89-35 239-44 377-18M208 635c85-19 195-22 312-10"/></g>
+<path d="M0 586c41-4 91-1 145 10" stroke="#b28b42" stroke-opacity=".24" stroke-width="1.3"/>
+</svg>

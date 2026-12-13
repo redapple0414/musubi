@@ -1,0 +1,457 @@
+/* One quiet, bounded surface: cultural context and gift preview share a frame. */
+.culture-shell.culture-story-page {
+  height: 100svh;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  padding-bottom: max(12px, env(safe-area-inset-bottom));
+}
+.culture-story-page > .topbar {
+  flex: none;
+  min-height: 64px;
+  padding-block: 10px;
+}
+.culture-card {
+  width: min(100%, 680px);
+  min-height: 0;
+  flex: 1;
+  max-height: 790px;
+  margin: 16px auto 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 22px;
+  background: var(--surface);
+  color: var(--ink);
+  border: 1px solid var(--border);
+  border-radius: var(--panel-radius, 14px);
+  box-shadow: 0 12px 36px #1d252b0a;
+}
+.culture-card-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex: none;
+}
+.culture-card-heading > div > span {
+  font-size: 13px;
+  letter-spacing: 0.05em;
+}
+.culture-card-heading h1 {
+  font: 400 30px/1.2 var(--display);
+  margin: 3px 0 0;
+  color: inherit;
+}
+.culture-back {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  color: inherit;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+}
+.culture-tabs {
+  flex: 1;
+  min-height: 0;
+  gap: 12px;
+}
+.culture-card .culture-tab-list {
+  width: 100%;
+  min-height: 44px;
+  height: 44px;
+  padding: 3px;
+  background: var(--muted);
+  border-radius: 9px;
+  flex: none;
+}
+.culture-tab-list [data-slot='tabs-trigger'] {
+  min-height: 38px;
+  height: 38px;
+  color: var(--ink);
+  background: transparent;
+  font-size: 15px;
+}
+.culture-tab-list [data-active] {
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: 0 1px 6px #00000014;
+}
+.culture-tab-panel {
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+}
+.culture-tab-panel[hidden] {
+  display: none;
+}
+.compact-culture {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+.culture-story-page .compact-culture-art {
+  width: 100%;
+  height: clamp(85px, 19svh, 170px);
+  flex: none;
+  background-size: 500% auto;
+  background-position-y: 50%;
+  border-radius: 5px;
+  margin-bottom: 16px;
+}
+.compact-facts {
+  display: grid;
+  gap: 18px;
+}
+.compact-facts > section {
+  display: flex;
+  gap: 13px;
+}
+.fact-number {
+  font:
+    italic 16px/1.5 Georgia,
+    serif;
+  color: var(--primary);
+  opacity: 0.8;
+}
+.compact-facts h2 {
+  font: 500 20px/1.35 var(--display);
+  margin: 0 0 5px;
+  color: inherit;
+}
+.compact-facts p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.65;
+}
+.culture-source-button,
+.culture-source-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: inherit;
+  background: none;
+  border: 0;
+  padding: 8px 0;
+  min-height: 40px;
+  font-size: 13px;
+  cursor: pointer;
+}
+.culture-source-button {
+  align-self: flex-start;
+  margin-top: auto;
+}
+.compact-sources > a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  color: inherit;
+  border-bottom: 1px solid var(--border);
+  padding: 20px 0;
+  line-height: 1.6;
+}
+.compact-sources h2 {
+  font-size: 22px;
+  margin: 12px 0;
+}
+.culture-card .culture-make {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  text-decoration: none;
+  min-height: 48px;
+  height: 48px;
+  padding: 10px 16px;
+  flex: none;
+}
+.compact-sample > .sample-art {
+  width: min(100%, 330px);
+  max-height: 36svh;
+  aspect-ratio: 1;
+  margin: 0 auto;
+  border-radius: 4px;
+}
+.compact-sample-caption {
+  margin: 12px 0 6px;
+  font-size: 15px;
+  line-height: 1.6;
+}
+.compact-sample-note {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.5;
+  opacity: 0.8;
+}
+.compact-sample-trinidad > .sample-record {
+  width: 100%;
+  height: 90px;
+  max-height: 90px;
+  flex-direction: row;
+  gap: 12px;
+  padding: 12px;
+}
+.compact-sample-trinidad .sample-record > strong {
+  font-size: 30px;
+}
+.compact-sample .name-motif {
+  padding: 12px 0 0;
+  margin: 0;
+  border: 0;
+}
+.compact-sample .name-motif h3 {
+  font-size: 15px;
+  margin: 0 0 8px;
+}
+.compact-sample .name-motif p {
+  font-size: 12px;
+  line-height: 1.5;
+  margin: 6px 0;
+}
+.compact-sample .motif-notes button {
+  min-height: 64px;
+  padding: 8px;
+}
+.compact-sample .kaavad {
+  padding: 10px;
+}
+.compact-sample .kaavad > p {
+  font-size: 14px;
+  margin: 0 0 10px;
+}
+.compact-sample .kaavad-panels {
+  max-height: 31svh;
+}
+.compact-sample .kaavad-panel {
+  min-height: 0;
+}
+.story-weave canvas {
+  width: 100%;
+  height: clamp(110px, 24svh, 200px);
+  object-fit: cover;
+  display: block;
+  border-radius: 4px;
+}
+.weave-controls {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  margin: 10px 0;
+}
+.weave-controls input,
+.weave-controls select {
+  width: 100%;
+  min-width: 0;
+  min-height: 40px;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  background: var(--surface);
+  color: var(--ink);
+  padding: 7px 10px;
+  font-size: 16px;
+}
+.weave-controls select {
+  grid-column: 1 / -1;
+}
+.tartan-signature {
+  margin: 0 0 20px;
+}
+.tartan-signature h3 {
+  margin: 0 0 12px;
+}
+.signature-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+.signature-name {
+  min-width: 0;
+}
+.signature-name > span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.signature-name > span > i {
+  height: 8px;
+  width: 8px;
+  border-radius: 50%;
+  flex: none;
+}
+.signature-bands {
+  display: flex;
+  gap: 2px;
+  margin-top: 6px;
+}
+.signature-bands > span {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+.signature-bands > span > span {
+  text-align: center;
+  overflow: hidden;
+  font-size: 12px;
+  height: 20px;
+}
+.signature-bands i {
+  height: 14px;
+  border-radius: 1px;
+}
+.tartan-signature p {
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 12px 0 0;
+}
+.tartan-signature.compact {
+  margin-bottom: 0;
+}
+.country-choice.gift-choice {
+  position: relative;
+  text-decoration: none;
+  color: inherit;
+}
+.country-choice.gift-choice:focus-visible,
+.culture-back:focus-visible {
+  outline: 3px solid var(--primary);
+  outline-offset: 3px;
+}
+@media (max-width: 600px) {
+  .culture-shell.culture-story-page {
+    padding-inline: 12px;
+    padding-bottom: max(8px, env(safe-area-inset-bottom));
+  }
+  .culture-story-page > .topbar {
+    min-height: 56px;
+    height: 56px;
+    padding-block: 8px;
+  }
+  .culture-card {
+    margin-top: 8px;
+    padding: 14px;
+    gap: 10px;
+  }
+  .culture-card-heading h1 {
+    font-size: 25px;
+  }
+  .culture-card-heading > div > span {
+    font-size: 12px;
+  }
+  .culture-tabs {
+    gap: 10px;
+  }
+  .culture-story-page .compact-culture-art {
+    height: clamp(80px, 17svh, 135px);
+    margin-bottom: 12px;
+  }
+  .compact-facts {
+    gap: 14px;
+  }
+  .compact-facts h2 {
+    font-size: 18px;
+  }
+  .compact-facts p {
+    font-size: 14px;
+    line-height: 1.65;
+  }
+  .compact-sample-caption {
+    font-size: 14px;
+    margin-top: 8px;
+  }
+  .compact-sample-trinidad > .sample-record {
+    gap: 8px;
+    height: 76px;
+  }
+  .compact-sample-trinidad .sample-record > span {
+    font-size: 18px;
+  }
+  .compact-sample-trinidad .sample-record > svg {
+    width: 25px;
+  }
+  .compact-sample-trinidad .sample-record > small {
+    font-size: 10px;
+  }
+}
+@media (max-height: 680px) {
+  .culture-story-page .compact-culture-art {
+    height: 80px;
+  }
+  .compact-facts {
+    gap: 10px;
+  }
+  .story-weave canvas {
+    height: 110px;
+  }
+  .culture-card {
+    padding: 12px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .culture-story-page * {
+    scroll-behavior: auto;
+  }
+}
+/* Keep creation the full card target; the separate book link opens its story. */
+.country-create-link {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  width: 100%;
+  min-width: 0;
+  color: inherit;
+  text-decoration: none;
+}
+.country-culture-link {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #d8cec2;
+  border-radius: 50%;
+  background: #fffdf8f2;
+  color: #453a30;
+}
+.country-culture-link:hover {
+  background: #f0e7d8;
+}
+.country-create-link:focus-visible {
+  outline: 3px solid var(--primary);
+  outline-offset: -4px;
+  border-radius: inherit;
+}
+.country-culture-link:focus-visible {
+  outline: 3px solid var(--primary);
+  outline-offset: 2px;
+}
+@media (max-width: 600px),
+  (max-width: 960px) and (max-height: 500px) and (orientation: landscape) {
+  .gift-choice .country-create-link {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: inherit;
+    height: 100%;
+    min-height: 0;
+  }
+  .gift-choice .country-culture-link {
+    top: 50%;
+    right: 8px;
+    transform: translateY(-50%);
+  }
+  .gift-choice .country-choice-copy {
+    padding-right: 60px;
+  }
+  .gift-choice .country-choice-copy > svg {
+    display: none;
+  }
+}

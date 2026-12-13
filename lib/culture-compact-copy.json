@@ -1,0 +1,292 @@
+{
+  "en": {
+    "culture": "Culture",
+    "sample": "Sample",
+    "sources": "Sources",
+    "sourceClose": "Back to culture",
+    "facts": {
+      "japan": [
+        {
+          "title": "A feeling in one character",
+          "body": "In Japan, a kanji can hold a personal message or capture a shared moment. The annual Kanji of the Year condenses public memories into one character, showing how meaning makes writing a cultural gesture."
+        },
+        {
+          "title": "Brushwork gives characters expression",
+          "body": "Kanji came to Japan from China. In shodō, brush, ink and paper give kanji and kana expressive form; a carved signature seal, or rakkan-in, can add the artist's mark."
+        }
+      ],
+      "scotland": [
+        {
+          "title": "Wearing a sense of belonging",
+          "body": "Tartan makes belonging visible. In Scotland it can connect people to a clan, place, or community. Clans grew through family, land, and allegiance; a shared surname alone does not prove descent."
+        },
+        {
+          "title": "One weave, many variants",
+          "body": "A tartan's sett repeats a colour sequence through warp and weft. Stripe widths shape its pattern. One clan can have several variants, including dress and hunting tartans."
+        }
+      ],
+      "india": [
+        {
+          "title": "A shrine that travels",
+          "body": "In Bassi, Rajasthan, Suthar makers paint stories on a portable wooden shrine called a Kaavad. It joins craft, devotion and performance: religious epics, family histories and local stories can live together in one object."
+        },
+        {
+          "title": "Doors give stories their rhythm",
+          "body": "Kaavadiya Bhat storytellers carry the shrine from village to village and unfold its hinged panels during a recitation. Each opening reveals another painted scene, letting the object itself pace the telling."
+        }
+      ],
+      "mexico": [
+        {
+          "title": "Imagination becomes shared heritage",
+          "body": "Pedro Linares's fantastic creatures became symbols of Mexican folk creativity. Born in Mexico City, alebrijes show how one maker's imagination can grow into a tradition celebrated by a wider community."
+        },
+        {
+          "title": "Two materials, distinct crafts",
+          "body": "Linares combined animal features in painted paper and cardboard, using cartonería. In Oaxaca, including San Martín Tilcajete, makers also carve alebrijes from wood: a different craft with its own techniques."
+        }
+      ],
+      "trinidad": [
+        {
+          "title": "A voice for a nation",
+          "body": "Calypso gives Trinidad and Tobago a voice for telling its own story. Singers turn politics, everyday life and social criticism into witty songs, making performance a place for public reflection."
+        },
+        {
+          "title": "Three traditions, different roles",
+          "body": "Calypso foregrounds storytelling; soca grew from Lord Shorty's blend of calypso and Indo-Caribbean rhythms. Steelpan is a separate invention: metal shaped and tuned into notes, played in ensembles called steelbands."
+        }
+      ]
+    }
+  },
+  "ja": {
+    "culture": "文化",
+    "sample": "サンプル",
+    "sources": "出典",
+    "sourceClose": "文化の説明に戻る",
+    "facts": {
+      "japan": [
+        {
+          "title": "一文字に、思いを託す",
+          "body": "漢字は、気持ちや出来事を一文字に込められる表現です。日本では、大切な人へ一字を贈ったり、「今年の漢字」で一年を振り返ったり。文字の意味が、人の思いや社会の記憶を結びます。"
+        },
+        {
+          "title": "筆と印が、文字に表情を",
+          "body": "中国から伝わった漢字は、日本の文字文化に根づきました。書道では筆・墨・紙で漢字や仮名を表現し、文字を刻んだ「落款印」を作者のしるしとして添えることがあります。"
+        }
+      ],
+      "scotland": [
+        {
+          "title": "つながりを、身にまとう",
+          "body": "タータンは、クランや土地、共同体とのつながりを目に見える模様にします。クランは血縁・土地・忠誠から育った集団。同じ姓だけで血統が証明されるわけではありません。"
+        },
+        {
+          "title": "ひとつの織り、多彩な模様",
+          "body": "「セット」と呼ぶ色の並びを、縦糸と横糸に繰り返します。縞の幅も模様を決める要素。ひとつのクランにも、ドレス用やハンティング用など複数のタータンがあります。"
+        }
+      ],
+      "india": [
+        {
+          "title": "物語と信仰を運ぶ、小さな祠",
+          "body": "ラージャスターン州バッシーのスータル職人が、木の小さな祠に物語を描くカーヴァッド。工芸・信仰・語りが一体となり、宗教の叙事詩、家族の系譜、地域の物語を一つの箱に収めます。"
+        },
+        {
+          "title": "開く順番が、物語のリズムに",
+          "body": "カーヴァディヤ・バートと呼ばれる語り手が祠を村々へ運び、語りながら絵入りの扉を開きます。開くたびに次の場面が現れ、箱そのものが物語を伝える順序と間合いをつくります。"
+        }
+      ],
+      "mexico": [
+        {
+          "title": "ひとりの空想が、文化になる",
+          "body": "メキシコシティの職人ペドロ・リナレスが生んだ空想のいきものは、メキシコ民芸の創造力を象徴する存在に。アレブリヘには、ひとりの想像が多くの人に親しまれる文化へ育った物語があります。"
+        },
+        {
+          "title": "紙と木、それぞれの技",
+          "body": "リナレスは、紙や厚紙を使う「カルトネリア」で動物の特徴を組み合わせ、彩色しました。オアハカのサン・マルティン・ティルカヘテなどでは、異なる技法で木彫りのアレブリヘもつくられます。"
+        }
+      ],
+      "trinidad": [
+        {
+          "title": "自分たちの物語を、歌う声",
+          "body": "カリプソは、トリニダード・トバゴの人々が自分たちの社会を語る声です。政治、日々の暮らし、社会への批評を機知に富む歌にし、聴衆と考えを交わす場をつくってきました。"
+        },
+        {
+          "title": "歌、リズム、楽器の違い",
+          "body": "カリプソは語りの歌。ソカはロード・ショーティがカリプソとインド系カリブのリズムを融合させて発展させました。スティールパンは金属を成形・調律した別の楽器で、合奏団をスティールバンドと呼びます。"
+        }
+      ]
+    }
+  },
+  "es": {
+    "culture": "Cultura",
+    "sample": "Ejemplo",
+    "sources": "Fuentes",
+    "sourceClose": "Volver a cultura",
+    "facts": {
+      "japan": [
+        {
+          "title": "Un carácter, todo un sentimiento",
+          "body": "En Japón, un kanji puede expresar un mensaje personal o condensar un momento compartido. El Kanji del Año resume recuerdos colectivos en un carácter: el significado convierte la escritura en un gesto cultural."
+        },
+        {
+          "title": "El pincel da expresión",
+          "body": "Los kanji llegaron a Japón desde China. En el shodō, pincel, tinta y papel dan expresión a kanji y kana; un sello de firma grabado, o rakkan-in, puede añadir la marca del artista."
+        }
+      ],
+      "scotland": [
+        {
+          "title": "Vestir un sentido de pertenencia",
+          "body": "En Escocia, el tartán hace visible un vínculo con un clan, lugar o comunidad. Los clanes crecieron mediante familia, territorio y lealtad; compartir apellido no demuestra ascendencia."
+        },
+        {
+          "title": "Un tejido, muchas variantes",
+          "body": "El sett del tartán repite una secuencia de colores en urdimbre y trama. El ancho de las franjas define el patrón. Un clan puede tener varias versiones, como las de gala y caza."
+        }
+      ],
+      "india": [
+        {
+          "title": "Un santuario que viaja",
+          "body": "En Bassi, Rajastán, los artesanos Suthar pintan historias en un santuario portátil de madera llamado Kaavad. Artesanía, devoción y representación reúnen epopeyas religiosas, genealogías y relatos locales en un mismo objeto."
+        },
+        {
+          "title": "Las puertas marcan el relato",
+          "body": "Los narradores Kaavadiya Bhat llevan el santuario de pueblo en pueblo y despliegan sus paneles durante la recitación. Cada apertura descubre otra escena pintada: el propio objeto marca el ritmo del relato."
+        }
+      ],
+      "mexico": [
+        {
+          "title": "La imaginación se vuelve patrimonio",
+          "body": "Las criaturas de Pedro Linares se convirtieron en símbolos de la creatividad popular mexicana. Nacidos en Ciudad de México, los alebrijes muestran cómo la imaginación de un artesano puede convertirse en una tradición compartida."
+        },
+        {
+          "title": "Dos materiales, distintos oficios",
+          "body": "Linares combinó rasgos animales en papel y cartón pintados, mediante la cartonería. En Oaxaca, incluido San Martín Tilcajete, también se tallan alebrijes en madera: otro oficio, con técnicas propias."
+        }
+      ],
+      "trinidad": [
+        {
+          "title": "La voz de un país",
+          "body": "El calipso permite a Trinidad y Tobago contar su propia historia. Sus cantantes convierten la política, la vida cotidiana y la crítica social en canciones ingeniosas, haciendo de la actuación un espacio de reflexión colectiva."
+        },
+        {
+          "title": "Tres tradiciones, distintos papeles",
+          "body": "El calipso cuenta historias; la soca surgió de la mezcla de Lord Shorty entre calipso y ritmos indocaribeños. El steelpan es otra invención: metal moldeado y afinado para producir notas, interpretado en conjuntos llamados steelbands."
+        }
+      ]
+    }
+  },
+  "pt": {
+    "culture": "Cultura",
+    "sample": "Exemplo",
+    "sources": "Fontes",
+    "sourceClose": "Voltar à cultura",
+    "facts": {
+      "japan": [
+        {
+          "title": "Um caractere, todo um sentimento",
+          "body": "No Japão, um kanji pode expressar uma mensagem pessoal ou condensar um momento compartilhado. O Kanji do Ano resume memórias coletivas em um caractere: o significado faz da escrita um gesto cultural."
+        },
+        {
+          "title": "O pincel dá expressão",
+          "body": "Os kanji chegaram ao Japão vindos da China. No shodō, pincel, tinta e papel dão expressão a kanji e kana; um selo de assinatura gravado, ou rakkan-in, pode acrescentar a marca do artista."
+        }
+      ],
+      "scotland": [
+        {
+          "title": "Vestir um sentido de pertencimento",
+          "body": "Na Escócia, o tartan torna visível a ligação com um clã, lugar ou comunidade. Os clãs cresceram por família, território e lealdade; ter o mesmo sobrenome não comprova descendência."
+        },
+        {
+          "title": "Uma trama, muitas variantes",
+          "body": "O sett do tartan repete uma sequência de cores na urdidura e na trama. A largura das listras define o padrão. Um clã pode ter várias versões, como as de gala e caça."
+        }
+      ],
+      "india": [
+        {
+          "title": "Um santuário que viaja",
+          "body": "Em Bassi, no Rajastão, artesãos Suthar pintam histórias num santuário portátil de madeira chamado Kaavad. Artesanato, devoção e apresentação reúnem epopeias religiosas, genealogias e histórias locais num só objeto."
+        },
+        {
+          "title": "As portas marcam a história",
+          "body": "Narradores Kaavadiya Bhat levam o santuário de aldeia em aldeia e abrem seus painéis durante a recitação. Cada abertura revela outra cena pintada, e o próprio objeto dá ritmo à história."
+        }
+      ],
+      "mexico": [
+        {
+          "title": "A imaginação vira patrimônio",
+          "body": "As criaturas de Pedro Linares se tornaram símbolos da criatividade popular mexicana. Nascidos na Cidade do México, os alebrijes mostram como a imaginação de um artesão pode se transformar em uma tradição compartilhada."
+        },
+        {
+          "title": "Dois materiais, ofícios diferentes",
+          "body": "Linares combinou traços animais em papel e papelão pintados, usando a cartonería. Em Oaxaca, incluindo San Martín Tilcajete, também se esculpem alebrijes em madeira: outro ofício, com técnicas próprias."
+        }
+      ],
+      "trinidad": [
+        {
+          "title": "A voz de um país",
+          "body": "O calipso permite a Trinidad e Tobago contar sua própria história. Seus cantores transformam política, cotidiano e crítica social em canções espirituosas, fazendo da apresentação um espaço de reflexão coletiva."
+        },
+        {
+          "title": "Três tradições, diferentes papéis",
+          "body": "O calipso conta histórias; a soca surgiu da mistura de Lord Shorty entre calipso e ritmos indo-caribenhos. O steelpan é outra invenção: metal moldado e afinado para produzir notas, tocado em conjuntos chamados steelbands."
+        }
+      ]
+    }
+  },
+  "hi": {
+    "culture": "संस्कृति",
+    "sample": "नमूना",
+    "sources": "स्रोत",
+    "sourceClose": "संस्कृति पर वापस",
+    "facts": {
+      "japan": [
+        {
+          "title": "एक अक्षर में एक भावना",
+          "body": "जापान में एक कांजी निजी संदेश या साझा अनुभव समेट सकता है। हर साल चुना जाने वाला ‘वर्ष का कांजी’ सामूहिक यादों को एक अक्षर में व्यक्त करता है। अर्थ, लिखने को सांस्कृतिक अभिव्यक्ति बनाता है।"
+        },
+        {
+          "title": "ब्रश से अक्षरों को अभिव्यक्ति",
+          "body": "कांजी चीन से जापान आए। शोदो में ब्रश, स्याही और कागज़ कांजी और काना को भावपूर्ण रूप देते हैं। नक्काशीदार हस्ताक्षर मुहर, रक्कान-इन, कलाकार की पहचान जोड़ सकती है।"
+        }
+      ],
+      "scotland": [
+        {
+          "title": "अपनेपन को पहनना",
+          "body": "स्कॉटलैंड में टार्टन क्लैन, जगह या समुदाय से जुड़ाव दिखाता है। क्लैन परिवार, ज़मीन और निष्ठा के रिश्तों से बने। केवल एक जैसा उपनाम वंश का प्रमाण नहीं है।"
+        },
+        {
+          "title": "एक बुनावट, कई रूप",
+          "body": "टार्टन का सेट ताने-बाने में रंगों का क्रम दोहराता है। धारियों की चौड़ाई पैटर्न बनाती है। एक क्लैन के कई टार्टन हो सकते हैं, जैसे औपचारिक पोशाक और शिकार वाले रूप।"
+        }
+      ],
+      "india": [
+        {
+          "title": "एक मंदिर जो साथ चले",
+          "body": "राजस्थान के बस्सी में सुथार कारीगर कावड़ नाम के छोटे, साथ ले जाए जा सकने वाले लकड़ी के मंदिर पर कथाएँ चित्रित करते हैं। यह शिल्प, भक्ति और कथावाचन को जोड़ता है: धार्मिक महाकाव्य, वंशावलियाँ और स्थानीय कहानियाँ एक ही वस्तु में आती हैं।"
+        },
+        {
+          "title": "दरवाज़ों से कहानी को लय",
+          "body": "कावड़िया भाट कथावाचक मंदिर को गाँव-गाँव ले जाते हैं और कथा सुनाते हुए उसके चित्रित पल्ले खोलते हैं। हर बार नया दृश्य सामने आता है; इस तरह वस्तु का खुलना ही कहानी की लय और क्रम तय करता है।"
+        }
+      ],
+      "mexico": [
+        {
+          "title": "कल्पना बनती है साझा विरासत",
+          "body": "पेद्रो लिनारेस के अनोखे जीव मेक्सिको की लोक रचनात्मकता के प्रतीक बने। मेक्सिको सिटी में जन्मे अलेब्रिहे दिखाते हैं कि एक कारीगर की कल्पना कैसे व्यापक समुदाय की प्रिय परंपरा बन सकती है।"
+        },
+        {
+          "title": "दो सामग्रियाँ, अलग शिल्प",
+          "body": "लिनारेस ने कार्तोनेरिया में रंगे कागज़ और गत्ते से जानवरों के अंग मिलाए। ओआहाका के सान मार्तीन तिलकाहेते जैसे स्थानों में लकड़ी के अलेब्रिहे भी बनते हैं: अलग तकनीकों वाला शिल्प।"
+        }
+      ],
+      "trinidad": [
+        {
+          "title": "देश की अपनी आवाज़",
+          "body": "कैलिप्सो त्रिनिदाद और टोबैगो को अपनी कहानी कहने की आवाज़ देता है। गायक राजनीति, रोज़मर्रा और सामाजिक आलोचना को चतुर गीतों में ढालते हैं। मंच, समाज के साथ सोचने और संवाद करने की जगह बनता है।"
+        },
+        {
+          "title": "तीन परंपराएँ, अलग भूमिकाएँ",
+          "body": "कैलिप्सो कहानियाँ कहता है; लॉर्ड शॉर्टी के कैलिप्सो और भारतीय-कैरिबियाई लयों के मेल से सोका विकसित हुआ। स्टीलपैन अलग वाद्य है: धातु को गढ़कर सुर मिलाए जाते हैं; स्टीलबैंड में इन्हें साथ बजाते हैं।"
+        }
+      ]
+    }
+  }
+}

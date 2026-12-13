@@ -1,0 +1,267 @@
+.culture-shell.global-flow .result-compact .gift-cultural-aside {
+  display: block;
+}
+.culture-shell.global-flow .result-compact .gift-handoff {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.culture-shell.global-flow .result-compact .result-layout.culture-first-layout {
+  gap: 24px;
+}
+.culture-shell.created-gift-page .result-compact > .cultural-gift-artwork {
+  margin-bottom: 24px;
+}
+.culture-shell .result-compact .collection-gift-heading h1 {
+  color: #483b34;
+  font:
+    500 24px/1.45 Arial,
+    'Hiragino Kaku Gothic ProN',
+    'Yu Gothic',
+    sans-serif;
+  letter-spacing: 0;
+}
+.culture-shell .result-compact .gift-result-summary {
+  margin: 0 0 24px;
+  padding: 22px 24px;
+  border: 0;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: none;
+}
+.result-compact .gift-result-summary > div {
+  padding: 18px 0;
+  border-bottom: 1px solid #e7ded5;
+}
+.result-compact .gift-result-summary > div:last-child {
+  border: 0;
+  padding-bottom: 0;
+}
+.result-compact .gift-result-summary > div:first-child {
+  padding-top: 0;
+}
+.result-compact .gift-result-summary dt {
+  margin: 0 0 8px;
+  color: #80685a;
+  font-size: 12px;
+  line-height: 1.5;
+  font-weight: 400;
+  letter-spacing: 0;
+  text-transform: none;
+}
+.result-compact .gift-result-summary dd {
+  margin: 0;
+  color: #49382f;
+  font-size: 16px;
+  line-height: 1.85;
+  overflow-wrap: anywhere;
+}
+.result-compact .gift-result-summary .gift-description-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  margin-bottom: 10px;
+}
+.result-compact .gift-description-language {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 5px 8px;
+  max-width: 100%;
+  color: #80685a;
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 1.4;
+}
+.culture-shell .result-compact .gift-description-language select {
+  width: auto;
+  min-width: 100px;
+  max-width: 100%;
+  min-height: 44px;
+  margin: 0;
+  padding: 8px 30px 8px 12px;
+  border: 1px solid #ded1c5;
+  border-radius: 12px;
+  background: #fffdfb;
+  color: #674d3e;
+  font: 400 13px/1.4 var(--font-sans, sans-serif);
+}
+.result-compact .gift-description-language select:focus-visible {
+  outline: 2px solid #a37b65;
+  outline-offset: 2px;
+}
+.result-compact .gift-description-text {
+  margin: 0;
+  white-space: pre-line;
+  font: inherit;
+}
+.result-compact .gift-description-status {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px 10px;
+  color: #80685a;
+  font-size: 12px;
+  line-height: 1.5;
+}
+.result-compact .gift-description-status:not(:empty) {
+  margin-top: 6px;
+}
+.result-compact .gift-description-status button {
+  width: auto;
+  min-height: 44px;
+  margin: 0;
+  padding: 6px 2px;
+  border: 0;
+  background: transparent;
+  color: #785746;
+  font: inherit;
+  text-decoration: underline;
+}
+.culture-shell
+  .result-compact
+  :is(.result-primary-actions, .collection-gift-primary-actions) {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: center;
+  width: 100%;
+  margin: 0;
+}
+/* Fresh and saved results share controls; country themes change the paper. */
+.culture-shell
+  .result-compact
+  :is(.result-primary-actions, .collection-gift-primary-actions)
+  > .primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: min(100%, 320px);
+  max-width: 320px;
+  min-height: 48px;
+  margin: 0;
+  padding: 11px 16px;
+  border: 1px solid #785746;
+  border-radius: 12px;
+  background: #785746;
+  color: #fff;
+  font:
+    500 15px/1.5 Arial,
+    'Hiragino Kaku Gothic ProN',
+    'Yu Gothic',
+    sans-serif;
+  box-shadow: none;
+}
+.culture-shell
+  .result-compact
+  :is(.result-primary-actions, .collection-gift-primary-actions)
+  > .primary:hover:not(:disabled) {
+  border-color: #654938;
+  background: #654938;
+  color: #fff;
+  filter: none;
+}
+.culture-shell
+  .result-compact
+  :is(.gift-secondary-actions, .collection-gift-downloads) {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px 18px;
+  padding: 0;
+  margin: 16px 0 0;
+}
+.culture-shell
+  .result-compact
+  :is(.gift-secondary-actions, .collection-gift-downloads)
+  > button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 44px;
+  margin: 0;
+  padding: 10px 8px;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  color: #785746;
+  font:
+    400 14px/1.5 Arial,
+    'Hiragino Kaku Gothic ProN',
+    'Yu Gothic',
+    sans-serif;
+}
+.culture-shell
+  .result-compact
+  :is(.gift-secondary-actions, .collection-gift-downloads)
+  > button:hover:not(:disabled) {
+  background: #efe8e1;
+}
+.culture-shell .result-compact .same-recipient-gifts {
+  margin: 20px 0 0;
+  padding: 18px 0 0;
+  border-top: 1px solid #e4d9d0;
+}
+.culture-shell .result-compact .same-recipient-gifts h2 {
+  margin: 0 0 12px;
+  color: #75655b;
+  font: 500 14px/1.5 var(--font-sans, sans-serif);
+}
+.culture-shell .result-compact .same-recipient-gifts > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 0;
+}
+.culture-shell .result-compact .same-recipient-gifts .ghost {
+  flex: 0 1 auto;
+  width: auto;
+  min-height: 56px;
+  padding: 12px 18px;
+  border: 1px solid #d9cdc2;
+  border-radius: 14px;
+  background: #fff;
+  color: #674a3a;
+  font: 500 15px/1.5 var(--font-sans, sans-serif);
+}
+/* Keep Alebrije's cultural explanation intact, using compact text instead of repeated section cards. */
+.result-compact .alebrije-meaning {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+.result-compact .alebrije-meaning-heading {
+  display: none;
+}
+.result-compact .alebrije-meaning-group {
+  margin-top: 12px;
+}
+.result-compact .alebrije-meaning-group:first-of-type {
+  margin-top: 0;
+}
+.result-compact .alebrije-meaning-colors,
+.result-compact .alebrije-meaning-details {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+  margin: 6px 0 0;
+  padding: 0;
+}
+.result-compact .alebrije-meaning li {
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+.result-compact .alebrije-meaning h4,
+.result-compact .alebrije-meaning h5,
+.result-compact .alebrije-meaning p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.65;
+}

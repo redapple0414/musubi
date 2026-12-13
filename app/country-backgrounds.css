@@ -1,0 +1,177 @@
+/* One continuous sheet of paper, with original decoration kept at its edges.
+   Put culture-{country} on the outer .culture-shell and import this file last. */
+body:has(
+  .culture-shell:is(
+    .culture-japan,
+    .culture-scotland,
+    .culture-india,
+    .culture-mexico,
+    .culture-trinidad
+  )
+) {
+  --country-background-image:
+    var(--country-wash), var(--country-edge), var(--country-foot),
+    url('/backgrounds/paper-grain.svg');
+  --country-background-size:
+    100% 100%, clamp(290px, 38vw, 540px) auto, clamp(260px, 32vw, 460px) auto,
+    160px 160px;
+  --country-background-position:
+    center top, right -38px top -35px, left -70px bottom -95px, left top;
+  --country-background-repeat: no-repeat, no-repeat, no-repeat, repeat;
+  background-color: var(--country-paper);
+  background-image: var(--country-background-image);
+  background-size: var(--country-background-size);
+  background-position: var(--country-background-position);
+  background-repeat: var(--country-background-repeat);
+  background-attachment: fixed;
+}
+
+body:has(.culture-shell.culture-japan) {
+  --country-paper: #fff8f5;
+  --country-background-image:
+    radial-gradient(ellipse at 8% 10%, #ffdce580, transparent 48%),
+    radial-gradient(ellipse at 92% 78%, #ffedb870, transparent 46%),
+    linear-gradient(#fffaf59c, #fffdf5b8),
+    url('/backgrounds/japan-sakura-background-v1.webp');
+  --country-background-size: cover;
+  --country-background-position: center top;
+  --country-background-repeat: no-repeat;
+}
+body:has(.culture-shell.culture-scotland) {
+  --country-paper: #f7f8f2;
+  --country-background-image: url('/backgrounds/scotland-pale-watercolor-20261024.png');
+  --country-background-size: cover;
+  --country-background-position: center top;
+  --country-background-repeat: no-repeat;
+}
+body:has(.culture-shell.culture-india) {
+  --country-paper: #fff9e6;
+  --country-background-image: url('/backgrounds/india-yellow-orange-petals-20261029.png');
+  --country-background-size: cover;
+  --country-background-position: center top;
+  --country-background-repeat: no-repeat;
+}
+body:has(.culture-shell.culture-mexico) {
+  --country-paper: #fdf9f2;
+  --country-background-image: url('/backgrounds/mexico-pale-watercolor-20261024.png');
+  --country-background-size: cover;
+  --country-background-position: center top;
+  --country-background-repeat: no-repeat;
+}
+body:has(.culture-shell.culture-trinidad) {
+  --country-paper: #fff7f1;
+  --country-foot-aspect: 941 / 1672;
+  /* User-approved 2026-10-24 proposal, copied unchanged with its image metadata.
+     The previous trinidad-selected-20261022.png remains available. */
+  --country-background-image: url('/backgrounds/trinidad-carnival-characters-20261024.png');
+  --country-background-size: cover;
+  --country-background-position: center top;
+  --country-background-repeat: no-repeat;
+}
+
+/* Keep the lower painting above navigation without stretching the artwork or
+   pushing the upper decoration out of view. The two edges use the same image. */
+body:has(.culture-shell):has(.musubi-bottom-nav) {
+  --country-nav-clearance: calc(81px + env(safe-area-inset-bottom) + 16px);
+  isolation: isolate;
+  background-image: none;
+}
+body:has(.culture-shell):has(.musubi-bottom-nav)::before,
+body:has(.culture-shell):has(.musubi-bottom-nav)::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-image: var(--country-background-image);
+  background-repeat: no-repeat;
+}
+body:has(.culture-shell):has(.musubi-bottom-nav)::before {
+  background-size: var(--country-background-size);
+  background-position: var(--country-background-position);
+  mask-image: linear-gradient(#000 55%, transparent 80%);
+}
+body:has(.culture-shell):has(.musubi-bottom-nav)::after {
+  inset: 0 auto auto 0;
+  height: calc(100% - var(--country-nav-clearance));
+  width: auto;
+  max-width: 100%;
+  aspect-ratio: var(--country-foot-aspect, 2 / 3);
+  background-size: auto 100%;
+  background-position: left bottom;
+  mask-image:
+    linear-gradient(
+      transparent 58%,
+      #000 76%,
+      #000 calc(100% - 20px),
+      transparent
+    ),
+    linear-gradient(to right, #000 88%, transparent);
+  mask-composite: intersect;
+}
+@media (max-width: 600px), (max-height: 500px) and (orientation: landscape) {
+  body:has(.culture-shell):has(.musubi-bottom-nav) {
+    --country-nav-clearance: calc(64px + env(safe-area-inset-bottom) + 16px);
+  }
+}
+
+.culture-shell:is(
+  .culture-japan,
+  .culture-scotland,
+  .culture-india,
+  .culture-mexico,
+  .culture-trinidad
+) {
+  --flow-paper: var(--country-paper);
+  --flow-pattern: var(--country-background-image);
+  --foreground: #483b34;
+  --ink: #483b34;
+  color: #483b34;
+  background: transparent;
+}
+
+/* Fixed backgrounds share viewport coordinates, so the sticky header does not
+   turn the paper or flowers into a separate horizontal strip. */
+.culture-shell:is(
+    .culture-japan,
+    .culture-scotland,
+    .culture-india,
+    .culture-mexico,
+    .culture-trinidad
+  )
+  :is(.creation-header),
+.culture-shell:is(
+    .culture-japan,
+    .culture-scotland,
+    .culture-india,
+    .culture-mexico,
+    .culture-trinidad
+  )
+  > .topbar {
+  background-color: var(--country-paper);
+  background-image: var(--country-background-image);
+  background-size: var(--country-background-size);
+  background-position: var(--country-background-position);
+  background-repeat: var(--country-background-repeat);
+  background-attachment: fixed;
+}
+
+/* Paper chrome stays readable when an older country studio used cream text.
+   Artwork, lyric panels and their own colored controls keep their own styles. */
+.culture-shell
+  :is(.make-head, .result-head, .collection-heading, .collection-gift-heading)
+  :is(h1, h2),
+.culture-shell .field > span,
+.culture-shell .field-label,
+.culture-shell .form-step > h2 {
+  color: #483b34;
+}
+.culture-shell :is(.make-head, .result-head) .eyebrow,
+.culture-shell :is(.form-card, .make-head, .result-head) .profile-note,
+.culture-shell .field small {
+  color: #75655b;
+}
+
+.culture-shell.collection-gift-page .cultural-gift-artwork {
+  margin-inline: auto;
+}

@@ -1,0 +1,203 @@
+.encounter-copy .encounter-bio,
+.encounter-copy .encounter-wish,
+.encounter-copy .encounter-notes {
+  display: block;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-size: 14px;
+  line-height: 1.7;
+}
+.encounter-copy .encounter-wish > span,
+.encounter-copy .encounter-notes > span {
+  display: block;
+  margin-bottom: 2px;
+  color: #75655b;
+  font-size: 12px;
+}
+.encounter-person-profile {
+  min-width: 0;
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--musubi-line, #e3dcd5);
+  color: #483b34;
+  text-align: left;
+}
+.encounter-person-profile .encounter-profile-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.encounter-person-profile .encounter-profile-header > img,
+.encounter-person-profile .encounter-profile-header > .encounter-avatar {
+  width: 64px;
+  height: 64px;
+  min-height: 0;
+  object-fit: cover;
+  border-radius: 50%;
+  flex: none;
+}
+.encounter-person-profile .encounter-profile-identity {
+  min-width: 0;
+}
+.encounter-person-profile .encounter-profile-identity h3 {
+  margin: 0;
+  color: inherit;
+  font-size: 20px;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+.encounter-person-profile .encounter-profile-identity p {
+  margin: 4px 0 0;
+  color: #75655b;
+  font-size: 14px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.encounter-person-profile .encounter-profile-country {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.encounter-person-profile .encounter-profile-country .country-flag-image {
+  width: 23px;
+  height: auto;
+  flex: none;
+}
+.encounter-person-profile .encounter-profile-country > span {
+  min-width: 0;
+}
+.encounter-person-profile .encounter-person-name {
+  display: inline;
+  max-width: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: 3px;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.encounter-person-profile .encounter-person-name:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.encounter-person-profile .encounter-person-name:focus-visible {
+  outline: 2px solid #785746;
+  outline-offset: 4px;
+}
+.encounter-person-profile .encounter-profile-bio {
+  margin: 18px 0 0;
+  font-size: 15px;
+  line-height: 1.75;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.encounter-person-profile .encounter-profile-details {
+  display: grid;
+  gap: 12px;
+  margin: 18px 0 0;
+}
+.encounter-person-profile .encounter-profile-details > div {
+  min-width: 0;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: #f7f3ef;
+}
+.encounter-person-profile .encounter-profile-details dt {
+  margin: 0 0 5px;
+  color: #75655b;
+  font-size: 12px;
+  line-height: 1.5;
+}
+.encounter-person-profile .encounter-profile-details dd {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.7;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.encounter-person-profile .social-profiles {
+  margin: 18px 0 0;
+}
+.encounter-person-profile .social-profiles h2 {
+  margin: 0 0 8px;
+  color: #75655b;
+  font-size: 12px;
+  line-height: 1.5;
+  font-weight: 400;
+}
+.encounter-person-profile .social-profile-links > a {
+  border-radius: 12px;
+}
+.encounter-person-profile.encounter-profile-compact {
+  margin: 0;
+  padding-bottom: 16px;
+}
+.encounter-profile-compact .encounter-profile-header > img,
+.encounter-profile-compact .encounter-profile-header > .encounter-avatar {
+  width: 52px;
+  height: 52px;
+}
+.encounter-profile-compact .encounter-profile-identity h3 {
+  font-size: 20px;
+}
+.encounter-profile-compact .encounter-profile-bio,
+.encounter-profile-compact .encounter-profile-details,
+.encounter-profile-compact .social-profiles {
+  margin-top: 14px;
+}
+.encounter-profile-compact .encounter-profile-bio,
+.encounter-profile-compact .encounter-profile-details dd {
+  font-size: 14px;
+}
+.encounter-profile-compact .encounter-profile-details {
+  gap: 8px;
+}
+.encounter-profile-compact .encounter-profile-details > div {
+  padding: 9px 12px;
+}
+.encounter-profile-compact .social-profile-links {
+  gap: 8px;
+}
+.encounter-profile-compact .social-profile-links > a {
+  min-height: 50px;
+  padding: 9px 12px;
+}
+.encounter-shared-place-note {
+  display: block;
+  margin-top: 6px;
+  color: #75655b;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* Private notes use the whole editor width, including portaled dialogs. */
+.keepsake-dialog .field:has(> textarea) {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  grid-column: 1 / -1;
+}
+.keepsake-dialog .field textarea {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  min-height: 120px;
+  margin-top: 8px;
+  padding: 10px 12px;
+  border: 1px solid var(--musubi-line, #e3dcd5);
+  border-radius: 12px;
+  background: var(--musubi-field, #faf9f7);
+  color: var(--musubi-ink, #483b34);
+  font: inherit;
+  font-size: 16px;
+  line-height: 1.6;
+  resize: vertical;
+}
+.keepsake-dialog .field textarea:focus-visible {
+  outline: 2px solid var(--musubi-accent, #785746);
+  outline-offset: 2px;
+}

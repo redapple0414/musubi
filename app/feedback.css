@@ -1,0 +1,300 @@
+.feedback-entry {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+.feedback-dialog {
+  width: min(520px, calc(100vw - 20px));
+  max-width: 520px;
+  max-height: calc(100svh - 20px);
+  overflow-y: auto;
+  padding: 16px;
+  background: #faf6ed;
+  color: #252523;
+  border-radius: 20px;
+  font-family: var(--font-sans, sans-serif);
+}
+.feedback-dialog-head {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+}
+.feedback-dialog-head > button {
+  white-space: nowrap;
+  flex-shrink: 0;
+  min-height: 44px;
+}
+.feedback-dialog .text-action {
+  background: none;
+  border: 0;
+  color: #814038;
+  font-size: 14px;
+  padding: 8px;
+  cursor: pointer;
+}
+.musubi-feedback-form {
+  margin-top: 10px;
+}
+.feedback-fields {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 8px;
+  min-width: 0;
+}
+.feedback-fields fieldset {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+}
+.feedback-fields legend {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.4;
+  margin-bottom: 4px;
+}
+.feedback-rating-options {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr)) 40px;
+  gap: 6px;
+}
+.feedback-rating-options label,
+.feedback-category label {
+  position: relative;
+  cursor: pointer;
+}
+.feedback-fields input[type='radio'] {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+}
+.feedback-rating-options label > span:first-of-type {
+  display: flex;
+  min-height: 42px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #d5cabc;
+  border-radius: 12px;
+  background: #fffdf7;
+  font-size: 18px;
+  color: #3b3935;
+  transition: background 0.15s;
+}
+.feedback-fields input:checked + span {
+  background: #785746;
+  color: #fffdf6;
+  border-color: #785746;
+}
+.feedback-fields input:focus-visible + span {
+  outline: 3px solid #ad756c;
+  outline-offset: 3px;
+}
+.feedback-scale-legend {
+  margin: 0;
+  font-size: 11px;
+  line-height: 1.4;
+  color: #686156;
+}
+.feedback-help {
+  font-size: 12px;
+  color: #69645c;
+  line-height: 1.65;
+  margin: 0;
+}
+.feedback-rating .feedback-help {
+  margin-top: 10px;
+}
+.feedback-rating-group {
+  display: grid;
+  gap: 8px;
+  min-width: 0;
+}
+.feedback-rating-group > .feedback-rating {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+.feedback-rating-options .feedback-clear-rating {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 42px;
+  min-height: 40px;
+  padding: 0;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: #785746;
+  cursor: pointer;
+}
+.feedback-rating-options .feedback-clear-rating:focus-visible {
+  outline: 3px solid #ad756c;
+  outline-offset: 1px;
+}
+.feedback-category {
+  margin-top: 0 !important;
+}
+.feedback-category > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+.feedback-category label > span {
+  display: flex;
+  align-items: center;
+  min-height: 40px;
+  border: 1px solid #d5cabc;
+  border-radius: 999px;
+  padding: 7px 10px;
+  font-size: 12px;
+  line-height: 1.35;
+  background: #fffdf7;
+}
+.feedback-comment {
+  font-size: 14px;
+  font-weight: 600;
+}
+.feedback-fields textarea {
+  width: 100%;
+  height: clamp(72px, calc(100svh - 644px), 104px);
+  min-height: 72px;
+  padding: 8px 10px;
+  border: 1px solid #d5cabc;
+  border-radius: 12px;
+  background: #fffdf7;
+  color: #292721;
+  font: inherit;
+  font-size: 16px;
+  line-height: 1.3;
+  resize: vertical;
+}
+.feedback-fields textarea:focus {
+  outline: 2px solid #ad756c;
+  outline-offset: 2px;
+}
+.feedback-dialog .musubi-feedback-form .primary,
+.culture-shell.feedback-studio .musubi-feedback-form .primary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 8px 14px;
+  width: 100%;
+  background: #785746;
+  color: #fff;
+  border: 0;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+}
+.feedback-fields button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.feedback-error {
+  color: #9b342b;
+  font-size: 14px;
+}
+.feedback-thanks {
+  display: grid;
+  gap: 20px;
+  padding: 20px 0 0;
+  text-align: center;
+  justify-items: center;
+}
+.feedback-thanks > svg {
+  color: #6f846d;
+}
+.feedback-thanks p {
+  line-height: 1.7;
+}
+.feedback-page-card {
+  width: min(100%, 560px);
+  margin: 0 auto;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+.feedback-page-card > .musubi-feedback-form {
+  margin-top: 12px;
+  padding: 24px;
+  border: 1px solid #e6dbd2;
+  border-radius: 24px;
+  background: linear-gradient(150deg, #fff 64%, #fffaf5);
+}
+.feedback-page-heading {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 4px;
+}
+.feedback-page-heading .feedback-back {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 44px;
+  height: 44px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 12px;
+  background: transparent;
+  color: #785746;
+  text-decoration: none;
+}
+.feedback-page-heading .feedback-back:hover {
+  background: #efe8e1;
+}
+.feedback-page-heading .feedback-back:focus-visible {
+  outline: 2px solid #967766;
+  outline-offset: 2px;
+}
+.feedback-page-intro {
+  margin: 4px 0 0;
+  color: #686156;
+  font-size: 14px;
+  line-height: 1.35;
+}
+.culture-shell.feedback-studio {
+  padding-top: 0;
+  padding-bottom: calc(86px + env(safe-area-inset-bottom));
+}
+.receiver-footer .feedback-entry {
+  color: #814038;
+}
+@media (max-width: 480px) {
+  .feedback-dialog {
+    padding: 14px;
+  }
+  .feedback-page-card {
+    padding: 0;
+    margin-top: 0;
+  }
+  .feedback-page-card > .musubi-feedback-form {
+    padding: 20px 16px;
+  }
+  .feedback-category label > span {
+    font-size: 12px;
+  }
+}
+@media (max-width: 480px) and (max-height: 760px) {
+  .feedback-fields,
+  .feedback-rating-group {
+    gap: 6px;
+  }
+  .feedback-fields legend {
+    font-size: 13.5px;
+    line-height: 1.35;
+  }
+  .feedback-rating-options label > span:first-of-type,
+  .feedback-rating-options .feedback-clear-rating {
+    min-height: 40px;
+    height: 40px;
+  }
+}

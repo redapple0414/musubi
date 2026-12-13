@@ -1,0 +1,286 @@
+.gift-handoff-animation {
+  --handoff-duration: 1.9s;
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  pointer-events: none;
+  background: radial-gradient(
+    ellipse at center,
+    #fffaf3ed,
+    #fffaf34d 53%,
+    #fffaf300 76%
+  );
+  animation: gift-handoff-fade var(--handoff-duration) both;
+}
+.gift-handoff-give {
+  --handoff-duration: 1.8s;
+}
+.gift-handoff-scene {
+  position: relative;
+  width: min(460px, 96vw);
+  aspect-ratio: 4 / 3;
+  isolation: isolate;
+}
+.gift-handoff-glow,
+.gift-handoff-halo {
+  position: absolute;
+  z-index: -1;
+  border-radius: 50%;
+}
+.gift-handoff-glow {
+  inset: 3% 14%;
+  background: radial-gradient(circle, #fff2d8c2, #f9ddb64a 45%, #fff3d100 72%);
+  animation: gift-handoff-glow var(--handoff-duration) both ease-in-out;
+}
+.gift-handoff-halo {
+  inset: 13% 22%;
+  border: 1px solid #d5b78370;
+  opacity: 0;
+  animation: gift-handoff-halo var(--handoff-duration) both ease-out;
+}
+.gift-handoff-ribbon {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  filter: drop-shadow(0 6px 5px #80593d24);
+}
+.gift-handoff-strings,
+.gift-handoff-string,
+.gift-handoff-knot,
+.gift-handoff-glint {
+  transform-box: view-box;
+  transform-origin: 240px 180px;
+}
+.gift-handoff-cord {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 0;
+}
+.gift-handoff-cord-body {
+  stroke-width: 8;
+}
+.gift-handoff-cord-highlight {
+  stroke: #fff0d3;
+  stroke-width: 1.5;
+  opacity: 0.6;
+}
+.gift-handoff-give .gift-handoff-strings {
+  animation: gift-handoff-settle var(--handoff-duration) both ease-in-out;
+}
+.gift-handoff-give .gift-handoff-cord {
+  animation: gift-handoff-tie var(--handoff-duration) both
+    cubic-bezier(0.35, 0.1, 0.25, 1);
+}
+.gift-handoff-give .gift-handoff-string-left {
+  animation: gift-handoff-curl-left var(--handoff-duration) both ease-in-out;
+}
+.gift-handoff-give .gift-handoff-string-right {
+  animation: gift-handoff-curl-right var(--handoff-duration) both ease-in-out;
+}
+.gift-handoff-give .gift-handoff-knot {
+  animation: gift-handoff-tighten var(--handoff-duration) both ease-out;
+}
+.gift-handoff-glint {
+  opacity: 0;
+  animation: gift-handoff-glint var(--handoff-duration) both ease-out;
+}
+.gift-handoff-receive .gift-handoff-string-left {
+  animation: gift-handoff-release-left var(--handoff-duration) both
+    cubic-bezier(0.35, 0, 0.2, 1);
+}
+.gift-handoff-receive .gift-handoff-string-right {
+  animation: gift-handoff-release-right var(--handoff-duration) both
+    cubic-bezier(0.35, 0, 0.2, 1);
+}
+.gift-handoff-receive .gift-handoff-cord {
+  animation: gift-handoff-untie var(--handoff-duration) both
+    cubic-bezier(0.35, 0, 0.2, 1);
+}
+.gift-handoff-receive .gift-handoff-knot {
+  animation: gift-handoff-loosen var(--handoff-duration) both ease-in-out;
+}
+@keyframes gift-handoff-fade {
+  0% {
+    opacity: 0;
+  }
+  12%,
+  81% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+@keyframes gift-handoff-tie {
+  0%,
+  5% {
+    stroke-dashoffset: 1;
+  }
+  56%,
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes gift-handoff-curl-left {
+  0%,
+  8% {
+    transform: translate(-19px, 13px) rotate(-11deg);
+  }
+  56% {
+    transform: translate(1px, -1px) rotate(1deg);
+  }
+  69%,
+  100% {
+    transform: none;
+  }
+}
+@keyframes gift-handoff-curl-right {
+  0%,
+  8% {
+    transform: translate(19px, 13px) rotate(11deg);
+  }
+  56% {
+    transform: translate(-1px, -1px) rotate(-1deg);
+  }
+  69%,
+  100% {
+    transform: none;
+  }
+}
+@keyframes gift-handoff-tighten {
+  0%,
+  45% {
+    opacity: 0;
+    transform: scale(1.35);
+  }
+  60% {
+    opacity: 1;
+    transform: scale(0.94);
+  }
+  72%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+@keyframes gift-handoff-settle {
+  0% {
+    transform: translateY(8px) scale(1.04);
+  }
+  70%,
+  100% {
+    transform: none;
+  }
+}
+@keyframes gift-handoff-untie {
+  0%,
+  24% {
+    stroke-dashoffset: 0;
+  }
+  53%,
+  100% {
+    stroke-dashoffset: 1;
+  }
+}
+@keyframes gift-handoff-release-left {
+  0%,
+  24% {
+    transform: none;
+  }
+  57%,
+  100% {
+    transform: translate(-25px, 12px) rotate(-12deg);
+  }
+}
+@keyframes gift-handoff-release-right {
+  0%,
+  24% {
+    transform: none;
+  }
+  57%,
+  100% {
+    transform: translate(25px, 12px) rotate(12deg);
+  }
+}
+@keyframes gift-handoff-loosen {
+  0%,
+  23% {
+    opacity: 1;
+    transform: none;
+  }
+  37%,
+  100% {
+    opacity: 0;
+    transform: scale(1.25);
+  }
+}
+@keyframes gift-handoff-glow {
+  0% {
+    opacity: 0;
+    transform: scale(0.7);
+  }
+  57%,
+  74% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.12);
+  }
+}
+@keyframes gift-handoff-halo {
+  0%,
+  45% {
+    opacity: 0;
+    transform: scale(0.7);
+  }
+  63% {
+    opacity: 0.75;
+  }
+  91%,
+  100% {
+    opacity: 0;
+    transform: scale(1.3);
+  }
+}
+@keyframes gift-handoff-glint {
+  0%,
+  51% {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  65% {
+    opacity: 0.9;
+    transform: scale(1);
+  }
+  92%,
+  100% {
+    opacity: 0;
+    transform: scale(1.05);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .gift-handoff-animation,
+  .gift-handoff-animation span,
+  .gift-handoff-animation g,
+  .gift-handoff-animation path {
+    animation: none !important;
+  }
+  .gift-handoff-animation {
+    background: none;
+  }
+  .gift-handoff-glow {
+    opacity: 0.3;
+  }
+  .gift-handoff-halo,
+  .gift-handoff-glint,
+  .gift-handoff-receive .gift-handoff-ribbon {
+    display: none;
+  }
+}

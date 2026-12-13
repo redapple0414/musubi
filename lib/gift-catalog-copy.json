@@ -1,0 +1,1810 @@
+{
+  "tartan": {
+    "ja": {
+      "name": "タータン",
+      "outcome": "模様",
+      "tagline": "二人の名前を、一つの織り柄に。",
+      "history": "タータンは、同じ色と本数の縞を縦糸・横糸に繰り返す織物です。糸の本数が柄の設計図となり、伝統的には2本ずつ交差する綾織りで作られます。スコットランドの公式登録簿にはクランや土地に結びつく柄から新しい個人の柄まで記録されています。クランは親族や忠誠で結ばれた歴史的な集団ですが、姓だけで所属を断定するものではありません。",
+      "make": "二人の名前を縞のリズムに、好きなものを色に変換します。自分で選んだクランの名を細い線に、色の資料がある場合だけ参考色を取り入れます。二人らしい柄が主役です。新しい未登録の柄であり、クランへの所属証明や歴史的な柄の複製ではありません。",
+      "region": "スコットランド · 受け継がれる織物",
+      "art": {
+        "src": "/scotland/culture-atlas-v4.png",
+        "quadrant": 0
+      },
+      "source": {
+        "label": "Scottish Register of Tartans · Threadcount",
+        "url": "https://www.tartanregister.gov.uk/threadcount"
+      }
+    },
+    "en": {
+      "name": "Tartan",
+      "outcome": "Pattern",
+      "tagline": "Two names, woven into one.",
+      "history": "A tartan repeats the same coloured stripe sequence through warp and weft. The threadcount is its recipe, traditionally woven in 2/2 twill. Scotland’s national register records these designs; some connect with clans, places or institutions, while anyone can create a new personal design. A clan is a historical community of kinship and allegiance; a surname alone is not proof of membership.",
+      "make": "Your names determine the stripe rhythm; favourite things suggest the colours. An optional, self-declared clan shapes fine accents, using approximate reference colours where available; your own design stays central. This is a new unregistered sett, never proof of clan membership or a historical clan tartan.",
+      "region": "Scotland · A living weaving tradition",
+      "art": {
+        "src": "/scotland/culture-atlas-v4.png",
+        "quadrant": 0
+      },
+      "source": {
+        "label": "Scottish Register of Tartans · Threadcount",
+        "url": "https://www.tartanregister.gov.uk/threadcount"
+      }
+    },
+    "es": {
+      "name": "Tartán",
+      "outcome": "Patrón",
+      "tagline": "Dos nombres, un tejido.",
+      "history": "El tartán repite la misma secuencia de franjas en urdimbre y trama. El número de hilos define el dibujo, tejido tradicionalmente en sarga 2/2. El registro nacional escocés conserva diseños vinculados a clanes y lugares, y también nuevos diseños personales. Los clanes son comunidades históricas de parentesco y lealtad; el apellido solo no prueba pertenencia.",
+      "make": "Los nombres marcan el ritmo de las franjas y los gustos sugieren colores. Un clan elegido aporta líneas finas y colores de referencia cuando hay documentación. Es un diseño nuevo sin registrar, no una prueba de pertenencia ni un tartán histórico.",
+      "region": "Escocia · Tradición textil viva",
+      "art": {
+        "src": "/scotland/culture-atlas-v4.png",
+        "quadrant": 0
+      },
+      "source": {
+        "label": "Scottish Register of Tartans · Threadcount",
+        "url": "https://www.tartanregister.gov.uk/threadcount"
+      }
+    },
+    "pt": {
+      "name": "Tartan",
+      "outcome": "Padrão",
+      "tagline": "Dois nomes, um tecido.",
+      "history": "O tartan repete a mesma sequência de faixas na urdidura e na trama. A contagem dos fios define o desenho, tradicionalmente feito em sarja 2/2. O registro nacional escocês reúne padrões ligados a clãs e lugares e também novas criações pessoais. Clãs são comunidades históricas de parentesco e lealdade; um sobrenome só não prova pertencimento.",
+      "make": "Os nomes definem o ritmo das faixas e os gostos sugerem cores. Um clã escolhido acrescenta linhas finas e cores de referência quando documentadas. É um padrão novo sem registro, não uma prova de pertencimento nem um tartan histórico.",
+      "region": "Escócia · Tradição têxtil viva",
+      "art": {
+        "src": "/scotland/culture-atlas-v4.png",
+        "quadrant": 0
+      },
+      "source": {
+        "label": "Scottish Register of Tartans · Threadcount",
+        "url": "https://www.tartanregister.gov.uk/threadcount"
+      }
+    },
+    "hi": {
+      "name": "टार्टन",
+      "outcome": "पैटर्न",
+      "tagline": "दो नाम, एक बुनाई।",
+      "history": "टार्टन में ताने और बाने में एक ही रंगीन धारी-क्रम दोहराया जाता है। धागों की गिनती उसका डिज़ाइन तय करती है; पारंपरिक बुनाई 2/2 ट्विल है। स्कॉटलैंड के राष्ट्रीय रजिस्टर में कुलों और जगहों के साथ नए व्यक्तिगत पैटर्न भी दर्ज होते हैं। कुल ऐतिहासिक रिश्तेदारी और निष्ठा के समुदाय थे; केवल उपनाम सदस्यता का प्रमाण नहीं।",
+      "make": "नाम धारियों की लय बनाते हैं और पसंद रंग सुझाती है। चुने कुल का नाम महीन रेखाएँ बनाता है; उपलब्ध संदर्भ रंग ही लिए जाते हैं। यह नया अपंजीकृत पैटर्न है, कुल-सदस्यता का प्रमाण या ऐतिहासिक टार्टन नहीं।",
+      "region": "स्कॉटलैंड · जीवंत बुनाई परंपरा",
+      "art": {
+        "src": "/scotland/culture-atlas-v4.png",
+        "quadrant": 0
+      },
+      "source": {
+        "label": "Scottish Register of Tartans · Threadcount",
+        "url": "https://www.tartanregister.gov.uk/threadcount"
+      }
+    }
+  },
+  "bagpipe": {
+    "ja": {
+      "name": "バグパイプ",
+      "outcome": "音楽",
+      "tagline": "名前を、スコットランドの小さな旋律に。",
+      "history": "グレート・ハイランド・バグパイプは、スコットランドを代表する音楽文化の一つ。パイプバンドやグラスゴーの祭典Piping Live!でも親しまれています。持続する低音の上で、旋律管の9つの音を使って演奏します。ほかの国にもある楽器のうち、この贈り物はハイランドの型がモチーフです。",
+      "make": "名前の文字を音に置き換え、10秒のオリジナル旋律に。文字と音の対応を見ながら聴き、WAVで保存できます。好きなものは表紙の絵に反映します。文字の割り当てと合成音はアプリ独自の仕組みで、伝統的な命名法や実演の録音ではありません。",
+      "region": "ハイランド · グラスゴーの音楽文化",
+      "art": {
+        "src": "/scotland/culture-atlas-v4.png",
+        "quadrant": 1
+      },
+      "source": {
+        "label": "VisitScotland · Scotland’s piping tradition",
+        "url": "https://www.visitscotland.org/news/press-release-visitors-tune-into-the-sound-of-scotland"
+      }
+    },
+    "en": {
+      "name": "Bagpipes",
+      "outcome": "Melody",
+      "tagline": "Your name, a small Scottish tune.",
+      "history": "The Great Highland Bagpipe is one of Scotland’s best-known musical traditions, heard in pipe bands and at Glasgow’s Piping Live! festival. Its melody pipe, the chanter, uses nine named notes over a steady drone. Bagpipes exist elsewhere too; this gift draws specifically on the Scottish Highland instrument.",
+      "make": "Each letter of the name maps to a note in a ten-second original melody, with a visual letter-to-note guide and a downloadable WAV. The illustrated cover uses favourite things. The name mapping and synthesized sound are musubi inventions, not a historical naming code or a recording of a real piper.",
+      "region": "Scottish Highlands · Glasgow piping culture",
+      "art": {
+        "src": "/scotland/culture-atlas-v4.png",
+        "quadrant": 1
+      },
+      "source": {
+        "label": "VisitScotland · Scotland’s piping tradition",
+        "url": "https://www.visitscotland.org/news/press-release-visitors-tune-into-the-sound-of-scotland"
+      }
+    },
+    "es": {
+      "name": "Gaita",
+      "outcome": "Melodía",
+      "tagline": "Tu nombre, una pequeña melodía escocesa.",
+      "history": "La Great Highland Bagpipe es una tradición musical emblemática de Escocia, presente en bandas y en el festival Piping Live! de Glasgow. Su puntero utiliza nueve notas sobre un bordón continuo. También hay gaitas en otros países; aquí nos inspira el instrumento de las Highlands escocesas.",
+      "make": "Cada letra del nombre se convierte en una nota de una melodía original de diez segundos, con guía visual y WAV descargable. Los gustos decoran la portada. La asignación y el sonido sintetizado son creaciones de musubi, no un código histórico ni la grabación de un gaitero real.",
+      "region": "Highlands · Cultura musical de Glasgow",
+      "art": {
+        "src": "/scotland/culture-atlas-v4.png",
+        "quadrant": 1
+      },
+      "source": {
+        "label": "VisitScotland · Scotland’s piping tradition",
+        "url": "https://www.visitscotland.org/news/press-release-visitors-tune-into-the-sound-of-scotland"
+      }
+    },
+    "pt": {
+      "name": "Gaita",
+      "outcome": "Melodia",
+      "tagline": "Seu nome, uma pequena melodia escocesa.",
+      "history": "A Great Highland Bagpipe é uma tradição musical emblemática da Escócia, ouvida em bandas e no festival Piping Live! de Glasgow. Seu ponteiro usa nove notas sobre um bordão contínuo. Há gaitas em outros países; aqui a inspiração é o instrumento das Highlands escocesas.",
+      "make": "Cada letra vira uma nota em uma melodia original de dez segundos, com guia visual e WAV para baixar. Gostos decoram a capa. A associação e o som sintetizado são criações do musubi, não um código histórico nem uma gravação de um gaitista real.",
+      "region": "Highlands · Cultura musical de Glasgow",
+      "art": {
+        "src": "/scotland/culture-atlas-v4.png",
+        "quadrant": 1
+      },
+      "source": {
+        "label": "VisitScotland · Scotland’s piping tradition",
+        "url": "https://www.visitscotland.org/news/press-release-visitors-tune-into-the-sound-of-scotland"
+      }
+    },
+    "hi": {
+      "name": "बैगपाइप",
+      "outcome": "धुन",
+      "tagline": "आपके नाम की छोटी स्कॉटिश धुन।",
+      "history": "ग्रेट हाइलैंड बैगपाइप स्कॉटलैंड की प्रसिद्ध संगीत परंपरा है, जिसे पाइप बैंड और ग्लासगो के Piping Live! में सुना जाता है। इसकी स्वर-नली नौ नामित सुरों को लगातार गूँजते आधार-स्वर पर बजाती है। दूसरे देशों में भी बैगपाइप हैं; यहाँ स्कॉटिश हाइलैंड वाद्य प्रेरणा है।",
+      "make": "नाम का हर अक्षर दस सेकंड की नई धुन का सुर बनता है। अक्षर और सुर का मेल देखें और WAV सहेजें। पसंद आवरण को प्रेरित करती है। यह आधुनिक ऐप-मानचित्रण और संश्लेषित ध्वनि है, ऐतिहासिक नामकरण या किसी कलाकार की रिकॉर्डिंग नहीं।",
+      "region": "हाइलैंड · ग्लासगो की संगीत संस्कृति",
+      "art": {
+        "src": "/scotland/culture-atlas-v4.png",
+        "quadrant": 1
+      },
+      "source": {
+        "label": "VisitScotland · Scotland’s piping tradition",
+        "url": "https://www.visitscotland.org/news/press-release-visitors-tune-into-the-sound-of-scotland"
+      }
+    }
+  },
+  "illumination": {
+    "ja": {
+      "name": "ケルト彩飾",
+      "outcome": "頭文字",
+      "tagline": "名前の一文字に、その人らしい世界を。",
+      "history": "563年に修道院が開かれたアイオナ島は写本芸術の拠点でした。10世紀の「ディアの書」にも彩飾された頭文字や組紐模様が見られ、このインシュラー美術はスコットランドだけでなく、アイルランドを含むブリテン諸島に共有された伝統です。",
+      "make": "名前の最初の一文字を作品の骨格に、好きな動植物や物を組紐状の装飾に変えます。入力があれば贈り手の小さな頭文字や好みのモチーフも添えます。アイコンや壁紙にできる正方形の新作で、個人情報との対応はアプリ独自の仕組みです。",
+      "region": "アイオナ島 · ディア · 写本の彩飾",
+      "art": {
+        "src": "/scotland/culture-atlas-v4.png",
+        "quadrant": 2
+      },
+      "source": {
+        "label": "Cambridge University Library · Book of Deer",
+        "url": "https://www.cam.ac.uk/stories/book-of-deer"
+      }
+    },
+    "en": {
+      "name": "Celtic initial",
+      "outcome": "Letter",
+      "tagline": "Their initial, woven with the things they love.",
+      "history": "Iona’s monastery, founded in AD 563, was a centre of manuscript art; Scotland’s tenth-century Book of Deer contains decorated initials and interlace. This Insular tradition connects Britain and Ireland, rather than belonging to Scotland alone.",
+      "make": "The first letter of their name becomes the structure of a new artwork. Their interests form its plants, animals and interlace; a tiny giver initial and giver-interest motif join it when supplied. Save the square artwork as an avatar or wallpaper; the personal mapping is musubi’s invention, not a copied manuscript.",
+      "region": "Iona · Deer · Shared Insular manuscript art",
+      "art": {
+        "src": "/scotland/culture-atlas-v4.png",
+        "quadrant": 2
+      },
+      "source": {
+        "label": "Cambridge University Library · Book of Deer",
+        "url": "https://www.cam.ac.uk/stories/book-of-deer"
+      }
+    },
+    "es": {
+      "name": "Inicial celta",
+      "outcome": "Letra",
+      "tagline": "Su inicial, entrelazada con lo que le gusta.",
+      "history": "El monasterio de Iona, fundado en 563, fue un centro del arte de manuscritos; el Libro de Deer escocés, del siglo X, contiene iniciales decoradas y entrelazos. La tradición insular se comparte entre Gran Bretaña e Irlanda, no pertenece solo a Escocia.",
+      "make": "La primera letra del nombre estructura una obra nueva. Sus gustos se vuelven plantas, animales y entrelazos; si se aportan, añadimos una pequeña inicial y un motivo de quien regala. Guarda la imagen cuadrada como avatar o fondo. La relación personal es una invención de musubi, no un manuscrito copiado.",
+      "region": "Iona · Deer · Arte insular compartido",
+      "art": {
+        "src": "/scotland/culture-atlas-v4.png",
+        "quadrant": 2
+      },
+      "source": {
+        "label": "Cambridge University Library · Book of Deer",
+        "url": "https://www.cam.ac.uk/stories/book-of-deer"
+      }
+    },
+    "pt": {
+      "name": "Inicial celta",
+      "outcome": "Letra",
+      "tagline": "Sua inicial, entrelaçada com o que ama.",
+      "history": "O mosteiro de Iona, fundado em 563, foi um centro da arte de manuscritos; o Livro de Deer escocês, do século X, contém iniciais decoradas e entrelaçados. A tradição insular é compartilhada pela Grã-Bretanha e Irlanda, não pertence apenas à Escócia.",
+      "make": "A primeira letra do nome estrutura uma obra nova. Seus gostos viram plantas, animais e entrelaçados; quando fornecidos, entram uma pequena inicial e um motivo de quem presenteia. Salve a imagem quadrada como avatar ou fundo. A associação pessoal é uma invenção do musubi, não uma cópia de manuscrito.",
+      "region": "Iona · Deer · Arte insular compartilhada",
+      "art": {
+        "src": "/scotland/culture-atlas-v4.png",
+        "quadrant": 2
+      },
+      "source": {
+        "label": "Cambridge University Library · Book of Deer",
+        "url": "https://www.cam.ac.uk/stories/book-of-deer"
+      }
+    },
+    "hi": {
+      "name": "केल्टिक अक्षर",
+      "outcome": "आद्याक्षर",
+      "tagline": "नाम का पहला अक्षर, उनकी पसंद से सजा।",
+      "history": "563 में स्थापित आयोना का मठ पांडुलिपि कला का केंद्र था। स्कॉटलैंड की दसवीं शताब्दी की बुक ऑफ़ डियर में सजाए गए आद्याक्षर और गुंथी रेखाएँ हैं; यह इन्सुलर परंपरा ब्रिटेन और आयरलैंड की साझी विरासत है, केवल स्कॉटलैंड की नहीं।",
+      "make": "नाम का पहला अक्षर नई कला की बनावट बनता है। पसंदीदा पौधे, जीव और वस्तुएँ सजावट में बदलते हैं; जानकारी दी हो तो देने वाले का छोटा आद्याक्षर और उनकी पसंद का रूपक भी जुड़ते हैं। वर्गाकार चित्र को अवतार या वॉलपेपर बनाएँ। यह व्यक्तिगत रूपांतरण musubi की रचना है, किसी पांडुलिपि की नकल नहीं।",
+      "region": "आयोना · डियर · साझा इन्सुलर कला",
+      "art": {
+        "src": "/scotland/culture-atlas-v4.png",
+        "quadrant": 2
+      },
+      "source": {
+        "label": "Cambridge University Library · Book of Deer",
+        "url": "https://www.cam.ac.uk/stories/book-of-deer"
+      }
+    }
+  },
+  "luckenbooth": {
+    "ja": {
+      "name": "ラッケンブース",
+      "outcome": "印",
+      "tagline": "二人らしさを、つながりの印に。",
+      "history": "スコットランドでは、王冠とハートをかたどるブローチが愛情の贈り物として親しまれ、アバディーンの博物館には1880年頃の銀の一品が残ります。「ラッケンブース」という後世の呼び名はエディンバラの鍵付き商店にちなみますが、インヴァネスやアバディーンも主要な産地でした。",
+      "make": "相手の頭文字と好きなものを一方のハートに、自分の頭文字と好みをもう一方に。アイコンや壁紙として使える二人だけのエンブレムを描きます。友人への贈り物は現代のアレンジで、恋愛関係やクランへの所属、守護の力を決めつけません。",
+      "region": "エディンバラ · インヴァネス · アバディーンの銀細工",
+      "art": {
+        "src": "/scotland/culture-atlas-v4.png",
+        "quadrant": 3
+      },
+      "source": {
+        "label": "National Museums Scotland · Heart brooches",
+        "url": "https://www.nms.ac.uk/discover-catalogue/uniquely-scottish-silver-top-5-highlights-from-the-silver-collections"
+      }
+    },
+    "en": {
+      "name": "Luckenbooth",
+      "outcome": "Emblem",
+      "tagline": "Two people, one small mark of connection.",
+      "history": "Scottish heart brooches are associated with love tokens and crowned hearts; Aberdeen’s museum holds a silver example from around 1880. The later name “luckenbooth” recalls Edinburgh’s locked shops, though Inverness and Aberdeen were major makers too.",
+      "make": "Their initial and interests shape one heart; your initial and interests shape the other. The result is an original illustrated personal emblem to save as an avatar or wallpaper. A friendship gift is our contemporary adaptation; no romance, clan status or protective power is assumed.",
+      "region": "Edinburgh · Inverness · Aberdeen silverwork",
+      "art": {
+        "src": "/scotland/culture-atlas-v4.png",
+        "quadrant": 3
+      },
+      "source": {
+        "label": "National Museums Scotland · Heart brooches",
+        "url": "https://www.nms.ac.uk/discover-catalogue/uniquely-scottish-silver-top-5-highlights-from-the-silver-collections"
+      }
+    },
+    "es": {
+      "name": "Luckenbooth",
+      "outcome": "Emblema",
+      "tagline": "Dos personas, una pequeña señal de conexión.",
+      "history": "Los broches escoceses de corazón se asocian con regalos de amor y corazones coronados; el museo de Aberdeen conserva uno de plata de hacia 1880. El nombre posterior «luckenbooth» recuerda las tiendas cerradas de Edimburgo, aunque Inverness y Aberdeen también fueron grandes centros.",
+      "make": "Su inicial y gustos dan forma a un corazón; los tuyos, al otro. Guarda este emblema original como avatar o fondo. Regalarlo por amistad es nuestra adaptación actual; no presupone romance, pertenencia a un clan ni poderes protectores.",
+      "region": "Edimburgo · Inverness · Platería de Aberdeen",
+      "art": {
+        "src": "/scotland/culture-atlas-v4.png",
+        "quadrant": 3
+      },
+      "source": {
+        "label": "National Museums Scotland · Heart brooches",
+        "url": "https://www.nms.ac.uk/discover-catalogue/uniquely-scottish-silver-top-5-highlights-from-the-silver-collections"
+      }
+    },
+    "pt": {
+      "name": "Luckenbooth",
+      "outcome": "Emblema",
+      "tagline": "Duas pessoas, uma pequena marca de conexão.",
+      "history": "Os broches escoceses de coração são associados a presentes de amor e corações coroados; o museu de Aberdeen guarda um exemplar de prata de cerca de 1880. O nome posterior “luckenbooth” lembra as lojas fechadas de Edimburgo, embora Inverness e Aberdeen também fossem grandes centros.",
+      "make": "A inicial e os gostos da pessoa formam um coração; os seus, o outro. Salve este emblema original como avatar ou fundo. Presenteá-lo por amizade é nossa adaptação atual; não pressupõe romance, vínculo com um clã ou poderes protetores.",
+      "region": "Edimburgo · Inverness · Prataria de Aberdeen",
+      "art": {
+        "src": "/scotland/culture-atlas-v4.png",
+        "quadrant": 3
+      },
+      "source": {
+        "label": "National Museums Scotland · Heart brooches",
+        "url": "https://www.nms.ac.uk/discover-catalogue/uniquely-scottish-silver-top-5-highlights-from-the-silver-collections"
+      }
+    },
+    "hi": {
+      "name": "लकेनबूथ",
+      "outcome": "निशान",
+      "tagline": "दो लोग, जुड़ाव का एक छोटा निशान।",
+      "history": "स्कॉटलैंड के मुकुट और दिल वाले ब्रोच प्रेम-उपहारों से जुड़े हैं; एबरडीन के संग्रहालय में लगभग 1880 का चाँदी का उदाहरण है। बाद का नाम “लकेनबूथ” एडिनबरा की बंद दुकानों की याद दिलाता है, लेकिन इनवरनेस और एबरडीन भी प्रमुख निर्माण केंद्र थे।",
+      "make": "उनका आद्याक्षर और पसंद एक दिल को आकार देते हैं; आपका आद्याक्षर और पसंद दूसरे को। नए व्यक्तिगत निशान को अवतार या वॉलपेपर बनाएँ। दोस्ती में देना हमारा आधुनिक रूपांतरण है; प्रेम-संबंध, कुल-सदस्यता या सुरक्षा की शक्ति का अनुमान नहीं लगाया जाता।",
+      "region": "एडिनबरा · इनवरनेस · एबरडीन की चाँदी कला",
+      "art": {
+        "src": "/scotland/culture-atlas-v4.png",
+        "quadrant": 3
+      },
+      "source": {
+        "label": "National Museums Scotland · Heart brooches",
+        "url": "https://www.nms.ac.uk/discover-catalogue/uniquely-scottish-silver-top-5-highlights-from-the-silver-collections"
+      }
+    }
+  },
+  "mehndi": {
+    "ja": {
+      "name": "メヘンディ",
+      "outcome": "名前模様",
+      "tagline": "名前と好きなものを、一筋ずつ。",
+      "history": "ヘナの葉の染料で肌に細かな線を描く、インドの祝祭に根付いた身体装飾。婚礼だけでなく祭りでも親しまれ、ラージャスターン州ソジャットのメヘンディは2021年に地理的表示の登録証を得ました。時間をかけて描き、染まった色がやがて薄れる文化です。",
+      "make": "名前の文字の曲線と好きなものを、あの人だけの繊細な線模様に。贈り手の小さなモチーフも織り込み、描かれていく演出とともに贈ります。完成した模様は画像として残せます。",
+      "region": "インドの祝祭 · ラージャスターン州ソジャット",
+      "art": {
+        "src": "/india/culture-atlas-v5.png",
+        "quadrant": 0
+      },
+      "source": {
+        "label": "India Portal · Sojat Mehndi",
+        "url": "https://www.india.gov.in/explore-india/odop/details/sojat-mehndi"
+      }
+    },
+    "en": {
+      "name": "Mehndi",
+      "outcome": "Name pattern",
+      "tagline": "A little of them, drawn line by line.",
+      "history": "Henna leaf dye draws delicate patterns on the skin for celebrations across India, including festivals and weddings. Sojat Mehndi from Rajasthan received its geographical-indication certificate in 2021. Carefully drawn lines leave a stain that gradually fades; henna also belongs to traditions beyond India.",
+      "make": "Curves from their name and favorite things become a new personal line pattern, with a small giver motif when supplied. Watch the drawing reveal, then keep the finished digital image. No wedding or hidden-name game is required.",
+      "region": "Indian celebrations · Sojat, Rajasthan",
+      "art": {
+        "src": "/india/culture-atlas-v5.png",
+        "quadrant": 0
+      },
+      "source": {
+        "label": "India Portal · Sojat Mehndi",
+        "url": "https://www.india.gov.in/explore-india/odop/details/sojat-mehndi"
+      }
+    },
+    "es": {
+      "name": "Mehndi",
+      "outcome": "Nombre y trazos",
+      "tagline": "Su historia, dibujada línea a línea.",
+      "history": "El tinte de hojas de henna adorna la piel durante fiestas y bodas en India. Sojat Mehndi, de Rajastán, obtuvo su certificado de indicación geográfica en 2021. Los trazos dejan un color que se desvanece; la henna también pertenece a otras tradiciones fuera de India.",
+      "make": "Las curvas de su nombre y sus gustos forman un dibujo personal, con un pequeño motivo de quien regala. Mira cómo aparece y conserva la imagen digital, sin un juego nupcial de nombres ocultos.",
+      "region": "Celebraciones de India · Sojat, Rajastán",
+      "art": {
+        "src": "/india/culture-atlas-v5.png",
+        "quadrant": 0
+      },
+      "source": {
+        "label": "India Portal · Sojat Mehndi",
+        "url": "https://www.india.gov.in/explore-india/odop/details/sojat-mehndi"
+      }
+    },
+    "pt": {
+      "name": "Mehndi",
+      "outcome": "Nome em traços",
+      "tagline": "Um pouco de si, linha por linha.",
+      "history": "A tinta das folhas de hena desenha a pele em festas e casamentos na Índia. Sojat Mehndi, do Rajastão, recebeu seu certificado de indicação geográfica em 2021. Os traços deixam uma cor que desaparece aos poucos; a hena também faz parte de tradições fora da Índia.",
+      "make": "Curvas do nome e seus gostos viram um desenho pessoal, com um pequeno motivo de quem presenteia. Veja a imagem surgir e guarde o resultado, sem um jogo de casamento ou nomes escondidos.",
+      "region": "Celebrações da Índia · Sojat, Rajastão",
+      "art": {
+        "src": "/india/culture-atlas-v5.png",
+        "quadrant": 0
+      },
+      "source": {
+        "label": "India Portal · Sojat Mehndi",
+        "url": "https://www.india.gov.in/explore-india/odop/details/sojat-mehndi"
+      }
+    },
+    "hi": {
+      "name": "मेहंदी",
+      "outcome": "नाम का डिज़ाइन",
+      "tagline": "नाम और पसंद, हर बारीक रेखा में।",
+      "history": "भारत में त्योहारों और विवाह पर मेहंदी की पत्तियों के रंग से त्वचा पर बारीक आकृतियाँ बनाई जाती हैं। राजस्थान की सोजत मेहंदी को 2021 में भौगोलिक संकेत का प्रमाणपत्र मिला। रंग धीरे-धीरे हल्का पड़ता है; मेहंदी की परंपराएँ भारत के बाहर भी हैं।",
+      "make": "नाम के अक्षर और पसंद से एक नया निजी रेखांकन बनता है, जिसमें देने वाले का छोटा रूपांकन भी हो सकता है। इसे बनते देखें और तैयार डिजिटल चित्र सहेजें; यह विवाह का छिपा-नाम खेल नहीं है।",
+      "region": "भारत के उत्सव · सोजत, राजस्थान",
+      "art": {
+        "src": "/india/culture-atlas-v5.png",
+        "quadrant": 0
+      },
+      "source": {
+        "label": "India Portal · Sojat Mehndi",
+        "url": "https://www.india.gov.in/explore-india/odop/details/sojat-mehndi"
+      }
+    }
+  },
+  "sari": {
+    "ja": {
+      "name": "サリー",
+      "outcome": "織り模様",
+      "tagline": "好きなものを織り込む、一枚。",
+      "history": "一枚の長い布をまとうサリーは、インド各地の織りや染めの文化を映します。今回の着想はバラナシのバナーラス織。絹に金銀色のザリー糸を織り込み、花や蔓のブータ、ベルなどで布と縁を彩ります。産地の織物とサリーは2009年に地理的表示の登録証を得ました。",
+      "make": "名前のリズム、好きなもの、贈り手のモチーフから、新しい織り柄を創作。広げて眺めたり壁紙に保存できます。サリーそのものや認証された織物を届ける機能ではありません。",
+      "region": "ウッタル・プラデーシュ州 · バラナシ",
+      "art": {
+        "src": "/india/culture-atlas-v5.png",
+        "quadrant": 1
+      },
+      "source": {
+        "label": "Government of Varanasi · Banaras brocades",
+        "url": "https://varanasi.nic.in/district-produce/banarasi-saree/"
+      }
+    },
+    "en": {
+      "name": "Sari",
+      "outcome": "Woven pattern",
+      "tagline": "A personal world, woven into cloth.",
+      "history": "The sari is a long cloth draped in many regional ways across India. This gift draws specifically on Banaras brocades from Varanasi: silk with metallic zari threads, floral buta and curling bel borders. Banaras Brocades and Sarees received a geographical-indication certificate in 2009.",
+      "make": "Their name rhythm, interests and a small giver motif become an original textile pattern. Unfold the design and save it as wallpaper. It is a digital interpretation, rather than an actual sari or certified handwoven cloth.",
+      "region": "Varanasi · Uttar Pradesh",
+      "art": {
+        "src": "/india/culture-atlas-v5.png",
+        "quadrant": 1
+      },
+      "source": {
+        "label": "Government of Varanasi · Banaras brocades",
+        "url": "https://varanasi.nic.in/district-produce/banarasi-saree/"
+      }
+    },
+    "es": {
+      "name": "Sari",
+      "outcome": "Tejido",
+      "tagline": "Su mundo, entre hilos y motivos.",
+      "history": "El sari es una larga tela que se viste de distintas maneras regionales en India. Aquí inspira el brocado de Banaras, en Varanasi: seda con hilos metálicos zari, flores buta y bordes de enredaderas bel. Estos tejidos recibieron su certificado de indicación geográfica en 2009.",
+      "make": "El ritmo de su nombre y sus gustos crean un patrón textil original. Extiéndelo y guárdalo como fondo de pantalla. Es una interpretación digital, no un sari real ni una tela certificada.",
+      "region": "Varanasi · Uttar Pradesh",
+      "art": {
+        "src": "/india/culture-atlas-v5.png",
+        "quadrant": 1
+      },
+      "source": {
+        "label": "Government of Varanasi · Banaras brocades",
+        "url": "https://varanasi.nic.in/district-produce/banarasi-saree/"
+      }
+    },
+    "pt": {
+      "name": "Sari",
+      "outcome": "Trama pessoal",
+      "tagline": "Seu mundo, tecido em motivos.",
+      "history": "O sari é um longo tecido usado de diferentes formas regionais na Índia. A inspiração aqui são os brocados de Banaras, em Varanasi: seda, fios metálicos zari, flores buta e bordas de ramos bel. Esses tecidos receberam seu certificado de indicação geográfica em 2009.",
+      "make": "O ritmo do nome e seus gostos formam uma estampa têxtil original. Abra o padrão e salve como papel de parede. É uma interpretação digital, não um sari real ou tecido certificado.",
+      "region": "Varanasi · Uttar Pradesh",
+      "art": {
+        "src": "/india/culture-atlas-v5.png",
+        "quadrant": 1
+      },
+      "source": {
+        "label": "Government of Varanasi · Banaras brocades",
+        "url": "https://varanasi.nic.in/district-produce/banarasi-saree/"
+      }
+    },
+    "hi": {
+      "name": "साड़ी",
+      "outcome": "अपना बुना रूप",
+      "tagline": "पसंद और यादें, एक नई बुनावट में।",
+      "history": "भारत में लंबा वस्त्र साड़ी अलग-अलग क्षेत्रीय तरीकों से पहना जाता है। यहाँ प्रेरणा वाराणसी के बनारसी ब्रोकेड से है: रेशम, धात्विक ज़री, फूलदार बूटा और बेल की किनारियाँ। बनारस ब्रोकेड और साड़ियों को 2009 में भौगोलिक संकेत का प्रमाणपत्र मिला।",
+      "make": "नाम की लय, पसंद और देने वाले का छोटा रूपांकन एक नया कपड़े जैसा पैटर्न बनाते हैं। इसे फैलाएँ और वॉलपेपर सहेजें। यह डिजिटल रूप है, असली साड़ी या प्रमाणित बुना कपड़ा नहीं।",
+      "region": "वाराणसी · उत्तर प्रदेश",
+      "art": {
+        "src": "/india/culture-atlas-v5.png",
+        "quadrant": 1
+      },
+      "source": {
+        "label": "Government of Varanasi · Banaras brocades",
+        "url": "https://varanasi.nic.in/district-produce/banarasi-saree/"
+      }
+    }
+  },
+  "kaavad": {
+    "ja": {
+      "name": "カーヴァド",
+      "outcome": "二人の物語",
+      "tagline": "扉を開くたび、二人の物語。",
+      "history": "ラージャスターン州バッシのスータル職人が作る、何枚もの扉を持つ彩色の木の祠。マールワールのカーヴァディヤ・バートが村々で扉を開き、神話や家系を語ってきました。絵を順に開くことが語りの一部で、今は日常の風景も描かれます。",
+      "make": "写真の面影と二人の好きなもの、出会った場所を、紹介・出会い・これからの三場面へ。木の扉を一つずつ開いて読む、二人だけの新しい絵物語です。未来の場面は創作で、完成した絵も保存できます。",
+      "region": "ラージャスターン · バッシ／マールワール",
+      "art": {
+        "src": "/india/culture-atlas-v5.png",
+        "quadrant": 2
+      },
+      "source": {
+        "label": "QAGOMA · Kaavad makers · Rajasthan",
+        "url": "https://collection.qagoma.qld.gov.au/page/kaavad-makers"
+      }
+    },
+    "en": {
+      "name": "Kaavad",
+      "outcome": "Our story",
+      "tagline": "Two people, a story behind each door.",
+      "history": "Suthar makers in Bassi, Rajasthan, paint portable wooden shrines with hinged panels. Marwar’s Kaavadiya Bhat storytellers unfold them in village performances of epics and family histories; contemporary makers also paint everyday life. Opening the pictures in sequence is part of the storytelling.",
+      "make": "Their photo, both people’s interests and the place you met become three new scenes: an introduction, your encounter and an imagined next chapter. Open each wooden door and keep the finished painting. This is your original digital story, rather than a sacred or artisan-made shrine.",
+      "region": "Rajasthan · Bassi / Marwar",
+      "art": {
+        "src": "/india/culture-atlas-v5.png",
+        "quadrant": 2
+      },
+      "source": {
+        "label": "QAGOMA · Kaavad makers · Rajasthan",
+        "url": "https://collection.qagoma.qld.gov.au/page/kaavad-makers"
+      }
+    },
+    "es": {
+      "name": "Kaavad",
+      "outcome": "Nuestra historia",
+      "tagline": "Dos personas, una historia tras cada puerta.",
+      "history": "Los artesanos Suthar de Bassi, Rajastán, pintan pequeños santuarios portátiles de madera con paneles articulados. Los narradores Kaavadiya Bhat de Marwar los despliegan en los pueblos para contar epopeyas e historias familiares. Abrir las imágenes en orden es parte del relato; hoy también muestran la vida cotidiana.",
+      "make": "La foto, los gustos de ambos y el lugar del encuentro crean tres escenas: una presentación, el encuentro y un futuro imaginado. Abre cada puerta de madera y guarda la pintura. Es una historia digital original, no un santuario sagrado ni una pieza artesanal.",
+      "region": "Rajastán · Bassi / Marwar",
+      "art": {
+        "src": "/india/culture-atlas-v5.png",
+        "quadrant": 2
+      },
+      "source": {
+        "label": "QAGOMA · Kaavad makers · Rajasthan",
+        "url": "https://collection.qagoma.qld.gov.au/page/kaavad-makers"
+      }
+    },
+    "pt": {
+      "name": "Kaavad",
+      "outcome": "Nossa história",
+      "tagline": "Duas pessoas, uma história em cada porta.",
+      "history": "Artesãos Suthar de Bassi, no Rajastão, pintam pequenos santuários portáteis de madeira com painéis articulados. Narradores Kaavadiya Bhat de Marwar os abrem nas aldeias para contar épicos e histórias familiares. Abrir as imagens em sequência faz parte da narrativa; hoje também mostram a vida cotidiana.",
+      "make": "A foto, os gostos dos dois e o lugar do encontro viram três cenas: uma apresentação, o encontro e um futuro imaginado. Abra cada porta de madeira e salve a pintura. É uma história digital original, não um santuário sagrado nem uma peça artesanal.",
+      "region": "Rajastão · Bassi / Marwar",
+      "art": {
+        "src": "/india/culture-atlas-v5.png",
+        "quadrant": 2
+      },
+      "source": {
+        "label": "QAGOMA · Kaavad makers · Rajasthan",
+        "url": "https://collection.qagoma.qld.gov.au/page/kaavad-makers"
+      }
+    },
+    "hi": {
+      "name": "कावड़",
+      "outcome": "हमारी कहानी",
+      "tagline": "दो लोग, हर दरवाज़े में एक कहानी।",
+      "history": "राजस्थान के बस्सी के सुथार कारीगर कई पल्लों वाले छोटे, साथ ले जाने योग्य लकड़ी के मंदिर बनाते और रंगते हैं। मारवाड़ के कावड़िया भाट गाँवों में इन्हें खोलकर महाकाव्य और परिवारों की कथाएँ सुनाते हैं। चित्रों को क्रम से खोलना कथावाचन का हिस्सा है; आज दैनिक जीवन भी चित्रित होता है।",
+      "make": "तस्वीर की झलक, दोनों की पसंद और मिलने की जगह से तीन नए दृश्य बनते हैं: परिचय, मुलाकात और एक कल्पित अगला अध्याय। लकड़ी का हर दरवाज़ा खोलें और तैयार चित्र सहेजें। यह आपकी मौलिक डिजिटल कहानी है, पवित्र मंदिर या असली शिल्प नहीं।",
+      "region": "राजस्थान · बस्सी / मारवाड़",
+      "art": {
+        "src": "/india/culture-atlas-v5.png",
+        "quadrant": 2
+      },
+      "source": {
+        "label": "QAGOMA · Kaavad makers · Rajasthan",
+        "url": "https://collection.qagoma.qld.gov.au/page/kaavad-makers"
+      }
+    }
+  },
+  "bollywood": {
+    "ja": {
+      "name": "ボリウッド",
+      "outcome": "映画ポスター",
+      "tagline": "あの人が主役の、まだない映画。",
+      "history": "ムンバイを中心とするヒンディー語映画は、歌や踊り、劇的な物語と鮮烈な宣伝美術で世界に知られます。国立映画資料館は1942年以降のヒンディー語映画ポスターも保存。大きな顔と小さな場面を描き込む手描きポスターも、その文化の一つです。インド映画には他にも多くの言語圏があります。",
+      "make": "写真の面影、好きなもの、二人の出会いから、架空の映画ポスターと三つの短いあらすじへ。既存の映画や俳優を写さず、あの人が主役の新しい一本を創ります。",
+      "region": "ムンバイ · ヒンディー語映画の宣伝美術",
+      "art": {
+        "src": "/india/culture-atlas-v5.png",
+        "quadrant": 3
+      },
+      "source": {
+        "label": "NFDC–NFAI · Indian cinema posters",
+        "url": "https://nfai.nfdcindia.com/new-arrivals.php?catId=VFdwclBRPT0%3D&patId=VFdwclBRPT0%3D"
+      }
+    },
+    "en": {
+      "name": "Bollywood",
+      "outcome": "Film poster",
+      "tagline": "The star of a film that never existed.",
+      "history": "Mumbai’s Hindi-language cinema is known worldwide for dramatic storytelling, song, dance and vivid publicity art. The National Film Archive preserves Hindi posters from 1942 onward, including hand-painted images combining expressive faces and story scenes. Bollywood is one part of India’s many film-language traditions.",
+      "make": "Their photo, interests and your meeting become a completely original fictional film poster and three short story beats. They are the star; no real actor, existing film, lyrics or recognizable poster is copied.",
+      "region": "Mumbai · Hindi-cinema publicity art",
+      "art": {
+        "src": "/india/culture-atlas-v5.png",
+        "quadrant": 3
+      },
+      "source": {
+        "label": "NFDC–NFAI · Indian cinema posters",
+        "url": "https://nfai.nfdcindia.com/new-arrivals.php?catId=VFdwclBRPT0%3D&patId=VFdwclBRPT0%3D"
+      }
+    },
+    "es": {
+      "name": "Bollywood",
+      "outcome": "Cartel de cine",
+      "tagline": "Protagonista de una película inédita.",
+      "history": "El cine en hindi de Mumbai es conocido por el drama, la música, la danza y sus imágenes publicitarias. El Archivo Nacional conserva carteles en hindi desde 1942, incluidos retratos y escenas pintados a mano. Bollywood es una de las múltiples tradiciones lingüísticas del cine indio.",
+      "make": "La foto, sus gustos y el encuentro crean un cartel de una película ficticia y tres momentos narrativos. Sin copiar películas, actores, canciones ni carteles existentes.",
+      "region": "Mumbai · Carteles del cine en hindi",
+      "art": {
+        "src": "/india/culture-atlas-v5.png",
+        "quadrant": 3
+      },
+      "source": {
+        "label": "NFDC–NFAI · Indian cinema posters",
+        "url": "https://nfai.nfdcindia.com/new-arrivals.php?catId=VFdwclBRPT0%3D&patId=VFdwclBRPT0%3D"
+      }
+    },
+    "pt": {
+      "name": "Bollywood",
+      "outcome": "Cartaz de filme",
+      "tagline": "Estrela de um filme que ainda não existe.",
+      "history": "O cinema em hindi de Mumbai é conhecido pelo drama, canto, dança e arte publicitária. O Arquivo Nacional conserva cartazes em hindi desde 1942, incluindo rostos expressivos e cenas pintadas à mão. Bollywood é uma parte das muitas tradições linguísticas do cinema indiano.",
+      "make": "Foto, gostos e o encontro criam um cartaz original de um filme fictício e três momentos narrativos. Nenhum ator real, filme, letra ou cartaz existente é copiado.",
+      "region": "Mumbai · Arte publicitária do cinema em hindi",
+      "art": {
+        "src": "/india/culture-atlas-v5.png",
+        "quadrant": 3
+      },
+      "source": {
+        "label": "NFDC–NFAI · Indian cinema posters",
+        "url": "https://nfai.nfdcindia.com/new-arrivals.php?catId=VFdwclBRPT0%3D&patId=VFdwclBRPT0%3D"
+      }
+    },
+    "hi": {
+      "name": "बॉलीवुड",
+      "outcome": "फ़िल्म पोस्टर",
+      "tagline": "एक नई कहानी के मुख्य कलाकार।",
+      "history": "मुंबई का हिंदी सिनेमा नाटक, गीत, नृत्य और आकर्षक प्रचार कला के लिए प्रसिद्ध है। राष्ट्रीय फ़िल्म संग्रहालय 1942 से हिंदी पोस्टर सहेजता है, जिनमें हाथ से बने चेहरे और कहानी के दृश्य हैं। बॉलीवुड भारत की अनेक फ़िल्म-भाषा परंपराओं का एक हिस्सा है।",
+      "make": "तस्वीर, पसंद और मुलाकात से एक नई काल्पनिक फ़िल्म का पोस्टर और तीन छोटे कथांश बनते हैं। किसी असली अभिनेता, फ़िल्म, गीत या मौजूदा पोस्टर की नकल नहीं होती।",
+      "region": "मुंबई · हिंदी सिनेमा की प्रचार कला",
+      "art": {
+        "src": "/india/culture-atlas-v5.png",
+        "quadrant": 3
+      },
+      "source": {
+        "label": "NFDC–NFAI · Indian cinema posters",
+        "url": "https://nfai.nfdcindia.com/new-arrivals.php?catId=VFdwclBRPT0%3D&patId=VFdwclBRPT0%3D"
+      }
+    }
+  },
+  "alebrije": {
+    "ja": {
+      "name": "アレブリヘ",
+      "outcome": "相棒",
+      "tagline": "あなたらしさを宿す、空想の生き物。",
+      "history": "さまざまな動物を一つに組み合わせ、鮮やかな色と文様で彩るメキシコの空想造形。20世紀、メキシコ市の職人ペドロ・リナレスが、紙や糊を重ねるカルトネリアの技法で生み出しました。古代からの守護霊ではなく、今も職人が発想を広げ続ける民衆芸術です。",
+      "make": "写真の表情や髪・眼鏡の特徴、好きなものを、生き物自身の目元や姿、色柄へ。人の顔を貼り付けず、あの人だけの相棒を描きます。",
+      "region": "メキシコ市 · ペドロ・リナレスのカルトネリア",
+      "art": {
+        "src": "/mexico/culture-atlas-v3.png",
+        "quadrant": 0
+      },
+      "source": {
+        "label": "Secretaría de Cultura · Pedro Linares",
+        "url": "https://www.gob.mx/cultura/prensa/el-museo-nacional-de-culturas-populares-rinde-homenaje-a-pedro-linares-creador-de-los-alebrijes-por-su-119-aniversario?idiom=es-MX"
+      }
+    },
+    "en": {
+      "name": "Alebrije",
+      "outcome": "Companion",
+      "tagline": "An imaginary creature with something of you.",
+      "history": "Alebrijes join parts of different animals in vividly painted, patterned creatures. In twentieth-century Mexico City, Pedro Linares created them through cartonería: shaping layers of paper and paste. This is a living folk art, continually reinvented by makers, rather than an ancient tradition of spirit animals.",
+      "make": "Your expression, hair or glasses and favorite things inspire an original creature's own eyes, shape and markings. We translate the features into an animal, rather than paste a human face onto it.",
+      "region": "Mexico City · Pedro Linares's cartonería",
+      "art": {
+        "src": "/mexico/culture-atlas-v3.png",
+        "quadrant": 0
+      },
+      "source": {
+        "label": "Secretaría de Cultura · Pedro Linares",
+        "url": "https://www.gob.mx/cultura/prensa/el-museo-nacional-de-culturas-populares-rinde-homenaje-a-pedro-linares-creador-de-los-alebrijes-por-su-119-aniversario?idiom=es-MX"
+      }
+    },
+    "es": {
+      "name": "Alebrije",
+      "outcome": "Compañero",
+      "tagline": "Una criatura imaginaria con algo de ti.",
+      "history": "Los alebrijes unen rasgos de distintos animales en criaturas de colores vivos y diseños fantásticos. En la Ciudad de México del siglo XX, Pedro Linares los creó mediante la cartonería: capas de papel y engrudo. Son un arte popular vivo que sus creadores siguen reinventando, no una antigua tradición de animales espirituales.",
+      "make": "La expresión, el cabello o los lentes de la foto y sus gustos inspiran los ojos, la forma y las marcas de una criatura original. Sus rasgos se transforman en un animal, sin pegarle un rostro humano.",
+      "region": "Ciudad de México · La cartonería de Pedro Linares",
+      "art": {
+        "src": "/mexico/culture-atlas-v3.png",
+        "quadrant": 0
+      },
+      "source": {
+        "label": "Secretaría de Cultura · Pedro Linares",
+        "url": "https://www.gob.mx/cultura/prensa/el-museo-nacional-de-culturas-populares-rinde-homenaje-a-pedro-linares-creador-de-los-alebrijes-por-su-119-aniversario?idiom=es-MX"
+      }
+    },
+    "pt": {
+      "name": "Alebrije",
+      "outcome": "Companheiro",
+      "tagline": "Uma criatura imaginária com um pouco de você.",
+      "history": "Os alebrijes combinam partes de animais em criaturas com cores vivas e desenhos fantásticos. Na Cidade do México do século XX, Pedro Linares os criou com a cartonería: camadas de papel e cola. É uma arte popular viva, continuamente reinventada por seus criadores, e não uma antiga tradição de animais espirituais.",
+      "make": "A expressão, o cabelo ou os óculos da foto e seus gostos inspiram os olhos, a forma e as marcas de uma criatura original. Os traços viram características do animal, sem colar um rosto humano nele.",
+      "region": "Cidade do México · A cartonería de Pedro Linares",
+      "art": {
+        "src": "/mexico/culture-atlas-v3.png",
+        "quadrant": 0
+      },
+      "source": {
+        "label": "Secretaría de Cultura · Pedro Linares",
+        "url": "https://www.gob.mx/cultura/prensa/el-museo-nacional-de-culturas-populares-rinde-homenaje-a-pedro-linares-creador-de-los-alebrijes-por-su-119-aniversario?idiom=es-MX"
+      }
+    },
+    "hi": {
+      "name": "अलेब्रिहे",
+      "outcome": "साथी",
+      "tagline": "एक कल्पनाशील जीव, जिसमें आपकी झलक हो।",
+      "history": "अलेब्रिहे में अलग-अलग जानवरों के अंग, चमकीले रंग और आकृतियाँ मिलते हैं। बीसवीं सदी के मेक्सिको सिटी में पेद्रो लिनारेस ने कागज़ और गोंद की परतों वाली कार्तोनेरिया तकनीक से इन्हें बनाया। यह कलाकारों द्वारा लगातार विकसित की जा रही जीवंत लोककला है, प्राचीन आत्मिक पशुओं की परंपरा नहीं।",
+      "make": "तस्वीर के हावभाव, बाल या चश्मा और पसंदीदा चीज़ें एक नए जीव की आँखों, आकार और रंगों में बदलती हैं। चेहरे को चिपकाने के बजाय उसकी खासियतें जीव के अपने रूप में ढलती हैं।",
+      "region": "मेक्सिको सिटी · पेद्रो लिनारेस की कार्तोनेरिया",
+      "art": {
+        "src": "/mexico/culture-atlas-v3.png",
+        "quadrant": 0
+      },
+      "source": {
+        "label": "Secretaría de Cultura · Pedro Linares",
+        "url": "https://www.gob.mx/cultura/prensa/el-museo-nacional-de-culturas-populares-rinde-homenaje-a-pedro-linares-creador-de-los-alebrijes-por-su-119-aniversario?idiom=es-MX"
+      }
+    }
+  },
+  "talavera": {
+    "ja": {
+      "name": "タラベラ",
+      "outcome": "文様",
+      "tagline": "好きなものが、一枚のタイルに。",
+      "history": "白い釉薬の上に、青をはじめとする色で花や幾何学文様を描く陶器文化。プエブラとトラスカラでは16世紀以来、土づくりから絵付け、焼成までの知識を工房で受け継いできました。その製造技法は、スペインの関連地域とともに2019年ユネスコ無形文化遺産に登録されています。",
+      "make": "頭文字や好きなもの、贈り手の小さなモチーフから、敷き詰めても楽しめるデジタル文様を創作。本物の認証陶器ではなく、タラベラに着想を得た作品です。",
+      "region": "プエブラ · トラスカラ",
+      "art": {
+        "src": "/mexico/culture-atlas-v3.png",
+        "quadrant": 1
+      },
+      "source": {
+        "label": "UNESCO · Talavera · 2019",
+        "url": "https://ich.unesco.org/es/RL/procesos-artesanales-para-la-elaboracin-de-la-talavera-de-puebla-y-tlaxcala-mxico-y-de-la-cermica-de-talavera-de-la-reina-y-el-puente-del-arzobispo-espaa-01462"
+      }
+    },
+    "en": {
+      "name": "Talavera",
+      "outcome": "Pattern",
+      "tagline": "Your favorite things, painted into a tile.",
+      "history": "Talavera decorates a white glazed surface with blue and other colors, often in floral and geometric designs. Workshops in Puebla and Tlaxcala have passed on clay preparation, decoration and firing skills since the sixteenth century. Their making processes, together with related communities in Spain, entered UNESCO's Intangible Cultural Heritage list in 2019.",
+      "make": "An initial, favorite things and a small motif from the giver become an original digital tile that can repeat as a pattern. It is Talavera-inspired artwork, not certified pottery.",
+      "region": "Puebla · Tlaxcala",
+      "art": {
+        "src": "/mexico/culture-atlas-v3.png",
+        "quadrant": 1
+      },
+      "source": {
+        "label": "UNESCO · Talavera · 2019",
+        "url": "https://ich.unesco.org/es/RL/procesos-artesanales-para-la-elaboracin-de-la-talavera-de-puebla-y-tlaxcala-mxico-y-de-la-cermica-de-talavera-de-la-reina-y-el-puente-del-arzobispo-espaa-01462"
+      }
+    },
+    "es": {
+      "name": "Talavera",
+      "outcome": "Patrón",
+      "tagline": "Sus gustos, pintados en un azulejo.",
+      "history": "Sobre un fondo blanco vidriado, la talavera combina azul y otros colores en motivos florales y geométricos. Desde el siglo XVI, los talleres de Puebla y Tlaxcala transmiten saberes sobre arcilla, decoración y cocción. Sus procesos artesanales, junto con los de comunidades relacionadas de España, ingresaron en la lista de patrimonio cultural inmaterial de la UNESCO en 2019.",
+      "make": "Una inicial, sus gustos y un pequeño motivo de quien regala forman un azulejo digital original que se puede repetir. Es una obra inspirada en la talavera, no cerámica certificada.",
+      "region": "Puebla · Tlaxcala",
+      "art": {
+        "src": "/mexico/culture-atlas-v3.png",
+        "quadrant": 1
+      },
+      "source": {
+        "label": "UNESCO · Talavera · 2019",
+        "url": "https://ich.unesco.org/es/RL/procesos-artesanales-para-la-elaboracin-de-la-talavera-de-puebla-y-tlaxcala-mxico-y-de-la-cermica-de-talavera-de-la-reina-y-el-puente-del-arzobispo-espaa-01462"
+      }
+    },
+    "pt": {
+      "name": "Talavera",
+      "outcome": "Padrão",
+      "tagline": "Seus gostos, pintados em um azulejo.",
+      "history": "A talavera combina azul e outras cores sobre esmalte branco, com motivos florais e geométricos. Desde o século XVI, oficinas de Puebla e Tlaxcala transmitem técnicas de preparo da argila, pintura e queima. Seus processos artesanais, com os de comunidades relacionadas na Espanha, entraram na lista do patrimônio cultural imaterial da UNESCO em 2019.",
+      "make": "Uma inicial, seus gostos e um pequeno motivo de quem presenteia criam um azulejo digital original que pode se repetir. É arte inspirada na talavera, não cerâmica certificada.",
+      "region": "Puebla · Tlaxcala",
+      "art": {
+        "src": "/mexico/culture-atlas-v3.png",
+        "quadrant": 1
+      },
+      "source": {
+        "label": "UNESCO · Talavera · 2019",
+        "url": "https://ich.unesco.org/es/RL/procesos-artesanales-para-la-elaboracin-de-la-talavera-de-puebla-y-tlaxcala-mxico-y-de-la-cermica-de-talavera-de-la-reina-y-el-puente-del-arzobispo-espaa-01462"
+      }
+    },
+    "hi": {
+      "name": "तालावेरा",
+      "outcome": "पैटर्न",
+      "tagline": "आपकी पसंद, एक टाइल की चित्रकारी में।",
+      "history": "तालावेरा में सफेद चमकदार सतह पर नीले और अन्य रंगों से फूलों व ज्यामितीय आकृतियों की सजावट होती है। पुएब्ला और त्लास्काला के कारीगर सोलहवीं सदी से मिट्टी तैयार करने, सजाने और पकाने का ज्ञान आगे बढ़ाते आए हैं। स्पेन के संबंधित समुदायों के साथ उनकी निर्माण प्रक्रियाएँ 2019 में यूनेस्को की अमूर्त सांस्कृतिक विरासत सूची में शामिल हुईं।",
+      "make": "नाम का पहला अक्षर, पसंदीदा चीज़ें और देने वाले का एक छोटा प्रतीक मिलकर दोहराया जा सकने वाला नया डिजिटल टाइल पैटर्न बनाते हैं। यह तालावेरा से प्रेरित कला है, प्रमाणित मिट्टी का बर्तन नहीं।",
+      "region": "पुएब्ला · त्लास्काला",
+      "art": {
+        "src": "/mexico/culture-atlas-v3.png",
+        "quadrant": 1
+      },
+      "source": {
+        "label": "UNESCO · Talavera · 2019",
+        "url": "https://ich.unesco.org/es/RL/procesos-artesanales-para-la-elaboracin-de-la-talavera-de-puebla-y-tlaxcala-mxico-y-de-la-cermica-de-talavera-de-la-reina-y-el-puente-del-arzobispo-espaa-01462"
+      }
+    }
+  },
+  "lucha": {
+    "ja": {
+      "name": "ルチャ・リブレ",
+      "outcome": "分身",
+      "tagline": "あの人だけの、リングネーム。",
+      "history": "メキシコのルチャ・リブレでは、覆面、リングネーム、善玉のtécnicoと悪役のrudoが、選手の物語をつくります。Salvador Lutterothが1933年に始めた興行は、映画や漫画にも広がるメキシコの大衆文化を育てました。",
+      "make": "名前と好きなものから、新しいリングネーム・専用の覆面文様・紋章を一組でつくります。写真は目元や髪の描写に。既存選手をまねず、本人だけの架空の分身と記念ポスターを贈ります。",
+      "region": "メキシコ · 覆面とリングネームの文化",
+      "art": {
+        "src": "/mexico/culture-atlas-v3.png",
+        "quadrant": 2
+      },
+      "source": {
+        "label": "Secretaría de Cultura · Lucha libre · 1933",
+        "url": "https://cid-albertobeltran.cultura.gob.mx/catalogo-biblioteca/lucha-libre-15-anos-de-historia-en-mexico-21-de-septiembre-de-1933-a-21-de-septiembre-de-1948-antonio-andere-et-al/"
+      }
+    },
+    "en": {
+      "name": "Lucha Libre",
+      "outcome": "Persona",
+      "tagline": "A ring name of their own.",
+      "history": "In Mexican lucha libre, a mask and ring name help tell a performer’s story, alongside the técnico and rudo roles. Salvador Lutteroth’s promotion began in 1933; wrestling also became part of Mexico’s film and comic culture.",
+      "make": "Their name and interests inspire an original ring name, mask pattern and emblem, together as a personal poster. A photo can guide the illustrated eyes and hair. This is a new fictional persona, never a copy of a real wrestler.",
+      "region": "Mexico · Masks, ring names and popular performance",
+      "art": {
+        "src": "/mexico/culture-atlas-v3.png",
+        "quadrant": 2
+      },
+      "source": {
+        "label": "Secretaría de Cultura · Lucha libre · 1933",
+        "url": "https://cid-albertobeltran.cultura.gob.mx/catalogo-biblioteca/lucha-libre-15-anos-de-historia-en-mexico-21-de-septiembre-de-1933-a-21-de-septiembre-de-1948-antonio-andere-et-al/"
+      }
+    },
+    "es": {
+      "name": "Lucha Libre",
+      "outcome": "Identidad",
+      "tagline": "Un nombre de ring propio.",
+      "history": "En la lucha libre mexicana, la máscara y el nombre de ring cuentan la historia del personaje, junto con los papeles de técnico y rudo. La empresa de Salvador Lutteroth comenzó en 1933; la lucha también pasó al cine y la historieta de México.",
+      "make": "Su nombre y gustos inspiran un nombre de ring, un diseño de máscara y un emblema originales, reunidos en un cartel personal. La foto orienta los ojos y el cabello dibujados. Es un personaje ficticio nuevo, sin copiar a luchadores reales.",
+      "region": "México · Máscaras, nombres de ring y espectáculo popular",
+      "art": {
+        "src": "/mexico/culture-atlas-v3.png",
+        "quadrant": 2
+      },
+      "source": {
+        "label": "Secretaría de Cultura · Lucha libre · 1933",
+        "url": "https://cid-albertobeltran.cultura.gob.mx/catalogo-biblioteca/lucha-libre-15-anos-de-historia-en-mexico-21-de-septiembre-de-1933-a-21-de-septiembre-de-1948-antonio-andere-et-al/"
+      }
+    },
+    "pt": {
+      "name": "Lucha Libre",
+      "outcome": "Personagem",
+      "tagline": "Um nome de ringue só seu.",
+      "history": "Na luta livre mexicana, máscara e nome de ringue ajudam a contar a história do personagem, junto aos papéis de técnico e rudo. A empresa de Salvador Lutteroth começou em 1933; a luta também chegou ao cinema e aos quadrinhos mexicanos.",
+      "make": "Nome e gostos inspiram um nome de ringue, uma máscara e um emblema originais, juntos num cartaz pessoal. A foto pode orientar os olhos e o cabelo ilustrados. É um novo personagem fictício, sem copiar lutadores reais.",
+      "region": "México · Máscaras, nomes de ringue e espetáculo popular",
+      "art": {
+        "src": "/mexico/culture-atlas-v3.png",
+        "quadrant": 2
+      },
+      "source": {
+        "label": "Secretaría de Cultura · Lucha libre · 1933",
+        "url": "https://cid-albertobeltran.cultura.gob.mx/catalogo-biblioteca/lucha-libre-15-anos-de-historia-en-mexico-21-de-septiembre-de-1933-a-21-de-septiembre-de-1948-antonio-andere-et-al/"
+      }
+    },
+    "hi": {
+      "name": "लूचा लिब्रे",
+      "outcome": "पहचान",
+      "tagline": "उनका अपना रिंग नाम।",
+      "history": "मेक्सिकन लूचा लिब्रे में मुखौटा, रिंग नाम और técnico तथा rudo की भूमिकाएँ कलाकार की कहानी बनाती हैं। साल्वादोर लुत्तेरोथ की संस्था 1933 में शुरू हुई; यह संस्कृति मेक्सिको की फ़िल्मों और कॉमिक्स तक पहुँची।",
+      "make": "नाम और पसंद से नया रिंग नाम, मौलिक मुखौटा और चिह्न बनते हैं, एक निजी पोस्टर में। तस्वीर से आँखों और बालों की चित्रित झलक ली जा सकती है। यह नया काल्पनिक पात्र है, किसी असली पहलवान की नकल नहीं।",
+      "region": "मेक्सिको · मुखौटे और रिंग नाम",
+      "art": {
+        "src": "/mexico/culture-atlas-v3.png",
+        "quadrant": 2
+      },
+      "source": {
+        "label": "Secretaría de Cultura · Lucha libre · 1933",
+        "url": "https://cid-albertobeltran.cultura.gob.mx/catalogo-biblioteca/lucha-libre-15-anos-de-historia-en-mexico-21-de-septiembre-de-1933-a-21-de-septiembre-de-1948-antonio-andere-et-al/"
+      }
+    }
+  },
+  "loteria": {
+    "ja": {
+      "name": "ロテリア",
+      "outcome": "遊び",
+      "tagline": "あの人のことを、絵とことばで。",
+      "history": "絵札の名や気の利いた短い句を読み上げる「グリトン」。参加者は自分の盤面の絵に種などを置き、そろえば「ロテリア！」と声を上げます。市や家庭で親しまれ、土地や時代に合わせた新しい絵札も生まれてきた、メキシコの会話と遊びの文化です。",
+      "make": "本人・好きなもの・出会った場所・贈り手を、四つの絵と呼び句に。伝統の正式な盤面ではなく、タップして当てるアプリ独自の四マス版です。",
+      "region": "メキシコ各地 · 市と家庭の遊び",
+      "art": {
+        "src": "/mexico/culture-atlas-v3.png",
+        "quadrant": 3
+      },
+      "source": {
+        "label": "INPI · Lotería mexicana",
+        "url": "https://www.gob.mx/inpi/articulos/loteria-de-la-biodiversidad-en-lenguas-indigenas-de-mexico?idiom=es"
+      }
+    },
+    "en": {
+      "name": "Lotería",
+      "outcome": "Play",
+      "tagline": "A small game that is all about them.",
+      "history": "A caller, the gritón, announces illustrated cards, often with witty short verses. Players mark matching images on their boards with seeds or counters and call ‘¡Lotería!’ when they complete the goal. Played at fairs and at home, this Mexican popular tradition keeps evolving through new pictures and local versions.",
+      "make": "The recipient, a favorite thing, your meeting place and the giver become four pictures with four clues. Tap to match them in our simplified four-cell interpretation, rather than a traditional full board.",
+      "region": "Across Mexico · Fairs and family gatherings",
+      "art": {
+        "src": "/mexico/culture-atlas-v3.png",
+        "quadrant": 3
+      },
+      "source": {
+        "label": "INPI · Lotería mexicana",
+        "url": "https://www.gob.mx/inpi/articulos/loteria-de-la-biodiversidad-en-lenguas-indigenas-de-mexico?idiom=es"
+      }
+    },
+    "es": {
+      "name": "Lotería",
+      "outcome": "Juego",
+      "tagline": "Un pequeño juego sobre esa persona.",
+      "history": "El gritón anuncia cartas ilustradas, a menudo con versos breves e ingeniosos. Los jugadores marcan las imágenes de sus tablas con semillas o fichas y gritan «¡Lotería!» al completar la meta. Entre ferias y reuniones familiares, esta tradición popular mexicana sigue cambiando con nuevas imágenes y versiones locales.",
+      "make": "La persona, uno de sus gustos, el lugar del encuentro y quien regala forman cuatro imágenes con cuatro pistas. Es nuestra versión simplificada de cuatro casillas para tocar y adivinar, no una tabla tradicional completa.",
+      "region": "Todo México · Ferias y reuniones familiares",
+      "art": {
+        "src": "/mexico/culture-atlas-v3.png",
+        "quadrant": 3
+      },
+      "source": {
+        "label": "INPI · Lotería mexicana",
+        "url": "https://www.gob.mx/inpi/articulos/loteria-de-la-biodiversidad-en-lenguas-indigenas-de-mexico?idiom=es"
+      }
+    },
+    "pt": {
+      "name": "Lotería",
+      "outcome": "Jogo",
+      "tagline": "Um pequeno jogo sobre essa pessoa.",
+      "history": "O gritón anuncia cartas ilustradas, muitas vezes com versos curtos e espirituosos. Os jogadores marcam as imagens de suas cartelas com sementes ou fichas e gritam «¡Lotería!» ao completar o objetivo. Presente em feiras e encontros familiares, essa tradição popular mexicana continua a ganhar novas imagens e versões locais.",
+      "make": "A pessoa, algo de que gosta, o lugar do encontro e quem presenteia viram quatro imagens e quatro pistas. Toque para adivinhar nesta interpretação simplificada de quatro casas, não uma cartela tradicional completa.",
+      "region": "Todo o México · Feiras e encontros familiares",
+      "art": {
+        "src": "/mexico/culture-atlas-v3.png",
+        "quadrant": 3
+      },
+      "source": {
+        "label": "INPI · Lotería mexicana",
+        "url": "https://www.gob.mx/inpi/articulos/loteria-de-la-biodiversidad-en-lenguas-indigenas-de-mexico?idiom=es"
+      }
+    },
+    "hi": {
+      "name": "लोतेरिया",
+      "outcome": "खेल",
+      "tagline": "एक छोटा खेल, उसी व्यक्ति के बारे में।",
+      "history": "ग्रितोन नाम का उद्घोषक चित्र वाले पत्तों की घोषणा करता है, अक्सर मज़ेदार छोटी पंक्तियों के साथ। खिलाड़ी अपने बोर्ड की मिलती तस्वीरों पर बीज या गोटियाँ रखते हैं और लक्ष्य पूरा होने पर «¡Lotería!» कहते हैं। मेलों और परिवारों में लोकप्रिय यह मेक्सिकन परंपरा नए चित्रों और स्थानीय रूपों के साथ बदलती रहती है।",
+      "make": "पाने वाला, उसकी पसंद की एक चीज़, मिलने की जगह और देने वाला—चार चित्र और चार संकेत बनते हैं। छूकर पहचानने वाला यह ऐप का सरल चार-खाना रूप है, पारंपरिक पूरा बोर्ड नहीं।",
+      "region": "पूरे मेक्सिको में · मेले और पारिवारिक मिलन",
+      "art": {
+        "src": "/mexico/culture-atlas-v3.png",
+        "quadrant": 3
+      },
+      "source": {
+        "label": "INPI · Lotería mexicana",
+        "url": "https://www.gob.mx/inpi/articulos/loteria-de-la-biodiversidad-en-lenguas-indigenas-de-mexico?idiom=es"
+      }
+    }
+  },
+  "calavera": {
+    "ja": {
+      "name": "カラベラ・ポートレート",
+      "outcome": "骸骨ポートレート",
+      "tagline": "花と色で、その人らしい骸骨の姿に。",
+      "history": "カラベラは、メキシコの大衆美術に登場する骸骨や頭蓋骨の表現です。風刺的な版画や死者の日の図像にも見られ、ホセ・グアダルーペ・ポサダの版画がよく知られています。",
+      "make": "名前や好きなものから、花を添えた明るい骸骨ポートレートを作ります。写真があれば、目元や髪・眼鏡など見える特徴を、温かく立体感のあるデジタル画像に取り入れます。",
+      "region": "メキシコ · 大衆美術のカラベラ",
+      "art": {
+        "src": "/mexico/calavera-preview.webp"
+      },
+      "source": {
+        "label": "Archivo General de la Nación · Calaveras en México",
+        "url": "https://www.gob.mx/agn/es/articulos/la-resignificacion-de-la-imagen-de-la-calavera-en-mexico?idiom=es"
+      }
+    },
+    "en": {
+      "name": "Calavera portrait",
+      "outcome": "Skeleton portrait",
+      "tagline": "A friendly skeleton, full of flowers and character.",
+      "history": "Calaveras—images of skulls and skeletons—appear in Mexican popular art, including humorous prints and Día de Muertos imagery. José Guadalupe Posada’s prints are well-known examples.",
+      "make": "Create a friendly, flower-adorned skeleton portrait from the name and any supplied interests. An optional photo lends visible features, such as hairstyle or glasses, to a warm, colorful 3D-style digital image.",
+      "region": "Mexico · Calaveras in popular art",
+      "art": {
+        "src": "/mexico/calavera-preview.webp"
+      },
+      "source": {
+        "label": "Archivo General de la Nación · Calaveras en México",
+        "url": "https://www.gob.mx/agn/es/articulos/la-resignificacion-de-la-imagen-de-la-calavera-en-mexico?idiom=es"
+      }
+    },
+    "es": {
+      "name": "Retrato de calavera",
+      "outcome": "Retrato de calavera",
+      "tagline": "Una calavera amable, llena de flores y personalidad visual.",
+      "history": "Las calaveras, representaciones de cráneos y esqueletos, aparecen en el arte popular mexicano, incluidas estampas humorísticas e imágenes del Día de Muertos. Los grabados de José Guadalupe Posada son ejemplos muy conocidos.",
+      "make": "Creamos un retrato de calavera alegre y con flores a partir del nombre y los gustos que se indiquen. Una foto opcional aporta rasgos visibles, como el peinado o las gafas, a una imagen digital cálida y colorida de estilo 3D.",
+      "region": "México · Calaveras en el arte popular",
+      "art": {
+        "src": "/mexico/calavera-preview.webp"
+      },
+      "source": {
+        "label": "Archivo General de la Nación · Calaveras en México",
+        "url": "https://www.gob.mx/agn/es/articulos/la-resignificacion-de-la-imagen-de-la-calavera-en-mexico?idiom=es"
+      }
+    },
+    "pt": {
+      "name": "Retrato de calavera",
+      "outcome": "Retrato de caveira",
+      "tagline": "Uma caveira acolhedora, cheia de flores e cor.",
+      "history": "As calaveras, imagens de crânios e esqueletos, aparecem na arte popular mexicana, incluindo gravuras humorísticas e imagens do Día de Muertos. As gravuras de José Guadalupe Posada são exemplos conhecidos.",
+      "make": "Criamos um retrato de caveira alegre e com flores a partir do nome e dos gostos informados. Uma foto opcional acrescenta traços visíveis, como cabelo ou óculos, a uma imagem digital acolhedora e colorida com aparência 3D.",
+      "region": "México · Calaveras na arte popular",
+      "art": {
+        "src": "/mexico/calavera-preview.webp"
+      },
+      "source": {
+        "label": "Archivo General de la Nación · Calaveras en México",
+        "url": "https://www.gob.mx/agn/es/articulos/la-resignificacion-de-la-imagen-de-la-calavera-en-mexico?idiom=es"
+      }
+    },
+    "hi": {
+      "name": "कालावेरा पोर्ट्रेट",
+      "outcome": "कंकाल का चित्र",
+      "tagline": "फूलों और रंगों से भरा एक मिलनसार कंकाल।",
+      "history": "कालावेरा, यानी खोपड़ी और कंकाल के चित्र, मेक्सिको की लोक कला में दिखाई देते हैं। इनमें हास्यपूर्ण प्रिंट और Día de Muertos की छवियाँ शामिल हैं; होसे ग्वादालूपे पोसादा के प्रिंट प्रसिद्ध उदाहरण हैं।",
+      "make": "नाम और बताई गई पसंद से फूलों वाला एक खुशमिज़ाज कंकाल चित्र बनता है। वैकल्पिक तस्वीर से बाल या चश्मे जैसी दिखने वाली विशेषताएँ, गर्म रंगों और 3D जैसी गहराई वाले डिजिटल चित्र में आती हैं।",
+      "region": "मेक्सिको · लोक कला में कालावेरा",
+      "art": {
+        "src": "/mexico/calavera-preview.webp"
+      },
+      "source": {
+        "label": "Archivo General de la Nación · Calaveras en México",
+        "url": "https://www.gob.mx/agn/es/articulos/la-resignificacion-de-la-imagen-de-la-calavera-en-mexico?idiom=es"
+      }
+    }
+  },
+  "papelpicado": {
+    "ja": {
+      "name": "パペル・ピカド",
+      "outcome": "切り絵",
+      "tagline": "好きなものを、薄紙の透かし模様に。",
+      "history": "パペル・ピカドは、メキシコの紙を切り抜く装飾の工芸です。プエブラ州のSan Salvador Huixcolotlaなどの工房では、パペル・デ・チナと呼ばれる薄紙に模様を作ります。紙を切る方法や、重ねた紙にたがねで透かしを彫る方法があり、結婚式や地域の祝い、祭りを彩ります。",
+      "make": "名前のリズムと、入力した好きなものを透かし模様にしたデジタル切り絵を作ります。贈り主のプロフィールに好みがあれば、小さな模様に取り入れます。",
+      "region": "メキシコ · 薄紙の透かし模様",
+      "art": {
+        "src": "/mexico/papel-picado-preview.svg"
+      },
+      "source": {
+        "label": "Secretaría de Cultura · San Salvador Huixcolotla",
+        "url": "https://sic.cultura.gob.mx/ficha.php?disciplina=&table=casa_artesania&table_id=256"
+      }
+    },
+    "en": {
+      "name": "Papel picado",
+      "outcome": "Cut-paper art",
+      "tagline": "Personal motifs, connected in delicate paper.",
+      "history": "Papel picado is Mexican decorative cut-paper art, associated with craft communities such as San Salvador Huixcolotla in Puebla. Artisans cut or chisel designs into paper, often thin papel de china, including by working through stacked sheets. It decorates weddings, community celebrations and festivals.",
+      "make": "Create a digital cut-paper gift, using the name’s rhythm and any supplied interests as cutout motifs. Interests in the giver’s profile can add small details.",
+      "region": "Mexico · Decorative cut-paper craft",
+      "art": {
+        "src": "/mexico/papel-picado-preview.svg"
+      },
+      "source": {
+        "label": "Secretaría de Cultura · San Salvador Huixcolotla",
+        "url": "https://sic.cultura.gob.mx/ficha.php?disciplina=&table=casa_artesania&table_id=256"
+      }
+    },
+    "es": {
+      "name": "Papel picado",
+      "outcome": "Arte en papel",
+      "tagline": "Tus motivos, entrelazados en papel delicado.",
+      "history": "El papel picado es un arte decorativo mexicano vinculado a comunidades artesanas como San Salvador Huixcolotla, en Puebla. Se recortan o cincelan diseños en papel, a menudo papel de china, trabajando también sobre varias hojas apiladas. Adorna bodas, celebraciones comunitarias y festividades.",
+      "make": "Creamos una imagen digital de papel recortado con el ritmo del nombre y los gustos que se indiquen. Los gustos del perfil de quien regala pueden aportar pequeños detalles.",
+      "region": "México · Arte del papel recortado",
+      "art": {
+        "src": "/mexico/papel-picado-preview.svg"
+      },
+      "source": {
+        "label": "Secretaría de Cultura · San Salvador Huixcolotla",
+        "url": "https://sic.cultura.gob.mx/ficha.php?disciplina=&table=casa_artesania&table_id=256"
+      }
+    },
+    "pt": {
+      "name": "Papel picado",
+      "outcome": "Arte em papel",
+      "tagline": "Motivos pessoais, ligados em papel delicado.",
+      "history": "O papel picado é uma arte decorativa mexicana ligada a comunidades artesãs como San Salvador Huixcolotla, em Puebla. Os desenhos são recortados ou vazados com cinzéis em papel, muitas vezes o fino papel de china, também em folhas empilhadas. Decora casamentos, celebrações comunitárias e festas.",
+      "make": "Criamos uma arte digital de papel recortado com o ritmo do nome e os gostos informados. Os gostos no perfil de quem oferece podem acrescentar pequenos detalhes.",
+      "region": "México · Arte de papel recortado",
+      "art": {
+        "src": "/mexico/papel-picado-preview.svg"
+      },
+      "source": {
+        "label": "Secretaría de Cultura · San Salvador Huixcolotla",
+        "url": "https://sic.cultura.gob.mx/ficha.php?disciplina=&table=casa_artesania&table_id=256"
+      }
+    },
+    "hi": {
+      "name": "पापेल पिकादो",
+      "outcome": "कागज़ की कटाई कला",
+      "tagline": "नाज़ुक कागज़ में जुड़े आपके अपने रूपांकन।",
+      "history": "पापेल पिकादो मेक्सिको की सजावटी कागज़-कटाई कला है। पुएब्ला के San Salvador Huixcolotla जैसे कारीगर समुदाय इससे जुड़े हैं। अक्सर पतले papel de china में डिज़ाइन काटे जाते हैं या छेनी से छिद्र बनाए जाते हैं; कई शीट एक साथ रखकर भी काम होता है। यह शादियों, सामुदायिक समारोहों और उत्सवों को सजाती है।",
+      "make": "नाम की लय और बताई गई पसंद से कटे रूपांकनों वाला डिजिटल कागज़-कटाई उपहार बनता है। देने वाले की प्रोफ़ाइल में पसंद बताई गई हो तो वह छोटे विवरणों में जुड़ सकती है।",
+      "region": "मेक्सिको · सजावटी कागज़-कटाई",
+      "art": {
+        "src": "/mexico/papel-picado-preview.svg"
+      },
+      "source": {
+        "label": "Secretaría de Cultura · San Salvador Huixcolotla",
+        "url": "https://sic.cultura.gob.mx/ficha.php?disciplina=&table=casa_artesania&table_id=256"
+      }
+    }
+  },
+  "calypso": {
+    "ja": {
+      "name": "カリプソ",
+      "outcome": "歌",
+      "tagline": "名前とリズムが、その人だけの歌に。",
+      "history": "トリニダード・トバゴのカリプソ歌手は、日々の出来事を機知に富む歌にし、印象的な呼び名で舞台に立ちます。1970年代にはロード・ショーティがソカを発展させました。スティールパンもカーニバルの打楽器文化から育った、別の歴史を持つ音楽です。",
+      "make": "名前を短いパンの音列へ、好きなものと贈り手の言葉を新しい歌詞と呼び名へ。ソカに着想を得たリズムと歌声のある30秒の一曲にします。文字と音の対応はアプリ独自の創作です。",
+      "region": "トリニダード・トバゴ · カリプソ・テントとパンヤード",
+      "art": {
+        "src": "/trinidad/culture-atlas-v4.png",
+        "quadrant": 0
+      },
+      "source": {
+        "label": "NALIS · Calypso & Soca",
+        "url": "https://www.nalis.gov.tt/resources/tt-content-guide/calypso/"
+      }
+    },
+    "en": {
+      "name": "Calypso",
+      "outcome": "Your song",
+      "tagline": "A name. A rhythm. A song only for them.",
+      "history": "Trinidad and Tobago’s calypsonians turn everyday stories into witty songs, performing under memorable sobriquets. Lord Shorty developed Soca in the 1970s; steelpan grew from Carnival percussion. These related traditions each have their own history.",
+      "make": "Your name becomes a steelpan pitch motif. Your favorite things and the giver inspire original sung lyrics, a new stage name and a Soca-inspired groove: one 30-second gift. The letter-to-note mapping is our invention.",
+      "region": "Trinidad & Tobago · Calypso tents and panyards",
+      "art": {
+        "src": "/trinidad/culture-atlas-v4.png",
+        "quadrant": 0
+      },
+      "source": {
+        "label": "NALIS · Calypso & Soca",
+        "url": "https://www.nalis.gov.tt/resources/tt-content-guide/calypso/"
+      }
+    },
+    "es": {
+      "name": "Calipso",
+      "outcome": "Tu canción",
+      "tagline": "Un nombre, un ritmo y una canción única.",
+      "history": "Los calypsonians de Trinidad y Tobago convierten lo cotidiano en canciones ingeniosas y adoptan sobrenombres artísticos. Lord Shorty desarrolló la soca en los años setenta; el steelpan surgió de la percusión de Carnaval. Son tradiciones relacionadas, con historias distintas.",
+      "make": "El nombre inspira notas de steelpan. Sus gustos y quien regala dan forma a letra cantada original, un sobrenombre y un ritmo de soca: 30 segundos. La relación entre letras y notas es nuestra creación.",
+      "region": "Trinidad y Tobago · Calypso tents y panyards",
+      "art": {
+        "src": "/trinidad/culture-atlas-v4.png",
+        "quadrant": 0
+      },
+      "source": {
+        "label": "NALIS · Calypso & Soca",
+        "url": "https://www.nalis.gov.tt/resources/tt-content-guide/calypso/"
+      }
+    },
+    "pt": {
+      "name": "Calipso",
+      "outcome": "Sua canção",
+      "tagline": "Um nome, um ritmo e uma canção só sua.",
+      "history": "Em Trinidad e Tobago, os calypsonians transformam o cotidiano em canções espirituosas e adotam nomes artísticos. Lord Shorty desenvolveu a soca nos anos 1970; o steelpan nasceu da percussão do Carnaval. São tradições próximas, com histórias próprias.",
+      "make": "O nome vira notas de steelpan. Gostos e quem presenteia inspiram letra cantada original, nome artístico e ritmo de soca: 30 segundos. A relação entre letras e notas é uma criação do aplicativo.",
+      "region": "Trinidad e Tobago · Calypso tents e panyards",
+      "art": {
+        "src": "/trinidad/culture-atlas-v4.png",
+        "quadrant": 0
+      },
+      "source": {
+        "label": "NALIS · Calypso & Soca",
+        "url": "https://www.nalis.gov.tt/resources/tt-content-guide/calypso/"
+      }
+    },
+    "hi": {
+      "name": "कैलिप्सो",
+      "outcome": "आपका गीत",
+      "tagline": "एक नाम, एक लय और आपका अपना गीत।",
+      "history": "त्रिनिदाद और टोबैगो के कैलिप्सो गायक रोज़मर्रा की कहानियों को चतुर गीतों में बदलते हैं और मंच के नाम अपनाते हैं। लॉर्ड शॉर्टी ने 1970 के दशक में सोका विकसित किया। स्टीलपैन कार्निवल की ताल-परंपरा से निकला; इनके अपने इतिहास हैं।",
+      "make": "नाम से स्टीलपैन की धुन, पसंद और देने वाले से मौलिक गाए हुए बोल, मंच-नाम और सोका की ताल: 30 सेकंड का उपहार। अक्षरों से सुर का संबंध ऐप की रचना है।",
+      "region": "त्रिनिदाद और टोबैगो · कैलिप्सो टेंट और पैनयार्ड",
+      "art": {
+        "src": "/trinidad/culture-atlas-v4.png",
+        "quadrant": 0
+      },
+      "source": {
+        "label": "NALIS · Calypso & Soca",
+        "url": "https://www.nalis.gov.tt/resources/tt-content-guide/calypso/"
+      }
+    }
+  },
+  "steelpan": {
+    "ja": {
+      "name": "スティールパン",
+      "outcome": "楽器",
+      "tagline": "名前が、触れて鳴らせるメロディに。",
+      "history": "トリニダード・トバゴで生まれた旋律打楽器。金属面のそれぞれの区画を調律して、異なる音を奏でます。練習場「パンヤード」で人々が集い、競演「パノラマ」を通して世界へ広まりました。",
+      "make": "名前を10秒の旋律にし、贈り手の短い返歌を添えます。8つの音面をタップし、文字と音の対応を見ながら遊び、WAVで保存できます。音色と簡略化した配置はアプリ独自のデジタル表現です。",
+      "region": "トリニダード・トバゴ · パンヤードとパノラマ",
+      "art": {
+        "src": "/trinidad/culture-atlas-v4.png",
+        "quadrant": 1
+      },
+      "source": {
+        "label": "Visit Trinidad · Steelpan",
+        "url": "https://visittrinidad.tt/things-to-do/sites-attractions/steelpan/"
+      }
+    },
+    "en": {
+      "name": "Steelpan",
+      "outcome": "Your instrument",
+      "tagline": "Your name becomes a melody you can touch.",
+      "history": "Born in Trinidad and Tobago, steelpan turns carefully tuned areas of metal into different musical notes. Panyards bring players together; the Panorama competition carries this communal instrument onto a world stage.",
+      "make": "Your name creates a personal 10-second melody, with a short answer from the giver. Tap the eight note areas, watch the letters light up and save your tune as a WAV ringtone. The simplified layout and synthesized sound are our digital interpretation.",
+      "region": "Trinidad & Tobago · Panyards and Panorama",
+      "art": {
+        "src": "/trinidad/culture-atlas-v4.png",
+        "quadrant": 1
+      },
+      "source": {
+        "label": "Visit Trinidad · Steelpan",
+        "url": "https://visittrinidad.tt/things-to-do/sites-attractions/steelpan/"
+      }
+    },
+    "es": {
+      "name": "Steelpan",
+      "outcome": "Tu instrumento",
+      "tagline": "Tu nombre, una melodía que puedes tocar.",
+      "history": "Nacido en Trinidad y Tobago, el steelpan produce notas distintas en zonas afinadas de metal. Los panyards reúnen a sus músicos; el concurso Panorama lleva este instrumento comunitario al escenario mundial.",
+      "make": "El nombre crea una melodía de 10 segundos, con una breve respuesta de quien regala. Toca sus ocho notas, sigue las letras y guarda el tono en WAV. La disposición y el sonido sintetizado son nuestra interpretación digital.",
+      "region": "Trinidad y Tobago · Panyards y Panorama",
+      "art": {
+        "src": "/trinidad/culture-atlas-v4.png",
+        "quadrant": 1
+      },
+      "source": {
+        "label": "Visit Trinidad · Steelpan",
+        "url": "https://visittrinidad.tt/things-to-do/sites-attractions/steelpan/"
+      }
+    },
+    "pt": {
+      "name": "Steelpan",
+      "outcome": "Seu instrumento",
+      "tagline": "Seu nome, uma melodia que pode tocar.",
+      "history": "Nascido em Trinidad e Tobago, o steelpan produz notas diferentes em áreas afinadas do metal. Os panyards reúnem seus músicos; o concurso Panorama leva esse instrumento comunitário aos palcos mundiais.",
+      "make": "O nome cria uma melodia de 10 segundos, com uma breve resposta de quem presenteia. Toque oito notas, acompanhe as letras e salve em WAV. A disposição e o som sintetizado são nossa interpretação digital.",
+      "region": "Trinidad e Tobago · Panyards e Panorama",
+      "art": {
+        "src": "/trinidad/culture-atlas-v4.png",
+        "quadrant": 1
+      },
+      "source": {
+        "label": "Visit Trinidad · Steelpan",
+        "url": "https://visittrinidad.tt/things-to-do/sites-attractions/steelpan/"
+      }
+    },
+    "hi": {
+      "name": "स्टीलपैन",
+      "outcome": "आपका वाद्य",
+      "tagline": "आपका नाम, एक धुन जिसे छूकर बजाएँ।",
+      "history": "त्रिनिदाद और टोबैगो में जन्मे स्टीलपैन की धातु के अलग-अलग हिस्से सुरों के लिए ट्यून किए जाते हैं। पैनयार्ड में वादक एकत्र होते हैं और पैनोरामा प्रतियोगिता इस सामुदायिक वाद्य को विश्व मंच पर ले जाती है।",
+      "make": "नाम से 10 सेकंड की धुन बनती है, जिसमें देने वाले का छोटा जवाब जुड़ता है। आठ सुर छुएँ, अक्षरों को चमकते देखें और WAV सहेजें। सरल विन्यास और संश्लेषित ध्वनि ऐप की डिजिटल व्याख्या हैं।",
+      "region": "त्रिनिदाद और टोबैगो · पैनयार्ड और पैनोरामा",
+      "art": {
+        "src": "/trinidad/culture-atlas-v4.png",
+        "quadrant": 1
+      },
+      "source": {
+        "label": "Visit Trinidad · Steelpan",
+        "url": "https://visittrinidad.tt/things-to-do/sites-attractions/steelpan/"
+      }
+    }
+  },
+  "moko": {
+    "ja": {
+      "name": "カーニバル",
+      "outcome": "マス",
+      "tagline": "あの人だけの、空高いキャラクター。",
+      "history": "トリニダード・トバゴのカーニバルは、「マス」と呼ぶ仮装と演技で街を舞台に変えます。代表的なモコ・ジャンビーは西アフリカにルーツを持ち、飾った竹馬の上で踊る、遠くの危険を見守る存在です。",
+      "make": "写真と好きなものから、贈り手の小さなモチーフも入ったモコ・ジャンビーの一枚へ。壁紙として持ち歩き、画面で揺らせます。生きた仮装文化に着想を得た作品で、護符や実際の衣装ではありません。",
+      "region": "トリニダード · カーニバルとモコ・ジャンビー",
+      "art": {
+        "src": "/trinidad/culture-atlas-v4.png",
+        "quadrant": 2
+      },
+      "source": {
+        "label": "National Carnival Commission · Moko Jumbie",
+        "url": "https://ncctt.org/traditional-mas-characters-moko-jumbie/"
+      }
+    },
+    "en": {
+      "name": "Carnival",
+      "outcome": "Your mas",
+      "tagline": "A towering character, made just for them.",
+      "history": "Trinidad and Tobago’s Carnival transforms streets into performance through mas—masquerade. Moko Jumbie, one of its best-known traditional characters, has West African roots and dances on decorated stilts, traditionally watching for danger from above.",
+      "make": "Your photo and interests shape a personal Moko Jumbie print, with a small giver motif. Keep it as a wallpaper and make the figure sway. This is contemporary digital art inspired by living mas, not a costume or a promise of protection.",
+      "region": "Trinidad · Carnival and Moko Jumbie",
+      "art": {
+        "src": "/trinidad/culture-atlas-v4.png",
+        "quadrant": 2
+      },
+      "source": {
+        "label": "National Carnival Commission · Moko Jumbie",
+        "url": "https://ncctt.org/traditional-mas-characters-moko-jumbie/"
+      }
+    },
+    "es": {
+      "name": "Carnaval",
+      "outcome": "Tu mas",
+      "tagline": "Un personaje que se eleva sobre la fiesta.",
+      "history": "El Carnaval de Trinidad y Tobago convierte la calle en escenario mediante el mas, la mascarada. El Moko Jumbie, uno de sus personajes tradicionales más conocidos, tiene raíces africanas y baila sobre zancos decorados, vigilando desde arriba.",
+      "make": "La foto y sus gustos inspiran un Moko Jumbie personal, con un motivo de quien regala. Guarda la imagen como fondo y hazla balancearse. Es arte digital inspirado en el mas, no un traje ni una promesa de protección.",
+      "region": "Trinidad · Carnaval y Moko Jumbie",
+      "art": {
+        "src": "/trinidad/culture-atlas-v4.png",
+        "quadrant": 2
+      },
+      "source": {
+        "label": "National Carnival Commission · Moko Jumbie",
+        "url": "https://ncctt.org/traditional-mas-characters-moko-jumbie/"
+      }
+    },
+    "pt": {
+      "name": "Carnaval",
+      "outcome": "Seu mas",
+      "tagline": "Um personagem que se ergue sobre a festa.",
+      "history": "O Carnaval de Trinidad e Tobago transforma as ruas em palco por meio do mas, a mascarada. O Moko Jumbie, um de seus personagens mais conhecidos, tem raízes africanas e dança em pernas de pau decoradas, observando do alto.",
+      "make": "Foto e gostos inspiram um Moko Jumbie pessoal, com um motivo de quem presenteia. Guarde como papel de parede e faça a figura balançar. É arte digital inspirada no mas, não uma fantasia ou promessa de proteção.",
+      "region": "Trinidad · Carnaval e Moko Jumbie",
+      "art": {
+        "src": "/trinidad/culture-atlas-v4.png",
+        "quadrant": 2
+      },
+      "source": {
+        "label": "National Carnival Commission · Moko Jumbie",
+        "url": "https://ncctt.org/traditional-mas-characters-moko-jumbie/"
+      }
+    },
+    "hi": {
+      "name": "कार्निवल",
+      "outcome": "आपका मास",
+      "tagline": "उत्सव से ऊपर उठता आपका अपना पात्र।",
+      "history": "त्रिनिदाद और टोबैगो का कार्निवल मास, यानी वेश और अभिनय, से सड़कों को मंच बनाता है। इसके प्रसिद्ध पारंपरिक पात्र मोको जम्बी की अफ्रीकी जड़ें हैं; वह सजावटी टेकों पर नाचते हुए ऊपर से देखता है।",
+      "make": "तस्वीर और पसंद से निजी मोको जम्बी चित्र बनता है, जिसमें देने वाले का छोटा प्रतीक जुड़ता है। वॉलपेपर रखें और पात्र को झुलाएँ। यह मास से प्रेरित डिजिटल कला है, पोशाक या सुरक्षा का वादा नहीं।",
+      "region": "त्रिनिदाद · कार्निवल और मोको जम्बी",
+      "art": {
+        "src": "/trinidad/culture-atlas-v4.png",
+        "quadrant": 2
+      },
+      "source": {
+        "label": "National Carnival Commission · Moko Jumbie",
+        "url": "https://ncctt.org/traditional-mas-characters-moko-jumbie/"
+      }
+    }
+  },
+  "robber": {
+    "ja": {
+      "name": "ロバー・トーク",
+      "outcome": "口上",
+      "tagline": "あの人の魅力を、大きな言葉と声に。",
+      "history": "トリニダードのカーニバルでは、ミッドナイト・ロバーが大言壮語の「ロバー・トーク」で自分の人物像を語ります。NALISはこの話芸をアフリカの語り部グリオの伝統につなげ、マントにも演者の呼び名が描かれると紹介しています。",
+      "make": "相手の名前と好きなもの、贈り手の好みと出会いから、独自の呼び名と短い一人称の口上を創作。AIの朗読と光る文章を楽しみ、音声と本人のポスターを残せます。伝承の口上や実在の演者をまねない、親しみやすい新作です。",
+      "region": "トリニダード · ミッドナイト・ロバーの話芸",
+      "art": {
+        "src": "/trinidad/culture-atlas-v4.png",
+        "quadrant": 3
+      },
+      "source": {
+        "label": "NALIS · Midnight Robber & Robber Talk",
+        "url": "https://www.nalis.gov.tt/resources/tt-content-guide/carnival/"
+      }
+    },
+    "en": {
+      "name": "Robber Talk",
+      "outcome": "Your boast",
+      "tagline": "Their everyday brilliance. A larger-than-life voice.",
+      "history": "In Trinidad Carnival, Midnight Robber performers create a persona through extravagant, boastful Robber Talk, not just a costume. NALIS traces this verbal tradition to African griot storytelling; the performer’s sobriquet also appears on the flowing cape.",
+      "make": "Their name and interests, your interests and the encounter become an original stage name and a short first-person spoken boast. Hear the AI performance, follow the highlighted text and keep the voice and personal poster. This friendly new fiction does not copy a traditional monologue or imitate a real performer.",
+      "region": "Trinidad · Midnight Robber and the art of speaking mas",
+      "art": {
+        "src": "/trinidad/culture-atlas-v4.png",
+        "quadrant": 3
+      },
+      "source": {
+        "label": "NALIS · Midnight Robber & Robber Talk",
+        "url": "https://www.nalis.gov.tt/resources/tt-content-guide/carnival/"
+      }
+    },
+    "es": {
+      "name": "Robber Talk",
+      "outcome": "Tu pregón",
+      "tagline": "Su talento cotidiano, con una voz grandiosa.",
+      "history": "En el Carnaval de Trinidad, el Midnight Robber crea su personaje con discursos de grandes alardes, llamados Robber Talk. NALIS vincula esta tradición oral con los griots africanos; el sobrenombre del intérprete también adorna su capa.",
+      "make": "Su nombre y gustos, los tuyos y el encuentro inspiran un nombre escénico y una breve bravata original en primera persona. Escucha la voz de IA, sigue el texto iluminado y guarda el audio y el cartel personal. Es ficción amable, sin copiar discursos ni imitar intérpretes.",
+      "region": "Trinidad · Midnight Robber y el arte oral del mas",
+      "art": {
+        "src": "/trinidad/culture-atlas-v4.png",
+        "quadrant": 3
+      },
+      "source": {
+        "label": "NALIS · Midnight Robber & Robber Talk",
+        "url": "https://www.nalis.gov.tt/resources/tt-content-guide/carnival/"
+      }
+    },
+    "pt": {
+      "name": "Robber Talk",
+      "outcome": "Sua bravata",
+      "tagline": "Seu brilho cotidiano, numa voz grandiosa.",
+      "history": "No Carnaval de Trinidad, o Midnight Robber cria sua figura com discursos de grandes bravatas, chamados Robber Talk. A NALIS liga essa tradição oral aos griots africanos; o nome artístico do intérprete também aparece na capa.",
+      "make": "Nome e gostos da pessoa, seus gostos e o encontro inspiram um nome artístico e uma breve bravata original em primeira pessoa. Ouça a voz de IA, acompanhe o texto destacado e guarde áudio e cartaz pessoal. É ficção amigável, sem copiar discursos ou imitar intérpretes.",
+      "region": "Trinidad · Midnight Robber e a arte oral do mas",
+      "art": {
+        "src": "/trinidad/culture-atlas-v4.png",
+        "quadrant": 3
+      },
+      "source": {
+        "label": "NALIS · Midnight Robber & Robber Talk",
+        "url": "https://www.nalis.gov.tt/resources/tt-content-guide/carnival/"
+      }
+    },
+    "hi": {
+      "name": "रॉबर टॉक",
+      "outcome": "आपकी वाणी",
+      "tagline": "उनकी रोज़मर्रा की खूबियाँ, एक शानदार आवाज़ में।",
+      "history": "त्रिनिदाद के कार्निवल में मिडनाइट रॉबर बड़े-बड़े दावों वाले भाषण, रॉबर टॉक, से अपना पात्र बनाता है। NALIS इसे अफ्रीकी ग्रियो कथाकारों की परंपरा से जोड़ता है; कलाकार का मंच-नाम चोगे पर भी लिखा जाता है।",
+      "make": "उनके नाम व पसंद, आपकी पसंद और मुलाकात से नया मंच-नाम और प्रथम पुरुष में छोटा मौलिक डींग-भाषण बनता है। AI की आवाज़ सुनें, उभरते पाठ का अनुसरण करें और निजी चित्र व ऑडियो सहेजें। यह नई मित्रतापूर्ण कल्पना है, किसी पारंपरिक भाषण या असली कलाकार की नकल नहीं।",
+      "region": "त्रिनिदाद · मिडनाइट रॉबर और मास की वाचिक कला",
+      "art": {
+        "src": "/trinidad/culture-atlas-v4.png",
+        "quadrant": 3
+      },
+      "source": {
+        "label": "NALIS · Midnight Robber & Robber Talk",
+        "url": "https://www.nalis.gov.tt/resources/tt-content-guide/carnival/"
+      }
+    }
+  },
+  "kanji": {
+    "ja": {
+      "name": "漢字",
+      "outcome": "名前",
+      "tagline": "名前の響き → 意味のある漢字の書",
+      "history": "漢字は中国で生まれ、日本語でも使われる文字です。一字ずつに意味があり、書では筆と墨の表情を楽しみます。",
+      "make": "名前の響きをもとに、意味を添えた創作の漢字名と書をつくれます。",
+      "region": "Japan",
+      "art": {
+        "src": "/japan-culture-illustrations/kanji-v5.webp"
+      }
+    },
+    "en": {
+      "name": "Kanji",
+      "outcome": "Name",
+      "tagline": "Name → meaningful kanji calligraphy",
+      "history": "Kanji are characters that originated in China and are also used in Japanese. Each carries meaning; calligraphy gives them expression with brush and ink.",
+      "make": "Create an artistic kanji name inspired by the sound of a name, with calligraphy and an explanation of its meaning.",
+      "region": "Japan",
+      "art": {
+        "src": "/japan-culture-illustrations/kanji-v5.webp"
+      }
+    },
+    "es": {
+      "name": "Kanji",
+      "outcome": "Nombre",
+      "tagline": "Nombre → kanji con significado",
+      "history": "Los kanji son caracteres nacidos en China que también se usan en japonés. Cada uno tiene significado; la caligrafía les da expresión con pincel y tinta.",
+      "make": "Crea un nombre artístico en kanji inspirado en el sonido de un nombre, con caligrafía y una explicación de su significado.",
+      "region": "Japan",
+      "art": {
+        "src": "/japan-culture-illustrations/kanji-v5.webp"
+      }
+    },
+    "pt": {
+      "name": "Kanji",
+      "outcome": "Nome",
+      "tagline": "Nome → kanji com significado",
+      "history": "Kanji são caracteres que surgiram na China e também são usados em japonês. Cada um tem significado; a caligrafia lhes dá expressão com pincel e tinta.",
+      "make": "Crie um nome artístico em kanji inspirado no som de um nome, com caligrafia e uma explicação do significado.",
+      "region": "Japan",
+      "art": {
+        "src": "/japan-culture-illustrations/kanji-v5.webp"
+      }
+    },
+    "hi": {
+      "name": "कांजी",
+      "outcome": "नाम",
+      "tagline": "नाम → अर्थपूर्ण कांजी सुलेख",
+      "history": "कांजी का जन्म चीन में हुआ और इन अक्षरों का इस्तेमाल जापानी में भी होता है। हर अक्षर का अर्थ होता है; सुलेख में ब्रश और स्याही उसे अभिव्यक्ति देते हैं।",
+      "make": "नाम की ध्वनि से प्रेरित एक कलात्मक कांजी नाम बनाएँ, साथ में सुलेख और उसके अर्थ की व्याख्या पाएँ।",
+      "region": "Japan",
+      "art": {
+        "src": "/japan-culture-illustrations/kanji-v5.webp"
+      }
+    }
+  },
+  "kamon": {
+    "ja": {
+      "name": "家紋",
+      "outcome": "印",
+      "tagline": "好きなもの → 伝統をもとにした紋",
+      "history": "家や一族のしるしとして使われてきた、日本の紋章です。植物や道具などを簡潔な図形で表します。",
+      "make": "好きなものをもとに、家紋に着想を得た紋をつくれます。家系を示すものではありません。",
+      "region": "Japan",
+      "art": {
+        "src": "/japan-culture-illustrations/kamon-v3.webp"
+      }
+    },
+    "en": {
+      "name": "Kamon",
+      "outcome": "Emblem",
+      "tagline": "Likes → a personal traditional crest",
+      "history": "Kamon are Japanese family emblems. They turn plants, objects and other motifs into simple, distinctive shapes.",
+      "make": "Create a personal emblem inspired by kamon, using someone’s likes. It does not represent their ancestry.",
+      "region": "Japan",
+      "art": {
+        "src": "/japan-culture-illustrations/kamon-v3.webp"
+      }
+    },
+    "es": {
+      "name": "Kamon",
+      "outcome": "Emblema",
+      "tagline": "Gustos → un emblema tradicional personal",
+      "history": "Los kamon son emblemas familiares japoneses. Representan plantas, objetos y otros motivos mediante formas sencillas y distintivas.",
+      "make": "Crea un emblema personal inspirado en los kamon a partir de los gustos de alguien. No representa su linaje familiar.",
+      "region": "Japan",
+      "art": {
+        "src": "/japan-culture-illustrations/kamon-v3.webp"
+      }
+    },
+    "pt": {
+      "name": "Kamon",
+      "outcome": "Emblema",
+      "tagline": "Gostos → um emblema tradicional pessoal",
+      "history": "Kamon são emblemas de famílias japonesas. Representam plantas, objetos e outros motivos com formas simples e marcantes.",
+      "make": "Crie um emblema pessoal inspirado nos kamon, a partir dos gostos de alguém. Ele não representa a ascendência familiar da pessoa.",
+      "region": "Japan",
+      "art": {
+        "src": "/japan-culture-illustrations/kamon-v3.webp"
+      }
+    },
+    "hi": {
+      "name": "कामोन",
+      "outcome": "चिह्न",
+      "tagline": "पसंद → निजी पारंपरिक चिह्न",
+      "history": "कामोन जापानी परिवारों के प्रतीक हैं। इनमें पौधों, वस्तुओं और दूसरे रूपांकनों को सरल, विशिष्ट आकृतियों में दिखाया जाता है।",
+      "make": "किसी की पसंद से कामोन से प्रेरित निजी प्रतीक बनाएँ। यह उनके पारिवारिक वंश को नहीं दर्शाता।",
+      "region": "Japan",
+      "art": {
+        "src": "/japan-culture-illustrations/kamon-v3.webp"
+      }
+    }
+  },
+  "kimono": {
+    "ja": {
+      "name": "着物の模様",
+      "outcome": "模様",
+      "tagline": "好きなもの → 文様・色・リズム",
+      "history": "着物を彩る模様には、花・鳥・波など、自然や季節が表されています。",
+      "make": "好きなものに合わせて、伝統の文様をもとにした模様をつくれます。着物そのものではなく、模様を贈ります。",
+      "region": "Japan",
+      "art": {
+        "src": "/japan-culture-illustrations/kimono-v4.webp"
+      }
+    },
+    "en": {
+      "name": "Kimono pattern",
+      "outcome": "Pattern",
+      "tagline": "Likes → motif, colors and rhythm",
+      "history": "Kimono patterns often depict nature and the seasons, with motifs such as flowers, birds and waves.",
+      "make": "Create a pattern inspired by traditional designs and someone’s likes. The gift is the pattern itself, rather than a garment.",
+      "region": "Japan",
+      "art": {
+        "src": "/japan-culture-illustrations/kimono-v4.webp"
+      }
+    },
+    "es": {
+      "name": "Estampado de kimono",
+      "outcome": "Estampado",
+      "tagline": "Gustos → motivo, colores y ritmo",
+      "history": "Los estampados de kimono suelen representar la naturaleza y las estaciones, con flores, aves y olas, entre otros motivos.",
+      "make": "Crea un estampado inspirado en diseños tradicionales y en los gustos de alguien. El regalo es el estampado, no una prenda.",
+      "region": "Japan",
+      "art": {
+        "src": "/japan-culture-illustrations/kimono-v4.webp"
+      }
+    },
+    "pt": {
+      "name": "Estampa de quimono",
+      "outcome": "Estampa",
+      "tagline": "Gostos → motivo, cores e ritmo",
+      "history": "As estampas de quimono costumam representar a natureza e as estações, com flores, pássaros e ondas, entre outros motivos.",
+      "make": "Crie uma estampa inspirada em desenhos tradicionais e nos gostos de alguém. O presente é a estampa, não uma peça de roupa.",
+      "region": "Japan",
+      "art": {
+        "src": "/japan-culture-illustrations/kimono-v4.webp"
+      }
+    },
+    "hi": {
+      "name": "किमोनो का पैटर्न",
+      "outcome": "पैटर्न",
+      "tagline": "पसंद → रूपांकन, रंग और लय",
+      "history": "किमोनो के पैटर्न में अक्सर फूलों, पक्षियों और लहरों जैसे रूपांकनों से प्रकृति और ऋतुओं को दिखाया जाता है।",
+      "make": "किसी की पसंद के अनुसार पारंपरिक डिज़ाइन से प्रेरित पैटर्न बनाएँ। उपहार पैटर्न है, पोशाक नहीं।",
+      "region": "Japan",
+      "art": {
+        "src": "/japan-culture-illustrations/kimono-v4.webp"
+      }
+    }
+  },
+  "ukiyoe": {
+    "ja": {
+      "name": "浮世絵",
+      "outcome": "絵画",
+      "tagline": "写真 ＋ 好きなもの → 浮世絵の一場面",
+      "history": "江戸時代に広まった絵画で、木版画でも親しまれました。人々の暮らしや名所などが描かれています。",
+      "make": "好きなものを取り入れた、浮世絵風の新しい一場面をつくれます。写真も参考にできます。",
+      "region": "Japan",
+      "art": {
+        "src": "/japan-culture-illustrations/ukiyoe-v3.webp"
+      }
+    },
+    "en": {
+      "name": "Ukiyo-e",
+      "outcome": "Painting",
+      "tagline": "Photo + likes → a woodblock scene",
+      "history": "Ukiyo-e flourished in the Edo period, including as woodblock prints. Its pictures show everyday life, famous places and more.",
+      "make": "Create a new ukiyo-e-inspired scene based on someone’s likes. An optional photo can guide their likeness.",
+      "region": "Japan",
+      "art": {
+        "src": "/japan-culture-illustrations/ukiyoe-v3.webp"
+      }
+    },
+    "es": {
+      "name": "Ukiyo-e",
+      "outcome": "Pintura",
+      "tagline": "Foto + gustos → una escena grabada",
+      "history": "El ukiyo-e floreció en el periodo Edo, también como grabado en madera. Sus imágenes muestran la vida cotidiana, lugares famosos y otros temas.",
+      "make": "Crea una escena nueva de inspiración ukiyo-e a partir de los gustos de alguien. Una foto opcional puede servir como referencia para su parecido.",
+      "region": "Japan",
+      "art": {
+        "src": "/japan-culture-illustrations/ukiyoe-v3.webp"
+      }
+    },
+    "pt": {
+      "name": "Ukiyo-e",
+      "outcome": "Pintura",
+      "tagline": "Foto + gostos → uma cena em gravura",
+      "history": "O ukiyo-e floresceu no período Edo, inclusive em gravuras em madeira. Suas imagens retratam o cotidiano, lugares famosos e outros temas.",
+      "make": "Crie uma nova cena inspirada no ukiyo-e a partir dos gostos de alguém. Uma foto opcional pode servir de referência para a aparência da pessoa.",
+      "region": "Japan",
+      "art": {
+        "src": "/japan-culture-illustrations/ukiyoe-v3.webp"
+      }
+    },
+    "hi": {
+      "name": "उकियो-ए",
+      "outcome": "चित्र",
+      "tagline": "फोटो + पसंद → काष्ठछाप दृश्य",
+      "history": "उकियो-ए एदो काल में लोकप्रिय हुई चित्रकला है, जिसमें काष्ठछाप भी शामिल है। इसमें रोज़मर्रा का जीवन, प्रसिद्ध जगहें और दूसरे विषय दिखाए जाते हैं।",
+      "make": "किसी की पसंद से उकियो-ए से प्रेरित एक नया दृश्य बनाएँ। वैकल्पिक फोटो से चेहरे की समानता का संदर्भ लिया जा सकता है।",
+      "region": "Japan",
+      "art": {
+        "src": "/japan-culture-illustrations/ukiyoe-v3.webp"
+      }
+    }
+  },
+  "daruma": {
+    "ja": {
+      "name": "達磨",
+      "outcome": "願い",
+      "tagline": "写真 ＋ 願い → 面影のある達磨",
+      "history": "願いを込めて片目を入れ、かなったらもう片方を入れる縁起物です。習わしは地域や寺院で異なります。",
+      "make": "願いを込めた達磨をつくれます。写真は任意で、願いがかなったら画面でもう片方の瞳を入れられます。",
+      "region": "Japan",
+      "art": {
+        "src": "/japan-culture-illustrations/daruma-v3.webp"
+      }
+    },
+    "en": {
+      "name": "Daruma",
+      "outcome": "Wish",
+      "tagline": "Photo + wish → your own daruma",
+      "history": "Daruma are good-luck figures: one pupil is filled in with a wish, and the other when it comes true. Customs vary by region and temple.",
+      "make": "Create a daruma with a wish and an optional photo. Add its second pupil on screen when the wish comes true.",
+      "region": "Japan",
+      "art": {
+        "src": "/japan-culture-illustrations/daruma-v3.webp"
+      }
+    },
+    "es": {
+      "name": "Daruma",
+      "outcome": "Deseo",
+      "tagline": "Foto + deseo → un daruma personal",
+      "history": "Los daruma son figuras de buena suerte: se pinta una pupila al pedir un deseo y la otra cuando se cumple. La costumbre varía según la región y el templo.",
+      "make": "Crea un daruma con un deseo y una foto opcional. Añade la segunda pupila en la pantalla cuando el deseo se cumpla.",
+      "region": "Japan",
+      "art": {
+        "src": "/japan-culture-illustrations/daruma-v3.webp"
+      }
+    },
+    "pt": {
+      "name": "Daruma",
+      "outcome": "Desejo",
+      "tagline": "Foto + desejo → um daruma pessoal",
+      "history": "Daruma são figuras de boa sorte: pinta-se uma pupila ao fazer um pedido e a outra quando ele se realiza. O costume varia conforme a região e o templo.",
+      "make": "Crie um daruma com um desejo e uma foto opcional. Acrescente a segunda pupila na tela quando o desejo se realizar.",
+      "region": "Japan",
+      "art": {
+        "src": "/japan-culture-illustrations/daruma-v3.webp"
+      }
+    },
+    "hi": {
+      "name": "दारुमा",
+      "outcome": "कामना",
+      "tagline": "फोटो + कामना → आपका दारुमा",
+      "history": "दारुमा शुभकामना की आकृतियाँ हैं: एक पुतली इच्छा करते समय और दूसरी इच्छा पूरी होने पर भरी जाती है। यह रिवाज क्षेत्र और मंदिर के अनुसार बदलता है।",
+      "make": "अपनी कामना और वैकल्पिक फोटो से दारुमा बनाएँ। कामना पूरी होने पर स्क्रीन पर दूसरी पुतली जोड़ें।",
+      "region": "Japan",
+      "art": {
+        "src": "/japan-culture-illustrations/daruma-v3.webp"
+      }
+    }
+  },
+  "creature": {
+    "ja": {
+      "name": "生き物カード",
+      "outcome": "相棒",
+      "tagline": "写真 ＋ 好きなもの → 生き物カード",
+      "history": "日本の現代のキャラクターやカード文化に着想を得ています。昔からある伝統工芸ではなく、空想の相棒を楽しむカードです。",
+      "make": "好きなものや任意の写真をもとに、オリジナルの生き物カードをつくれます。",
+      "region": "Japan",
+      "art": {
+        "src": "/japan-culture-illustrations/creature-v4.webp"
+      }
+    },
+    "en": {
+      "name": "Creature card",
+      "outcome": "Companion",
+      "tagline": "Photo + likes → an original companion",
+      "history": "Inspired by Japan’s modern character and card culture, these cards celebrate imaginary companions. They are contemporary creations, rather than a historic craft.",
+      "make": "Create an original creature card inspired by someone’s likes and an optional photo.",
+      "region": "Japan",
+      "art": {
+        "src": "/japan-culture-illustrations/creature-v4.webp"
+      }
+    },
+    "es": {
+      "name": "Carta de criatura",
+      "outcome": "Compañero",
+      "tagline": "Foto + gustos → un compañero original",
+      "history": "Estas cartas se inspiran en la cultura japonesa contemporánea de personajes y cartas coleccionables. Son creaciones actuales de compañeros imaginarios, no una artesanía histórica.",
+      "make": "Crea una carta de criatura original a partir de los gustos de alguien y una foto opcional.",
+      "region": "Japan",
+      "art": {
+        "src": "/japan-culture-illustrations/creature-v4.webp"
+      }
+    },
+    "pt": {
+      "name": "Carta de criatura",
+      "outcome": "Companheiro",
+      "tagline": "Foto + gostos → um companheiro original",
+      "history": "Estes cards se inspiram na cultura japonesa contemporânea de personagens e cards colecionáveis. São criações atuais de companheiros imaginários, não um artesanato histórico.",
+      "make": "Crie um card de criatura original a partir dos gostos de alguém e de uma foto opcional.",
+      "region": "Japan",
+      "art": {
+        "src": "/japan-culture-illustrations/creature-v4.webp"
+      }
+    },
+    "hi": {
+      "name": "जीव का कार्ड",
+      "outcome": "साथी",
+      "tagline": "फोटो + पसंद → एक अनोखा साथी",
+      "history": "ये कार्ड जापान की आधुनिक पात्रों और कार्ड संग्रह की संस्कृति से प्रेरित हैं। ये काल्पनिक साथियों की नई रचनाएँ हैं, कोई ऐतिहासिक शिल्प नहीं।",
+      "make": "किसी की पसंद और वैकल्पिक फोटो से एक मौलिक जीव का कार्ड बनाएँ।",
+      "region": "Japan",
+      "art": {
+        "src": "/japan-culture-illustrations/creature-v4.webp"
+      }
+    }
+  }
+}

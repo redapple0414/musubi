@@ -1,0 +1,725 @@
+[
+  {
+    "name": "Agnew",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Anstruther",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Arthur",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Bannerman",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Barclay",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Borthwick",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Boyle",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Brodie",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Broun",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Bruce",
+    "aliases": [],
+    "source": "https://www.tartanregister.gov.uk/tartanDetails?ref=398",
+    "recordLabel": "Bruce",
+    "palette": ["#900405", "#053915", "#CDCBCE", "#C29717"]
+  },
+  {
+    "name": "Buchanan",
+    "aliases": [],
+    "source": "https://www.tartanregister.gov.uk/tartanDetails?ref=414",
+    "recordLabel": "Buchanan – 1850 (Official)",
+    "palette": ["#AA8A11", "#054C12", "#20205C", "#900604"]
+  },
+  {
+    "name": "Burnett",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Cameron",
+    "aliases": [],
+    "source": "https://www.tartanregister.gov.uk/tartanDetails?ref=488",
+    "recordLabel": "Cameron",
+    "palette": ["#920605", "#074B12", "#C3A21D"]
+  },
+  {
+    "name": "Campbell",
+    "aliases": [],
+    "source": "https://www.tartanregister.gov.uk/tartanDetails?ref=502",
+    "recordLabel": "Campbell",
+    "palette": ["#2D4456", "#495120", "#0C0C0C"]
+  },
+  {
+    "name": "Carmichael",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Carruthers",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Charteris",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Chisholm",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Cochrane",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Colquhoun",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Cranstoun",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Crichton",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Cunningham",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Currie",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Dalrymple",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Dewar",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Douglas",
+    "aliases": [],
+    "source": "https://www.tartanregister.gov.uk/tartanDetails?ref=4695",
+    "recordLabel": "Douglas",
+    "palette": ["#00005C", "#005010", "#C5CACD"]
+  },
+  {
+    "name": "Drummond",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Dunbar",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Dundas",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Durie",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Elliot",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Elphinstone",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Erskine",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Ewen",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Ewing",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Farquharson",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Forsyth",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Fraser",
+    "aliases": [],
+    "source": "https://www.tartanregister.gov.uk/tartanDetails?ref=1248",
+    "recordLabel": "Fraser (1800)",
+    "palette": ["#900606", "#064B12", "#1F1F5D"]
+  },
+  {
+    "name": "Gordon",
+    "aliases": [],
+    "source": "https://www.tartanregister.gov.uk/tartanDetails?ref=8",
+    "recordLabel": "Gordon",
+    "palette": ["#00005C", "#133C04", "#AF851F", "#0C0C0A"]
+  },
+  {
+    "name": "Graham",
+    "aliases": [],
+    "source": "https://www.tartanregister.gov.uk/tartanDetails?ref=1484",
+    "recordLabel": "Graham of Montrose",
+    "palette": ["#212D5F", "#053915", "#0C0C0C", "#CFCDCE"]
+  },
+  {
+    "name": "Grant",
+    "aliases": [],
+    "source": "https://www.tartanregister.gov.uk/tartanDetails?ref=1512",
+    "recordLabel": "Grant (1819 #1)",
+    "palette": ["#910506", "#054C12", "#211662", "#C2B4CE"]
+  },
+  {
+    "name": "Gunn",
+    "aliases": [],
+    "source": "https://www.tartanregister.gov.uk/tartanDetails?ref=1560",
+    "recordLabel": "Gunn",
+    "palette": ["#150251", "#044A04", "#0C0C0C", "#930303"]
+  },
+  {
+    "name": "Guthrie",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Haldane",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Hamilton",
+    "aliases": [],
+    "source": "https://www.tartanregister.gov.uk/tartanDetails?ref=1576",
+    "recordLabel": "Hamilton",
+    "palette": ["#900604", "#1F1F5D", "#CCC6D0"]
+  },
+  {
+    "name": "Hannay",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Hay",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Henderson",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Hope",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Hunter",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Irvine",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Irving",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Jardine",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Johnstone",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Kennedy",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Kerr",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Kincaid",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Lamont",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Leask",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Leslie",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Lindsay",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Lockhart",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Lumsden",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "MacDonald",
+    "aliases": ["McDonald", "Macdonald"],
+    "source": "https://www.tartanregister.gov.uk/tartanDetails?ref=2334",
+    "recordLabel": "MacDonald",
+    "palette": ["#21205C", "#064B12", "#0C0C0C", "#900407"]
+  },
+  {
+    "name": "MacDonald of Clanranald",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Macdonald of Glengarry",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "MacDonald of Keppoch",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Macdonald of Macdonald",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Macdonald of Sleat",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "MacDougall",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Macdowall",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "MacGillivray",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "MacGregor",
+    "aliases": ["McGregor", "Macgregor"],
+    "source": "https://www.tartanregister.gov.uk/tartanDetails?ref=5076",
+    "recordLabel": "MacGregor - 1800 (Clan)",
+    "palette": ["#900606", "#054C12", "#CAD9C4"]
+  },
+  {
+    "name": "Machlachlan",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "MacIntyre",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Mackay",
+    "aliases": ["MacKay", "McKay"],
+    "source": "https://www.tartanregister.gov.uk/tartanDetails?ref=2500",
+    "recordLabel": "MacKay #1",
+    "palette": ["#054C12", "#00005C", "#0C0C0C"]
+  },
+  {
+    "name": "Mackenzie",
+    "aliases": ["MacKenzie", "McKenzie"],
+    "source": "https://www.tartanregister.gov.uk/tartanDetails?ref=2520",
+    "recordLabel": "Mackenzie",
+    "palette": ["#135381", "#243C0A", "#8A0005", "#CDCBCE", "#0C0C0C"]
+  },
+  {
+    "name": "Mackintosh",
+    "aliases": ["MacKintosh", "MacIntosh", "McIntosh"],
+    "source": "https://www.tartanregister.gov.uk/tartanDetails?ref=2559",
+    "recordLabel": "MacKintosh",
+    "palette": ["#8F0505", "#054C12", "#21205C"]
+  },
+  {
+    "name": "MacLaine",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "MacLaren",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Maclea",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "MacLean",
+    "aliases": ["McLean", "Maclean"],
+    "source": "https://www.tartanregister.gov.uk/tartanDetails?ref=2603",
+    "recordLabel": "MacLean",
+    "palette": ["#8F0306", "#053915", "#2E5164", "#CCCCCC"]
+  },
+  {
+    "name": "MacLennan",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "MacLeod",
+    "aliases": ["McLeod", "Macleod"],
+    "source": "https://www.tartanregister.gov.uk/tartanDetails?ref=2640",
+    "recordLabel": "MacLeod of Lewis",
+    "palette": ["#AC910C", "#0C0C0C", "#8F0A03"]
+  },
+  {
+    "name": "Macleod of Raasay",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Macleod of the Lewes",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "MacMillan",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Macnab",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Macnaghten",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Macneacail",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Macneil",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "MacPherson",
+    "aliases": ["McPherson", "Macpherson"],
+    "source": "https://www.tartanregister.gov.uk/tartanDetails?ref=2701",
+    "recordLabel": "MacPherson",
+    "palette": ["#CCCCCC", "#0C0C0C", "#8F0407", "#22215D"]
+  },
+  {
+    "name": "MacTavish",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "MacThomas",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Maitland",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Malcolm (MacCallum)",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Marjoribanks",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Matheson",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "McBain",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Moffat",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Moncreiffe",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Montgomerie",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Morrison",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Munro",
+    "aliases": [],
+    "source": "https://www.tartanregister.gov.uk/tartanDetails?ref=3048",
+    "recordLabel": "Munro",
+    "palette": ["#910506", "#054C12", "#20205E", "#B7A020"]
+  },
+  {
+    "name": "Murray",
+    "aliases": [],
+    "source": "https://www.tartanregister.gov.uk/tartanDetails?ref=3063",
+    "recordLabel": "Murray of Atholl",
+    "palette": ["#20205E", "#054C12", "#8E0904", "#0C0C0C"]
+  },
+  {
+    "name": "Napier",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Nesbitt",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Ogilvy",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Oliphant",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Pringle",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Ramsay",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Riddell",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Robertson",
+    "aliases": [],
+    "source": "https://www.tartanregister.gov.uk/tartanDetails?ref=3527",
+    "recordLabel": "Robertson",
+    "palette": ["#910504", "#054C12", "#1C205D"]
+  },
+  {
+    "name": "Rollo",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Rose",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Ross",
+    "aliases": [],
+    "source": "https://www.tartanregister.gov.uk/tartanDetails?ref=3552",
+    "recordLabel": "Ross",
+    "palette": ["#8F0407", "#054A13", "#212F60"]
+  },
+  {
+    "name": "Scott",
+    "aliases": [],
+    "source": "https://www.tartanregister.gov.uk/tartanDetails?ref=3688",
+    "recordLabel": "Scott",
+    "palette": ["#8F0505", "#064B12", "#C7D5C8"]
+  },
+  {
+    "name": "Scott of Harden",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Scrymgeour",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Sempill",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Shaw of Tordarroch",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Sinclair",
+    "aliases": [],
+    "source": "https://www.tartanregister.gov.uk/tartanDetails?ref=3792",
+    "recordLabel": "Sinclair",
+    "palette": ["#910504", "#054C12", "#20225B", "#CCCBC9"]
+  },
+  {
+    "name": "Skene",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Stewart",
+    "aliases": ["Stuart"],
+    "source": "https://www.tartanregister.gov.uk/tartanDetails?ref=3958",
+    "recordLabel": "Stewart, Royal",
+    "palette": [
+      "#8F0505",
+      "#21205C",
+      "#054C12",
+      "#C2AC0B",
+      "#C9C9C9",
+      "#0C0C0C"
+    ]
+  },
+  {
+    "name": "Strange",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Sutherland",
+    "aliases": [],
+    "source": "https://www.tartanregister.gov.uk/tartanDetails?ref=4041",
+    "recordLabel": "Sutherland",
+    "palette": ["#074B12", "#21205C", "#0C0C0C", "#CBC5C9", "#8E0402"]
+  },
+  {
+    "name": "Trotter",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Urquhart",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Wallace",
+    "aliases": [],
+    "source": "https://www.tartanregister.gov.uk/tartanDetails?ref=4482",
+    "recordLabel": "Wallace",
+    "palette": ["#910504", "#0C0C0C", "#A99A0B"]
+  },
+  {
+    "name": "Wedderburn",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  },
+  {
+    "name": "Wemyss",
+    "aliases": [],
+    "source": "https://www.clanchiefs.org.uk/chief/"
+  }
+]
